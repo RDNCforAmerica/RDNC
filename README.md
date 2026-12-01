@@ -6,10 +6,6 @@
 
 **December 2026 edition** · 112 proposals · 16 draft bills + 6 standalone bills · 661 sources · 252 pages
 
-![The American Renewal Agenda at a glance](images/ARA-at-a-glance-01.png)
-
----
-
 ## What this is
 
 A detailed, sequenced plan that is ready on day one beats improvising. The American Renewal Agenda takes that method and aims it at the things that make an ordinary life affordable.
