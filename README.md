@@ -2,28 +2,43 @@
 
 # The American Renewal Agenda
 
-**A complete governing plan for healthcare, education, and infrastructure. Scored, sourced, costed, and written into draft bills. Free for anyone to use.**
+**A complete governing plan for the United States: 112 scored proposals, 16 draft bills, a thirty-year build sequence and a fiscal model you can rerun. Every cited source checked against its sentence. Every legal citation checked against the official U.S. Code. Free for anyone to use.**
 
 *Fix the Foundations · Same Rules for Everyone · Build What Lasts*
 
 **December 2026 edition** · 112 proposals · 16 draft bills + 6 standalone measures · 591 sources cited · 269 pages
 
-## What this is
+> The playbook behind Project 2025 came from a think tank that spent $142 million in 2024 and drew on hundreds of contributors. This plan was built by one private citizen with consumer AI, no staff and no funding, and it ships with the tools to check it.
 
-A detailed, sequenced plan that is ready on day one beats improvising. The American Renewal Agenda takes that method and aims it at the things that make an ordinary life affordable.
+## What you get
 
-- **Three pillars:** healthcare, education, and infrastructure, with housing counted as part of infrastructure.
-- **Six commitments:** each one comes with the limit it doesn't cross.
-- **112 proposals:** each one is scored on the evidence, tied to the bill or executive action that would carry it, and placed in a thirty-year sequence.
-- **A Core Agenda:** twelve first-term priorities, each with evidence of support across party lines.
-- **A published fiscal ledger:** it comes with a model you can rerun yourself.
-- **A constitutional and procedural review** of every bill.
+- **112 proposals in 14 policy areas,** each scored on a published three-axis rubric, with a source behind every score.
+- **16 draft bills and 6 standalone measures** in legislative form, each with notes for counsel and a constitutional profile.
+- **Model executive texts** for the 23 proposals a president can start by executive action, plus three companion texts.
+- **A thirty-year build sequence** with a Day-1 cabinet briefing and dependency gates, led by a twelve-priority Core Agenda with evidence of support across party lines.
+- **A fiscal ledger and the model behind it:** about $1.5 trillion over ten years for the scored first two phases, 20,000 simulated outcomes, stress tests, and the model itself attached inside the PDF.
+- **591 cited sources,** each one opened and checked against the sentence that cites it.
 
 **No permission, fee, or membership required.** Run on all of it, the Core, one pillar, or a single proposal. Attribution is appreciated but not required.
 
-## Download
+## Built to be checked, not trusted
 
-Everything is in this repository. Open any file below to read or download it, or use **Code → Download ZIP** to get all of it at once. What changed in this edition, and why, is in the [Release Notes](Release%20Notes.md).
+Policy documents usually ask for trust. This one ships the machinery to check it: the practices software teams use to keep large codebases honest, applied to a governing plan.
+
+- **Every legal citation, checked against the law itself.** A program reads the official U.S. Code as the House's Office of the Law Revision Counsel publishes it, all 59,787 sections, after confirming the file against an independent checksum record. Every reference to federal law in the bills must point to a section that exists, is in force and contains the subsection named. The bills cite 168 distinct sections of the Code; every one is found. Public laws are matched to the Code's source credits, and regulations to the current Code of Federal Regulations.
+- **One set of facts, enforced on every page.** The plan's facts (its counts, bill titles and years, phase dates, fiscal results and page count) live in one table generated from the documents that own them. Before release, a checker runs twelve kinds of tests across all 19 published files: numbers that drift, wording retired by a decision, references to sections that don't exist, procedures used outside their legal scope, and prose that no longer matches the model that produced it.
+- **A checker that is itself tested.** Ten known errors are planted in copies of the files, and the checker has to catch all ten. Its acceptance test is the 39 problems the outside reviews found in the text, and it catches every one.
+- **Every claim traced to its source.** Of the 591 cited sources, 538 were verified as cited and 53 corrected. A claim table maps 420 lines to what they rest on: 412 to checked sources, 8 marked as the plan's own analysis. The source guide refuses to build if the table and the text disagree. Wherever one exists, the source is the court decision, statute, official record or neutral study itself.
+- **Every change on the record.** Nothing in the agenda is edited by hand. Each correction is a numbered script that reruns from a saved copy, and the source guide lists all 232 sentences changed in this edition: what each said before, what it says now, and why.
+- **Numbers that rebuild themselves.** The fiscal section is generated by the model, not typed; one command rebuilds every figure. Stress tests push revenue 20 percent short, costs 20 percent high, interest 1.5 points higher, and everything wrong at once, and even the harshest case stays below the cost of the 2025 tax law. Rival platforms run through the same model under the same rules.
+- **Every bill tested against the Constitution and Congress's rules.** Each bill sets out its constitutional basis and where the legal risk sits, budget bills show what survives the Senate's Byrd rule, prepared fallbacks cover the riskiest provisions, and every bill that changes federal taxes is numbered to start in the House, as the Origination Clause requires.
+- **Attacked before release.** Five independent reviews by a second AI system (GPT), with every finding sorted into a fix, an author decision, a note for counsel, or a disclosure, plus an internal red team that ranked every weakness by the damage it could do.
+
+All of it is in the Build Kit, so you can run every check yourself.
+
+## Built from what works
+
+The rubric scores two things separately: whether a policy works in comparable democracies, and how hard it is to get there from here. The agenda carries over the lesson, not the institution, and rebuilds it from machinery American law already runs. Universal coverage is the clearest case. It takes the lesson of Germany and the Netherlands, that mixed public and private systems stay stable when money or risk is pooled across everyone, and builds it from Medicare's parts: a contribution on all wages like Medicare's hospital insurance tax, Medicare's provider agreements for the network, Medicaid's presumptive eligibility for enrolling people when they arrive for care, and Medicare's own funding warning as the financing trigger. When Medicare began in July 1966, about 18.9 million people were entitled to its hospital insurance from the first day.
 
 ## Start here
 
@@ -38,7 +53,12 @@ Everything is in this repository. Open any file below to read or download it, or
 | A reason to doubt it | Part VI (the money), Part VII (the law), and the [Source Reference Guide](The%20American%20Renewal%20Agenda%20-%20Source%20Reference%20Guide.md) |
 | Plans to build your own | [Build Your Own](BUILD_YOUR_OWN.md) |
 
-## Files
+## Download
+
+Everything is in this repository. Open any file below to read or download it, or use **Code → Download ZIP** to get all of it at once. What changed in this edition, and why, is in the [Release Notes](Release%20Notes.md).
+
+<details>
+<summary><b>Every file, and what it is</b></summary>
 
 **The agenda**
 
@@ -67,7 +87,7 @@ Everything is in this repository. Open any file below to read or download it, or
 |---|---|
 | `The American Renewal Agenda - Source Reference Guide.md` | The 591 sources the agenda cites. Each has a link, what it says, where the agenda cites it and its audit status. A claim table shows what each paragraph rests on, and every correction is listed. |
 | `The American Renewal Agenda - Fiscal Model.zip` | The program, inputs, workbook, and results behind Part VI, plus the rival-platform ledgers used in the Platform Comparison. |
-| `The American Renewal Agenda - Build Kit.zip` | The scripts that build and check the document, including the consistency checker and its self-test and the check of every bill citation against the US Code; the revision record; and the source audit tools. |
+| `The American Renewal Agenda - Build Kit.zip` | The scripts that build and check the document: the consistency checker and its self-test, the check of every bill citation against the U.S. Code, the source audit tools, and the revision record. |
 | `BUILD_YOUR_OWN.md` | How to use this repository to build your own platform, step by step, written for people and for the AI helping them. |
 | `Release Notes.md` | What changed in this edition and why. |
 
@@ -76,6 +96,8 @@ Everything is in this repository. Open any file below to read or download it, or
 | File | What it is |
 |---|---|
 | `IMG_1800.png` / `IMG_1801.png` | The ARA logo (square) and the banner at the top of this page. |
+
+</details>
 
 ## How the full document is organized
 
@@ -106,31 +128,21 @@ python3 rivals/run_rivals.py    # reruns the DSA and Project 2025 ledgers
 
 Every amount, factor, and source number lives in `ara_fiscal_inputs.json`. Every rival line, with its source and reasoning, lives in `rivals/rival_inputs.json`. Change an assumption and rerun to see what happens to the totals.
 
-## What this is not
-
-- **Not legislation ready to introduce.** The bills are drafts. Amounts, rates, thresholds, and dates marked `[TBD]` are left open: some are policy choices for sponsors and Congress, the rest technical or fiscal values for legislative counsel, CBO, and JCT. The universal coverage bill sets which program pays first, but its operating agreements with Medicare, Medicaid, TRICARE, the VA, and the Indian Health Service are still to be written (Part VII).
-- **Not an official score.** The fiscal review follows CBO's conventions and shows its work. Only CBO and the Joint Committee on Taxation produce official scores.
-- **Not legal advice.** None of the texts has been reviewed by government or legislative counsel. Each bill notes where its legal risks are.
-- **Not a party platform or an organization to join.**
-
-Facts, figures, and legal status are current as of October 2026 unless a later date is given. Every source the agenda cites was checked against the sentence that cites it in November and December 2026, and every citation in the bills was checked against the official US Code; the Source Reference Guide lists each correction. The Platform Comparison is current as of December 2026.
-
 ## How it was made
 
-This agenda was built with heavy use of AI. A human author set the direction, made the policy choices, and made the final calls. Claude (Anthropic) did most of the research, drafting, structure, and editorial review. GPT (OpenAI) gave independent review. Legislation on AI safety is reserved for human drafting.
+One private citizen with no staff, funding, or institution set the direction and made every policy call. Claude (Anthropic) did most of the research, drafting, and legal and fiscal analysis, and built the checking tools. GPT (OpenAI) reviewed the work independently. Legislation on AI safety is reserved for human drafters.
 
-## How it's checked
+## The fine print
 
-Because AI gets things wrong, the work is checked in ways that don't depend on trusting it:
+- **The bills are drafts.** Amounts, rates, thresholds, and dates marked `[TBD]` are left open: some are policy choices for sponsors and Congress, the rest technical or fiscal values for legislative counsel, CBO, and JCT. The universal coverage bill sets which program pays first; its operating agreements with Medicare, Medicaid, TRICARE, the VA, and the Indian Health Service are still to be written (Part VII).
+- **The fiscal review follows CBO's conventions and shows its work,** but only CBO and the Joint Committee on Taxation produce official scores.
+- **Not legal advice.** No government or legislative counsel has reviewed the texts. Each bill says where its legal risks are.
+- **Not a party platform or an organization to join.**
+- **The checks prove the files agree** with each other, with the model, and with the law. Whether the policies are right is for you to argue.
 
-- **Sources.** Every source the agenda cites was opened and compared with the sentence that cites it. The Source Reference Guide's claim table shows what each paragraph rests on and marks the lines that are the agenda's own analysis rather than sourced fact.
-- **Law.** Every citation to federal law in the bills was checked by a program against the official text of the US Code.
-- **Consistency.** Before release, a program checks the agenda and every companion file against one table of facts. It is itself tested by planting known errors and confirming it catches each one.
-- **Changes.** Every correction is a numbered script, and the Source Reference Guide lists each sentence changed, with what it said before and after.
+Facts, figures, and legal status are current as of October 2026 unless a later date is given. Every source the agenda cites was checked against the sentence that cites it in November and December 2026, and every citation in the bills against the official U.S. Code; the Source Reference Guide lists each correction. The Platform Comparison is current as of December 2026.
 
-All of it is in the Build Kit, so you can run the checks yourself. They show that the files agree with each other, with the model, and with the law; they can't show that the policies are right. That's what review and argument are for. The white paper tells the full story, and Build Your Own shows how to do it yourself.
-
-## Corrections, criticism, and forks
+## Check it, argue with it, fork it
 
 This document is meant to be checked and argued with.
 
