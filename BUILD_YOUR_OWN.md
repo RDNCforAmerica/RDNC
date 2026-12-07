@@ -13,7 +13,7 @@ This agenda began as one person's unedited list. It opened: *"I keep seeing peop
 5. **Write it as law, and let the law change the design.** Bill text, or executive orders where no new law is needed. Mark every amount you can't responsibly set as [TBD] for counsel. Legal reality changed real proposals here: a wealth tax became an income tax on gains after *Moore v. United States*, and a gun license became a shall-issue certificate with no registry. *(Parts VIII, IX; Part VII for the legal review.)*
 6. **Put it in order.** What has to happen before what? Sequence is part of the policy, not decoration. *(Part IV.)*
 7. **Cost it in a model others can rerun.** Every number in one input file, every assumption written down. *(Fiscal Model zip; Part VI.)*
-8. **Attack it, then audit it.** Write the strongest case against your own plan and fix what it finds. Then open every source and compare it with the claim it supports. The weakest part of this project was an early source list checked largely from memory; the full audit found 84 entries that needed correcting. *(Source Reference Guide; Build Kit `srg_audit/`.)*
+8. **Attack it, then audit it.** Write the strongest case against your own plan and fix what it finds. Then open every source and compare it with the claim it supports. The weakest part of this project was an early source list checked largely from memory; the full audit found 84 entries that needed correcting. Check every legal citation against the official text of the law, too. *(Source Reference Guide; Build Kit `srg_audit/` and `citation-check/`.)*
 9. **Publish everything, and keep improving it.** The plan, the method, the tools and the corrections. Release in editions, and record what changes. *(Build Kit `revision-record/`.)*
 
 ## The rules that aren't optional
@@ -23,13 +23,13 @@ This agenda began as one person's unedited list. It opened: *"I keep seeing peop
 - **Scores move only for a reason you can state:** new evidence, a changed design, or a corrected source. Never because a result was disappointing.
 - **Disclose AI use, plainly.** Readers who know how a document was made can judge it fairly.
 - **Don't let AI write the rules that govern AI.** Reserve that for human drafters.
-- **Keep one source of truth.** Every number lives in one place and every other document draws from it. A check script that compares them saves you from yourself.
+- **Keep one source of truth.** Every number lives in one place and every other document draws from it. A check script that compares them saves you from yourself. *(Build Kit `lint/`.)*
 - **Words carry legal weight.** Choose terms that describe what a provision actually does and that hold up in court, not just terms that sound good.
 - **Keep a record of decisions.** AI doesn't remember between sessions. A running log of what was decided and why is what keeps month three consistent with month one.
 
 ## Scaling it down
 
-You don't need 252 pages. For a city council, school board or state house race:
+You don't need 269 pages. For a city council, school board or state house race:
 
 - Steps 1–4 and 8 matter at any size. A ten-proposal platform with a published rubric and checked sources is more credible than a hundred unchecked ones.
 - For step 5, find the ordinance or state statute you'd change, and say how.

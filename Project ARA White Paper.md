@@ -1,19 +1,19 @@
 # Project ARA: A Citizen-Built Governing Agenda
 
-*White paper · December 2026 · as of Dec 1, 2026*
+*White paper · December 2026 · as of Dec 7, 2026*
 
 *Written by a private American citizen with Claude (Anthropic). Independent review by GPT (OpenAI). Published by the Reform Democrats of the New Commonwealth (RDNC), a citizen think tank.*
 
 ## Abstract
 
-This paper describes Project ARA and what it shows. The American Renewal Agenda is a complete governing plan for the United States. Its December 2026 edition holds 112 scored and sourced proposals in 14 policy areas, 16 draft bills and six standalone measures, model texts for every executive action, a thirty-year implementation sequence, a fiscal model anyone can rerun, a constitutional and procedural review of every bill, and a register of 661 sources that has been audited entry by entry. It runs to 252 pages and is free for anyone to use.
+This paper describes Project ARA and what it shows. The American Renewal Agenda is a complete governing plan for the United States. Its December 2026 edition holds 112 scored and sourced proposals in 14 policy areas, 16 draft bills and six standalone measures, model texts for every executive action, a thirty-year implementation sequence, a fiscal model anyone can rerun, a constitutional and procedural review of every bill, and a register of the 591 sources it cites, each checked against the claim it supports. It runs to 269 pages and is free for anyone to use.
 
 It was produced by one private citizen with no institutional affiliation, no staff and no funding, working with consumer AI systems.
 
 The paper makes four arguments:
 
 1. **The form of serious policy is no longer reserved for institutions.** The kind of document that once took a funded think tank can now be produced by a citizen.
-2. **What makes such a document trustworthy is whether it can be checked, not who made it.** So the project is built to be checked: a published rubric, an audited source register, a model anyone can rerun, and plain disclosure of how AI was used.
+2. **What makes such a document trustworthy is whether it can be checked, not who made it.** So the project is built to be checked: a published rubric, sources checked claim by claim, legal citations checked against the official text of the law, a program that checks every page against one set of facts, a model anyone can rerun, and plain disclosure of how AI was used.
 3. **A governing plan built this way should work like public infrastructure.** It should be free, cross-partisan, adoptable in parts and improved in editions.
 4. **All of this depends on broad, affordable access to capable AI.** That makes access a democratic question, not only a technical or commercial one.
 
@@ -45,11 +45,11 @@ That list became *The American Renewal Agenda*. Its December 2026 edition contai
 | Legislation | 16 draft bills and six standalone measures, each with a summary card, draft text and notes for counsel |
 | Fiscal case | A ten-year ledger and a published model, with 20,000 simulated outcomes |
 | Legal review | Every bill tested against the Constitution and the Senate's reconciliation rules, with prepared fallbacks |
-| Evidence | A register of 661 sources and a companion guide recording an audit of every entry |
+| Evidence | A register of the 591 sources it cites, and a companion guide recording an audit of every entry and what each claim rests on |
 
-Around the agenda sit companion pieces: a one-page summary, a four-page candidate brief, eight *At a Glance* infographics, and a build kit holding the scripts that assemble the document and the record of every revision.
+Around the agenda sit companion pieces: a one-page summary, a four-page candidate brief, eight *At a Glance* infographics, and a build kit holding the scripts that assemble and check the document and the record of every revision.
 
-The headline commitments are concrete. A start date for universal healthcare is fixed in law, with people under 26 and those aged 55 to 64 covered first and a later choice for Congress between a hybrid system and single payer. Social Security gets the payroll tax on earnings above $250,000, which closes about 57 percent of its long-range gap while protecting every current benefit. No income-tax rate rises for anyone earning under $400,000. Over ten years the agenda adds about $1.5 trillion to deficits, interest included, with a likely range of $1.1 to $1.9 trillion. The 2025 tax law adds $4.1 trillion by the Congressional Budget Office's count, and every one of the agenda's 20,000 simulated outcomes comes in below that.
+The headline commitments are concrete. Universal coverage begins on a date Congress sets in the Act, which readiness reports cannot postpone on their own (a report that finds the system not ready brings a fast-track vote on a later date), with everyone uninsured covered from that date, people under 26 and those aged 55 to 64 able to switch first, a contribution every worker and employer pays as with Medicare's hospital tax, and a later choice for Congress between a hybrid system and single payer. Social Security gets the payroll tax on earnings above $250,000, which closes about 57 percent of its long-range gap while protecting every current benefit. No income-tax rate rises for anyone earning under $400,000. Over ten years the scored proposals of the agenda's first two phases add about $1.5 trillion to deficits, interest included, with a likely range of $1.1 to $1.9 trillion; universal coverage, in Phase III, falls outside the window. The 2025 tax law adds $4.1 trillion over fiscal 2025–2034 by the Congressional Budget Office's count, or about $5.0 trillion moved into the agenda's window, and every one of the 20,000 simulated outcomes for those scored proposals comes in below both; the few proposals not yet scored are outside the total.
 
 ## 3. How it was built
 
@@ -61,35 +61,47 @@ The work was split by kind of decision.
 
 The AI did not only follow instructions. Some of its contributions changed the substance. It flagged that a tax on billionaires' net worth was exposed after *Moore v. United States* (2024), and the measure was rebuilt as an income tax on gains, with a fallback if the annual inclusion is struck down. It flagged firearms provisions that current doctrine would not support, and the certificate was redrawn as shall-issue, on objective criteria, with no registry. In each case the author made the call.
 
+Most of the design work is translation, and the rubric scores both halves of it: Global Precedent asks whether a policy works in comparable democracies, and US Transition asks how hard it is to get there from here. A policy that works in Germany or the Netherlands rests on institutions the United States does not have, so the agenda carries over the lesson rather than the institution, and rebuilds it from machinery American law already runs.
+
+The universal coverage bill shows how. The lesson from abroad is that where private coverage runs beside public coverage, stable systems pool money or risk across everyone. Germany generally keeps people who leave its public insurance for private plans from returning after age 55; the Netherlands equalizes risk across insurers; in Chile, where private premiums follow health risk and public premiums follow income, higher-risk people sort into the public plan. The American version is a contribution every worker and employer pays whether or not they keep a private plan, as every worker pays Medicare's hospital insurance tax. The rest comes from the same toolbox: Medicare's provider agreements for the network, Medicaid's presumptive eligibility for enrolling people when they arrive for care, the State contribution in Medicare's drug benefit for what States no longer spend, and Medicare's funding warning for when general revenue passes a set share of the cost. Medicare is also the precedent for scale: when it began in July 1966, about 18.9 million people were entitled to its hospital insurance.
+
 The method that emerged is a sequence anyone can repeat:
 
 1. Start from a citizen's own position, written down before any AI help.
 2. Fix the scoring rubric before scoring anything, and publish it.
 3. Score every proposal on every axis, with a source behind each score.
-4. Translate proposals into bill text or executive orders, with notes saying where counsel must decide.
-5. Put the proposals in an order that respects what each one depends on.
-6. Cost the whole agenda in a model that is published with its inputs.
-7. Test every bill against the Constitution and the Senate's rules, and write the fallbacks in advance.
-8. Attack the result: an internal red team, ranked by how much damage each weakness could do, then a source-by-source audit.
-9. Publish everything, including the tools that built it.
+4. Where a proposal comes from abroad, carry over the lesson rather than the institution, and build it from machinery U.S. law already uses.
+5. Translate proposals into bill text or executive orders, with notes saying where counsel must decide.
+6. Put the proposals in an order that respects what each one depends on.
+7. Cost the whole agenda in a model that is published with its inputs.
+8. Test every bill against the Constitution and the Senate's rules, and write the fallbacks in advance.
+9. Attack the result: an internal red team, ranked by how much damage each weakness could do, an independent review by a second AI system, then a source-by-source audit.
+10. Put the agenda's facts in one table, and have a program check every page against it and every legal citation against the official text of the law.
+11. Publish everything, including the tools that built it.
 
 The work was done over 2026 on consumer AI subscriptions. No grant, donor or campaign paid for it.
 
 ## 4. How it checks itself
 
-An institution can lend its reputation to a document. A citizen project has no reputation to lend, so the document has to carry its own proof. Five mechanisms do that.
+An institution can lend its reputation to a document. A citizen project has no reputation to lend, so the document has to carry its own proof. That matters more for a document made with AI, because the familiar failure of AI writing is text that reads well and is wrong. The answer is not to trust the AI. It is to check its work in ways that do not depend on trusting it, and to publish the checks so anyone can run them again.
 
 **A published rubric.** Every proposal is scored from 1 to 5 on three independent axes: Global Precedent (has it worked in comparable democracies?), US Transition Difficulty (how hard is it to get there from here?) and Societal Benefit (how much does it help if it works?). The aggregate is (GP + UT + B) ÷ 1.5, on a ten-point scale. Where evidence is ambiguous, the rubric takes the lower score. The rubric states its own error: two careful raters can differ by about 0.7 points. Scores change only for a verified change in status or design, a merger of proposals, or a corrected source, and every score is checked against the formula by script.
 
-**A rubric that does not flatter its author.** The same rubric is applied to Project 2025 and the 2024 Democratic platform. The Democratic platform averages 7.86 and this agenda 7.39, within the margin of error, and the agenda says so plainly. Some of the author's own priorities, such as shutdown accountability for Congress, bipartisan oversight of detention facilities and the AI safety framework, sit near the bottom at 6.0, because they are American originals with little foreign precedent. The rubric says so, and the scores stand.
+**A rubric that does not flatter its author.** The same rubric is applied to Project 2025 and the 2024 Democratic platform. The Democratic platform averages 7.86 and this agenda 7.38, within the margin of error, and the agenda says so plainly. Some of the author's own priorities, such as shutdown accountability for Congress, bipartisan oversight of detention facilities and the AI safety framework, sit near the bottom at 6.0, because they are American originals with little foreign precedent. The rubric says so, and the scores stand.
 
-**An audited source register.** Every entry in the source guide was opened and checked against the claim it supports. (The guide lists 671 numbered entries, ten more than the register's 661, because it spells out some ranges the register summarizes.) 213 were verified against their claim. 308 were confirmed to exist with correct details. 84 needed a correction, 8 did not support the claim as written, and 58 were too vague to identify a single document. Every correction was made in the agenda and is listed with what it said before and after. No invented source was found.
+**An audited source register.** The agenda cites 591 sources, and each was checked against the sentence that cites it; where the two disagreed, the sentence or the entry was corrected, and the source guide lists each change with what it said before and after. A final pass replaced law-firm summaries, news copies and advocacy pages with the court decision, statute, official record or neutral study itself wherever one exists. The guide's claim table shows what each paragraph rests on. The table is generated from the text, and the guide will not build if the two disagree. Lines the first check found partly sourced or unsourced were re-sourced against a document opened for the purpose, corrected, or cut back to what the sources support; the lines left uncited are the agenda's own analysis. No invented source was found. The audit was done by the project with AI assistance and has not yet been repeated independently.
 
-**A model anyone can rerun.** Every figure in the fiscal case comes from a small program published with the agenda. All amounts, assumptions and source numbers sit in one input file. Change an assumption, rerun two commands, and see what happens to the totals.
+**The law, checked against the law.** Every citation to federal law in the bills was checked by a program against the official text of the United States Code, the file the House's Office of the Law Revision Counsel publishes, itself confirmed against an independent record of that file. The program confirms that each section cited exists and is in force, that the subsection named is there, and that each public law cited is the one the Code credits; the regulations cited were checked against the current Code of Federal Regulations. Where it found a citation to a provision that does not exist, the bill was corrected. The scripts and their report are in the build kit.
+
+**One set of facts, checked by a program.** The agenda's facts sit in one table built from the documents that own them, never typed in by hand: the counts, the bill titles and years, the phase dates, the fiscal results, the page count. Before each release a program checks the agenda and every companion piece, this paper included, against that table, and against rules for what a reviewer would otherwise have to catch by eye: wording retired by a decision, a reference to a section that does not exist, a procedure used outside its legal scope, text that no longer matches the model that produced it. The program is tested the way software is: known errors are planted in copies of the files, and it must catch every one. Its acceptance test is the 39 problems the outside reviews found in the text, and it catches all of them.
+
+**Every change on the record.** No correction to the agenda is made by hand. Each is a numbered script that runs from a saved copy of the text, so it can be rerun, checked or reversed, and the scripts are in the build kit. The source guide lists every sentence changed in the edition, with what it said before, what it says now and why. Where the text reports a number, the number is generated from its source wherever it can be (the fiscal section from the model, the source counts from the register, the count of open values from the bill text) and checked against its source where it cannot.
+
+**A model anyone can rerun.** Every figure in the fiscal case comes from a small program published with the agenda. All amounts, assumptions and source numbers sit in one input file. Change an assumption, rerun two commands, and see what happens to the totals. The model also runs the tests a skeptic would ask for: revenue 10 and 20 percent short, costs 20 percent higher, interest 1.5 points higher, and every line going wrong at once. Even the harshest result stays below the cost of the 2025 tax law. The same model, under the same rules and over the same ten years, also prices the rival programs in the platform comparison, so those comparisons are like for like.
 
 **Plain disclosure.** The agenda says how AI was used. It reserves legislation on AI safety, liability and legal status for human drafting, because an AI system should not shape the premises of the rules that govern it. The one bill about the economics of AI carries a standing disclosure on its first page, and hands every rate and threshold in it to an independent calibration panel with limits on industry ties. The panel is written into the bill's operative text, not left in a footnote.
 
-The red team mattered as much as any of these. It found claims that were true in a narrow form and loose as written, such as "pays as it goes" and "no new income-tax burden on working people," and the agenda now says exactly the narrow version. A document that expects to be attacked is better off attacking itself first.
+Last, the work is attacked from outside and from inside. A second AI system, GPT, reviews it independently, and each finding is sorted the same way: an error to fix, a decision for the author, drafting for counsel, or something the document already discloses. The internal red team mattered as much as any of these checks. It found claims that were true in a narrow form and loose as written, such as "pays as it goes" and "no new income-tax burden on working people," and the agenda now says exactly the narrow version. A document that expects to be attacked is better off attacking itself first.
 
 ## 5. What it demonstrates
 
@@ -97,7 +109,7 @@ Whether the agenda's policies are right is for public debate to decide, not this
 
 The agenda is not better than institutional work in every respect, and this paper does not claim it is. It has no network of staff and officials, no proprietary data and no formal legal review. But it does what the gate used to stop citizens from doing. It names specific changes, shows the evidence, sequences them, writes them as law, costs them and tests them. A legislator's counsel can read it. A reporter can check it. A candidate can run on it.
 
-What AI replaced was not judgment. The values, the choices and the willingness to stand behind the result stayed human throughout. What AI replaced was the production capacity that turns judgment into that form: literature synthesis at scale, citation discipline, legislative drafting, constitutional analysis, fiscal modeling, and consistency across a long document. Those used to be separate specialists. They are now available, at subscription prices, to anyone willing to do the work.
+What AI replaced was not judgment. The values, the choices and the willingness to stand behind the result stayed human throughout. What AI replaced was the production capacity that turns judgment into that form: literature synthesis at scale, citation discipline, legislative drafting, constitutional analysis, fiscal modeling, and consistency across a long document. Those used to be separate specialists. They are now available, at subscription prices, to anyone willing to do the work. So is the quality control that once took a team: every page checked against the same facts, every legal citation against the law and every claim against its source, before each release.
 
 That changes who can take part in the stage of politics where options are set. A nurse who has watched rural hospitals close, a teacher who has seen a funding formula fail for a generation, a veteran who knows where procurement money goes: each can now put a serious, checkable plan on the table. They do not need permission, a degree or a donor.
 
@@ -124,9 +136,11 @@ A plan produced this way can be built to be used differently from an institution
 A proof of concept that hides its limits is a sales pitch. These are the ones that matter.
 
 - **No formal legal review.** The bills are drafted with current doctrine in mind and carry notes on where the legal risk sits, but no licensed legislative counsel has reviewed them. The executive texts have not been reviewed by government counsel. Amounts, rates, thresholds and dates are left marked \[TBD\] for counsel and budget scorekeepers to set.
+- **Known open drafting.** The universal coverage bill now sets which program pays first, but its contribution rates, provider rates, cost-sharing limits and reserve target are not yet set, and its operating agreements with Medicare, Medicaid, TRICARE, the VA and the Indian Health Service remain to be written. The binding first-contract arbitration in the workforce bill has not had dedicated constitutional research.
 - **No official score.** The fiscal case follows the Congressional Budget Office's conventions and shows its work, but only CBO and the Joint Committee on Taxation produce official scores.
 - **No peer review.** The scores are the project's own assessment under a published rubric. They may hold errors, and almost certainly hold biases that no one inside the project can see. The rubric also makes a value choice openly: it counts benefits that reach lower- and middle-income Americans as more valuable than the same total benefit concentrated at the top.
-- **AI can be wrong.** The source audit found real errors and corrected them. It did not make the document error-free. Some entries were confirmed to exist without a line-by-line check of every claim, and 58 still name a publisher or a series rather than a single document.
+- **AI can be wrong.** The source audit found real errors and corrected them. It did not make the document error-free. Each finding now cites a source, but a source can be misread or overtaken by events, and the agenda's own analysis rests on judgment; the source guide marks those lines.
+- **Checks prove agreement, not truth.** The program can show that the files agree with each other, with the model and with the official Code. It cannot show that a source is right, that a judgment holds or that a policy is wise. That takes people, which is why outside review comes first in what comes next.
 - **No network and no field test.** Institutions move documents through relationships with staff, officials and reporters. This project has none of those. Its messaging has not been tested with voters in a real campaign.
 - **Public data only.** The work draws on what is publicly available, without the proprietary data or informal expertise institutions accumulate.
 - **An AI drafting rules about AI.** Where the subject is AI itself, the drafting system is not a neutral party. The project's answer is to reserve AI safety legislation for human drafters and to bind the AI economics bill to an independent calibration panel. That reduces the conflict. It does not remove it.
@@ -137,8 +151,10 @@ None of these is disqualifying. Institutional work has its own constraints, such
 
 The next editions have work waiting:
 
-- Set the year universal coverage begins, which the healthcare bill leaves open.
-- Replace every vague source entry with a specific document.
+- Independent review of the healthcare bills and the fiscal model by people outside the project, ideally without being told the agenda's conclusions.
+- Recheck each figure against its source before every new edition, since data and law keep changing.
+- Sort the open values, the amounts, rates and dates left for counsel and budget scorekeepers, into policy choices, drafting details and fiscal parameters, and say what each one moves.
+- Run five stress scenarios through the bills and the model: a hostile administration, a hostile court, a political reversal, a fiscal shock and an implementation bottleneck.
 - Cost the newest additions, such as the domestic food security reserve, in the fiscal ledger.
 - Draft the AI safety and rights legislation, which is reserved for human authors, ideally with public consultation and AI-skeptical voices at the table.
 - Hear from tribal nations on the tribal sovereignty bill, which is published as a consultation draft for exactly that reason.

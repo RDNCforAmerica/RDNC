@@ -11,15 +11,15 @@ This compares three policy programs: what each proposes, how far each goes towar
 - **The American Renewal Agenda (ARA) is the most complete program.** It has draft bills, a cost model, sources and a sequence for nearly every issue, and meets 62 of 70 governing-readiness checks.
 - **Project 2025 is the most executable without Congress.** Its agency-by-agency chapters name who acts and how, and roughly half of it has been carried out by executive action. It has no bill text and no cost estimate.
 - **DSA's program is the most ambitious and the least developed.** It states clear goals, several with majority public support, but almost nothing about how to reach them: no named actors, no legal text, no costs, no sources. At least five of its demands need constitutional amendments.
-- **Run through the same fiscal model,** the ARA adds about $1.5T to deficits over FY2030–2039, Project 2025 about $4.4T as written and $5.0T as enacted, and DSA's program about $79T when its goals are costed with the closest scored bills (section 4).
+- **Run through the same fiscal model,** the scored proposals of the ARA's first two phases add about $1.5T to deficits over FY2030–2039 (its universal coverage comes after the window), Project 2025 about $4.4T as written and $5.0T as enacted, and DSA's program about $79T when its goals are costed with the closest scored bills (section 4).
 
 | Measure | ARA | DSA program | Project 2025 |
 |---|---|---|---|
 | Governing-readiness checks met (of 70) | **62** | 14 | 30 |
 | Written legal text | 16 bills, 6 standalone measures, 26 executive texts | None | None published |
 | Cost estimate | Ten-year model, published and rerunnable | None | No consolidated estimate |
-| Ten-year deficit effect, same model (FY2030–2039, with interest) | **+$1.5T** | +$78.8T (costed with proxy bills) | +$4.4T as written; +$5.0T as enacted |
-| Sources cited | 661, each audited | None | Chapter endnotes |
+| Ten-year deficit effect, same model (FY2030–2039, with interest) | **+$1.5T** (Phases I–II) | +$78.8T (costed with proxy bills) | +$4.4T as written; +$5.0T as enacted |
+| Sources cited | 591, with a published audit of each | None | Chapter endnotes |
 | Constitutional amendments sought | 3 | At least 5, plus a new constitution | None |
 | Route to enactment | Mostly statute, some executive action | Not stated; partly a new constitution | Mostly executive action |
 
@@ -33,7 +33,7 @@ This compares three policy programs: what each proposes, how far each goes towar
 
 **Documents compared:**
 
-- The American Renewal Agenda, December 2026 edition (252 pages).
+- The American Renewal Agenda, December 2026 edition (269 pages).
 - DSA's national program, *Workers Deserve More!*, released July 14, 2026 (19 pages). Drafted by a member committee and approved by DSA's National Political Committee.
 - Project 2025's *Mandate for Leadership: The Conservative Promise* (Heritage Foundation, 2023; 887 numbered pages). Its 180-day playbook was never published, so it is not assessed.
 
@@ -93,7 +93,7 @@ Seven questions any legislative staffer would ask of a proposal. A check counts 
 
 **How the checks were scored**
 
-- **ARA.** Checked against the December 2026 text. Financing counts only where a specific revenue source pays for that issue: healthcare (Medicare Advantage coding accuracy and site-neutral payment), work (the paid-leave contribution) and taxes (the revenue measures themselves). Everywhere else, spending is paid from agenda-wide revenue, and the agenda as a whole adds about $1.5 trillion to deficits over ten years, so those checks are marked no. Rules with no real budget effect (zoning, record sealing, governance) get no financing credit. Immigration's cost is marked no because the agenda states only its direction (likely to reduce deficits), not an amount.
+- **ARA.** Checked against the December 2026 text. Financing counts only where a specific revenue source pays for that issue: healthcare (Medicare Advantage coding accuracy and site-neutral payment), work (the paid-leave contribution) and taxes (the revenue measures themselves). Everywhere else, spending is paid from agenda-wide revenue, and the agenda's first two phases add about $1.5 trillion to deficits over ten years, so those checks are marked no. Rules with no real budget effect (zoning, record sealing, governance) get no financing credit. Immigration's cost is marked no because the agenda states only its direction (likely to reduce deficits), not an amount.
 - **DSA.** Scored from the 2026 program text. Judgment calls in DSA's favor: "pass a federal jobs guarantee" counts as naming legislation, "a new constitution" as naming a vehicle, "wealth taxes to spend on public goods" as financing, and "steps toward" police abolition as a sequence. A stricter reading gives 11 of 70.
 - **Project 2025.** Each chapter names an agency and the actions to take, so checks 1 to 3 are met throughout. It contains no bill text and no consolidated cost estimate. Some chapters cite program budgets, but none states a financing plan. Timing would come from the 180-day playbook, which was never published; if it contains sequenced orders, Project 2025 could reach 40 of 70.
 
@@ -106,7 +106,7 @@ Has something like each position worked elsewhere, been tried in the US, or draw
 | Issue | Position | Comparable democracies | US precedent | Independent national poll |
 |---|---|---|---|---|
 | Healthcare | **DSA:** universal care at no cost; public hospitals | UK (NHS); Canada | No state has enacted single payer; Vermont dropped its plan in 2014 | KFF, Sept. 2026: 66% favor a single national government plan; support falls when trade-offs are described |
-| Healthcare | **ARA:** universal coverage on a date fixed in law; private delivery; later choice of hybrid or single payer | Germany, Netherlands, Switzerland | Affordable Care Act (2010) | Same KFF poll |
+| Healthcare | **ARA:** universal coverage on a date Congress sets; private delivery; later choice of hybrid or single payer | Germany, Netherlands, Switzerland | Affordable Care Act (2010) | Same KFF poll |
 | Work | **DSA:** 32-hour week with full pay | None at 32 hours by law; France's statutory week is 35 | Thirty-Two Hour Workweek Act reintroduced Sept. 2026; not passed | None independent found |
 | Work | **ARA:** guaranteed path to a first union contract | Canada: first-contract arbitration federally and in several provinces | **Faster Labor Contracts Act passed the House 230–193 on June 9, 2026, with 20 Republican votes** | None found |
 | Housing | **DSA:** social housing; universal rent control | Austria (Vienna social housing) | Oregon statewide rent cap (2019); California AB 1482 | None found |
@@ -150,13 +150,13 @@ The ARA's published fiscal model was run on all three programs under identical r
 
 | Ten-year deficit effect, FY2030–2039 | ARA | DSA program | Project 2025 as written | Project 2025 as enacted |
 |---|---|---|---|---|
-| **Central, with interest** | **+$1.5T** | **+$78.8T** | **+$4.4T** | **+$5.0T** |
+| **Central, with interest** | **+$1.5T** (Phases I–II) | **+$78.8T** | **+$4.4T** | **+$5.0T** |
 | Favorable to conservative | −$1.0T to +$3.5T | +$57.2T to +$97.2T | +$0.1T to +$5.9T | +$4.0T to +$6.3T |
 | Added debt in 2039 (% of GDP) | 2.9 pts | 155 pts | 8.7 pts | 9.9 pts |
 | Of which interest | $0.2T | $12.4T | $0.7T | $0.8T |
 | How the lines were sourced | Its own bills | 13 proxy bills and estimates | 5 CBO-scored proxies | CBO's score of the law |
 
-"As enacted" is the 2025 tax and spending law (P.L. 119-21), which carries out much of the Mandate's tax and benefit agenda. CBO puts it at $4.1T with interest over FY2025–2034; moved into the FY2030–2039 window by the same rules, it's about $5.0T. It comes out higher than the Mandate as written because the tax cuts passed and the deepest offsets (Medicaid block grants, full repeal of the energy credits) didn't. Tariffs are left out because the Mandate's trade chapter argues both sides; the tariffs left after the Supreme Court's IEEPA ruling would bring the enacted figure to about $3.9T.
+The ARA's figure covers the scored proposals of its first two phases; the few not yet scored are outside it. Its universal coverage (Phase III) begins after FY2039, so it isn't in the $1.5T, while DSA's universal healthcare is costed from FY2030. "As enacted" is the 2025 tax and spending law (P.L. 119-21), which carries out much of the Mandate's tax and benefit agenda. CBO puts it at $4.1T with interest over FY2025–2034; moved into the FY2030–2039 window by the same rules, it's about $5.0T. It comes out higher than the Mandate as written because the tax cuts passed and the deepest offsets (Medicaid block grants, full repeal of the energy credits) didn't. Tariffs are left out because the Mandate's trade chapter argues both sides; the tariffs left after the Supreme Court's IEEPA ruling would bring the enacted figure to about $3.9T.
 
 **What the money buys.** A deficit number alone punishes ambition, so here's what each program spends, how much it pays for itself, and what it delivers.
 
@@ -187,7 +187,7 @@ Main sources for this section: Urban Institute and Mercatus on Medicare for All;
 
 **The American Renewal Agenda**
 
-- **Strongest:** the only one of the three with legal text, a cost estimate and a sequence for nearly every issue. Its published fiscal model puts the whole agenda at about $1.5 trillion over ten years, below the $4.1 trillion the Congressional Budget Office assigns the 2025 tax law. Run through the same model, Project 2025 comes to $4.4 to $5.0 trillion. Parts already have traction: first-contract mediation passed the House with Republican votes, and Supreme Court term limits poll at 78%.
+- **Strongest:** the only one of the three with legal text, a cost estimate and a sequence for nearly every issue. Its published fiscal model puts the scored proposals of its first two phases at about $1.5 trillion over ten years, below the $4.1 trillion the Congressional Budget Office assigns the 2025 tax law over FY2025–2034. Run through the same model, Project 2025 comes to $4.4 to $5.0 trillion. Parts already have traction: first-contract mediation passed the House with Republican votes, and Supreme Court term limits poll at 78%.
 - **Weakest:** its scores are self-assessed, its bills haven't been reviewed by licensed counsel, and its fiscal figures aren't an official score. Three of its proposals need constitutional amendments, its spending outside healthcare and paid leave has no dedicated revenue, and as the newest of the three it hasn't been tested by a campaign.
 
 **DSA: *Workers Deserve More!***
@@ -217,10 +217,10 @@ Main sources for this section: Urban Institute and Mercatus on Medicare for All;
 | Governing readiness | **ARA** | 62/70 | 14/70 | 30/70 |
 | Track record | **ARA**, narrowly | US precedent for all ten issues; term limits poll 78% | No US precedent for its climate or defense positions; flagship goals poll well | Shown by implementation; plan polls 57% unfavorable |
 | Constitutional exposure | **Project 2025** | 3 amendments, 2 drafted | 5+, plus a new constitution | None, but its main tools are in litigation |
-| Ten-year cost | **ARA** | +$1.5T, ~60% self-financed | +$78.8T, ~7% self-financed | +$4.4T written; +$5.0T enacted |
+| Ten-year cost | **ARA** | +$1.5T for Phases I–II, ~60% self-financed | +$78.8T, ~7% self-financed | +$4.4T written; +$5.0T enacted |
 | Already carried out | **Project 2025** | Not yet | Nothing nationally | About half |
 
-**Winner: The American Renewal Agenda.** It leads on three of five measures. The two it loses, it loses to Project 2025 for reasons that cut both ways: Project 2025 needs no amendments because it relies on executive action the next president can reverse, and more of it has been carried out because it has had a sympathetic administration, while the ARA, first published in November 2026, hasn't had one yet. It's the only one of the three that could be handed to a congressional office tomorrow as bills, with a cost, a way to pay for most of it and an order of operations. It reaches for a goal as big as universal coverage without leaving the cost unanswered, for less than a third of what the 2025 tax law adds in the same window.
+**Winner: The American Renewal Agenda.** It leads on three of five measures. The two it loses, it loses to Project 2025 for reasons that cut both ways: Project 2025 needs no amendments because it relies on executive action the next president can reverse, and more of it has been carried out because it has had a sympathetic administration, while the ARA, first published in November 2026, hasn't had one yet. It's the only one of the three that could be handed to a congressional office tomorrow as bills, with a cost, a way to pay for most of it and an order of operations. It reaches for a goal as big as universal coverage with the long-run cost estimated and the steps in order, and its first two phases add less than a third of what the 2025 tax law adds in the same window.
 
 **Second: Project 2025.** It wins on what has already happened, and nothing here should understate that: roughly half carried out, no amendments needed. It places second because of how it got there: executive orders that can be reversed and are being litigated, no bill text or cost estimate of its own, and an enacted tax law that adds more to the debt than its own blueprint did.
 
