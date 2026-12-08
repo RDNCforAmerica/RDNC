@@ -33,7 +33,7 @@ This compares three policy programs: what each proposes, how far each goes towar
 
 **Documents compared:**
 
-- The American Renewal Agenda, December 2026 edition (269 pages).
+- The American Renewal Agenda, December 2026 edition (270 pages).
 - DSA's national program, *Workers Deserve More!*, released July 14, 2026 (19 pages). Drafted by a member committee and approved by DSA's National Political Committee.
 - Project 2025's *Mandate for Leadership: The Conservative Promise* (Heritage Foundation, 2023; 887 numbered pages). Its 180-day playbook was never published, so it is not assessed.
 

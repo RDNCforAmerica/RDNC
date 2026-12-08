@@ -2,11 +2,11 @@
 
 *White paper · December 2026 · as of Dec 7, 2026*
 
-*Written by a private American citizen with Claude (Anthropic). Independent review by GPT (OpenAI). Published by the Reform Democrats of the New Commonwealth (RDNC), a citizen think tank.*
+*Written by a private American citizen with Claude (Anthropic). Adversarial review by a second AI model, GPT (OpenAI). Published by the Reform Democrats of the New Commonwealth (RDNC), a citizen think tank.*
 
 ## Abstract
 
-This paper describes Project ARA and what it shows. The American Renewal Agenda is a complete governing plan for the United States. Its December 2026 edition holds 112 scored and sourced proposals in 14 policy areas, 16 draft bills and six standalone measures, model texts for every executive action, a thirty-year implementation sequence, a fiscal model anyone can rerun, a constitutional and procedural review of every bill, and a register of the 591 sources it cites, each checked against the claim it supports. It runs to 269 pages and is free for anyone to use.
+This paper describes Project ARA and what it shows. The American Renewal Agenda is a complete governing plan for the United States. Its December 2026 edition holds 112 scored and sourced proposals in 14 policy areas, 16 draft bills and six standalone measures, model texts for every executive action, a thirty-year implementation sequence, a fiscal model anyone can rerun, a constitutional and procedural review of every bill, and a register of the 591 sources it cites, each checked against the claim it supports. It runs to 270 pages and is free for anyone to use.
 
 It was produced by one private citizen with no institutional affiliation, no staff and no funding, working with consumer AI systems.
 
@@ -57,7 +57,7 @@ The work was split by kind of decision.
 
 - **The human author** set the direction and the values, decided what belonged in the agenda and what did not, chose between options, accepted or rejected every recommendation, and decided when and how to publish.
 - **Claude (Anthropic)** did most of the research, drafting, legal and fiscal analysis, and editorial work, and held hundreds of pages consistent with each other.
-- **GPT (OpenAI)** reviewed the work independently.
+- **GPT (OpenAI)**, a second AI model, reviewed the work adversarially, prompted to find faults.
 
 The AI did not only follow instructions. Some of its contributions changed the substance. It flagged that a tax on billionaires' net worth was exposed after *Moore v. United States* (2024), and the measure was rebuilt as an income tax on gains, with a fallback if the annual inclusion is struck down. It flagged firearms provisions that current doctrine would not support, and the certificate was redrawn as shall-issue, on objective criteria, with no registry. In each case the author made the call.
 
@@ -75,7 +75,7 @@ The method that emerged is a sequence anyone can repeat:
 6. Put the proposals in an order that respects what each one depends on.
 7. Cost the whole agenda in a model that is published with its inputs.
 8. Test every bill against the Constitution and the Senate's rules, and write the fallbacks in advance.
-9. Attack the result: an internal red team, ranked by how much damage each weakness could do, an independent review by a second AI system, then a source-by-source audit.
+9. Attack the result: an internal red team, ranked by how much damage each weakness could do, adversarial reviews by a second AI model, then a source-by-source audit.
 10. Put the agenda's facts in one table, and have a program check every page against it and every legal citation against the official text of the law.
 11. Publish everything, including the tools that built it.
 
@@ -93,7 +93,7 @@ An institution can lend its reputation to a document. A citizen project has no r
 
 **The law, checked against the law.** Every citation to federal law in the bills was checked by a program against the official text of the United States Code, the file the House's Office of the Law Revision Counsel publishes, itself confirmed against an independent record of that file. The program confirms that each section cited exists and is in force, that the subsection named is there, and that each public law cited is the one the Code credits; the regulations cited were checked against the current Code of Federal Regulations. Where it found a citation to a provision that does not exist, the bill was corrected. The scripts and their report are in the build kit.
 
-**One set of facts, checked by a program.** The agenda's facts sit in one table built from the documents that own them, never typed in by hand: the counts, the bill titles and years, the phase dates, the fiscal results, the page count. Before each release a program checks the agenda and every companion piece, this paper included, against that table, and against rules for what a reviewer would otherwise have to catch by eye: wording retired by a decision, a reference to a section that does not exist, a procedure used outside its legal scope, text that no longer matches the model that produced it. The program is tested the way software is: known errors are planted in copies of the files, and it must catch every one. Its acceptance test is the 39 problems the outside reviews found in the text, and it catches all of them.
+**One set of facts, checked by a program.** The agenda's facts sit in one table built from the documents that own them, never typed in by hand: the counts, the bill titles and years, the phase dates, the fiscal results, the page count. Before each release a program checks the agenda and every companion piece, this paper included, against that table, and against rules for what a reviewer would otherwise have to catch by eye: wording retired by a decision, a reference to a section that does not exist, a procedure used outside its legal scope, text that no longer matches the model that produced it. The program is tested the way software is: known errors are planted in copies of the files, and it must catch every one. Its acceptance test is the 39 problems the second model's reviews found in the text, and it catches all of them.
 
 **Every change on the record.** No correction to the agenda is made by hand. Each is a numbered script that runs from a saved copy of the text, so it can be rerun, checked or reversed, and the scripts are in the build kit. The source guide lists every sentence changed in the edition, with what it said before, what it says now and why. Where the text reports a number, the number is generated from its source wherever it can be (the fiscal section from the model, the source counts from the register, the count of open values from the bill text) and checked against its source where it cannot.
 
@@ -101,7 +101,7 @@ An institution can lend its reputation to a document. A citizen project has no r
 
 **Plain disclosure.** The agenda says how AI was used. It reserves legislation on AI safety, liability and legal status for human drafting, because an AI system should not shape the premises of the rules that govern it. The one bill about the economics of AI carries a standing disclosure on its first page, and hands every rate and threshold in it to an independent calibration panel with limits on industry ties. The panel is written into the bill's operative text, not left in a footnote.
 
-Last, the work is attacked from outside and from inside. A second AI system, GPT, reviews it independently, and each finding is sorted the same way: an error to fix, a decision for the author, drafting for counsel, or something the document already discloses. The internal red team mattered as much as any of these checks. It found claims that were true in a narrow form and loose as written, such as "pays as it goes" and "no new income-tax burden on working people," and the agenda now says exactly the narrow version. A document that expects to be attacked is better off attacking itself first.
+Last, the work is attacked by a different AI model and from inside. GPT reviews it adversarially, prompted to find what is wrong, and each finding is sorted the same way: an error to fix, a decision for the author, drafting for counsel, or something the document already discloses. The internal red team mattered as much as any of these checks. It found claims that were true in a narrow form and loose as written, such as "pays as it goes" and "no new income-tax burden on working people," and the agenda now says exactly the narrow version. A document that expects to be attacked is better off attacking itself first.
 
 ## 5. What it demonstrates
 
@@ -136,7 +136,7 @@ A plan produced this way can be built to be used differently from an institution
 A proof of concept that hides its limits is a sales pitch. These are the ones that matter.
 
 - **No formal legal review.** The bills are drafted with current doctrine in mind and carry notes on where the legal risk sits, but no licensed legislative counsel has reviewed them. The executive texts have not been reviewed by government counsel. Amounts, rates, thresholds and dates are left marked \[TBD\] for counsel and budget scorekeepers to set.
-- **Known open drafting.** The universal coverage bill now sets which program pays first, but its contribution rates, provider rates, cost-sharing limits and reserve target are not yet set, and its operating agreements with Medicare, Medicaid, TRICARE, the VA and the Indian Health Service remain to be written. The binding first-contract arbitration in the workforce bill has not had dedicated constitutional research.
+- **Known open drafting.** The universal coverage bill now sets which program pays first, but its contribution rates, provider rates, cost-sharing limits and reserve target are not yet set, and its operating agreements with Medicare, Medicaid, TRICARE, the VA and the Indian Health Service remain to be written, and counsel has yet to settle the legal basis of its State contribution. The binding first-contract arbitration in the workforce bill has not had dedicated constitutional research.
 - **No official score.** The fiscal case follows the Congressional Budget Office's conventions and shows its work, but only CBO and the Joint Committee on Taxation produce official scores.
 - **No peer review.** The scores are the project's own assessment under a published rubric. They may hold errors, and almost certainly hold biases that no one inside the project can see. The rubric also makes a value choice openly: it counts benefits that reach lower- and middle-income Americans as more valuable than the same total benefit concentrated at the top.
 - **AI can be wrong.** The source audit found real errors and corrected them. It did not make the document error-free. Each finding now cites a source, but a source can be misread or overtaken by events, and the agenda's own analysis rests on judgment; the source guide marks those lines.
