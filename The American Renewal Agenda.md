@@ -2,7 +2,7 @@
 
 ## Project ARA
 
-**A governing framework in one volume — 112 scored, sourced proposals, 16 draft bills, the implementation sequence, and the fiscal case.**
+**A governing framework in one volume — 112 proposals, 16 draft bills, the implementation sequence, and the fiscal case, with the scores and sources behind them.**
 
 *December 2026 edition*
 
@@ -11,7 +11,7 @@ Healthcare. Education. Infrastructure.
 |                    |                                      |
 |--------------------|--------------------------------------|
 |**112** Proposals   |**16** Draft bills |
-|**591** Sources cited|**14** Policy categories        |
+|**667** Sources cited|**14** Policy categories        |
 
 *Authored and published by the Reform Democrats of the New Commonwealth*
 
@@ -25,7 +25,7 @@ The American Renewal Agenda (Project ARA) is the single consolidated public edit
 
 It is built as a citable governing roadmap rather than a campaign pamphlet. Project 2025 showed that a detailed, sequenced plan prepared in advance is a powerful political instrument. This agenda takes the same approach in the public interest: scored and sourced so it can be audited, and published in full so it can be adopted, criticized, and improved by anyone.
 
-**What is finished, and what is not.** The policy framework — the proposals, their scores and sources, the implementation sequence, and the fiscal and constitutional analysis — is complete for this edition. The bills in Part IX are draft legislation: their structure and provisions are written, but the dollar amounts, rates, thresholds, and dates marked [TBD] must be set by legislative counsel, agency technical staff, and the Congressional Budget Office before any bill is introduced. The executive-action texts in Part VIII are model instruments that have not been reviewed by government counsel. Facts, figures, and legal status are current as of October 2026 unless a later date is given. Every cited source was checked against the sentence that cites it, and every citation in the bills against the official U.S. Code, by December 7, 2026, the date the Source Reference Guide carries. Part VII lists the pending matters to re-check.
+**What is finished, and what is not.** The policy framework — the proposals, their scores and sources, the implementation sequence, and the fiscal and constitutional analysis — is complete for this edition. The bills in Part IX are draft legislation: their structure and provisions are written, but the dollar amounts, rates, thresholds, and dates marked [TBD] must be set by legislative counsel, agency technical staff, and the Congressional Budget Office before any bill is introduced. The executive-action texts in Part VIII are model instruments that have not been reviewed by government counsel. Facts, figures, and legal status are current as of October 2026 unless a later date is given. Every cited source was checked against the sentence that cites it, and every citation in the bills against the official U.S. Code, by December 8, 2026, the date the Source Reference Guide carries. Part VII lists the pending matters to re-check.
 
 **How to read this document:** The volume has five sections — The Case (Parts I–II), The Platform (Parts III–V), The Analysis (Parts VI–VII), The Texts (Parts VIII–IX), and Reference (Parts X–XII and the glossary). The section name appears in every page header. Parts I–II make the argument and state the principles. Part III is the scored framework at a glance — all 112 proposals. Part IV is the implementation sequence, with the Day-1 cabinet briefing. Part V explains every proposal in depth, with the evidence behind each score. Part VI makes the fiscal-feasibility case. Part VII tests every bill against the Constitution and the Senate's rules. Part VIII supplies model texts for the executive actions. Part IX is the legislative core: a summary card and the draft text of every bill. Part X documents the scoring methodology, Part XI is the source register, and Part XII is a note on method and authorship, followed by a glossary of terms and abbreviations.
 
@@ -103,12 +103,12 @@ Healthcare, education, and infrastructure are not separate issues with separate 
 
 Infrastructure here includes the homes people live in. Housing rests on the same land, permits, and public works as energy, transport, and water, and the agenda treats it as part of the same pillar.
 
-> **Most of the policies in this framework are not experiments. They exist and function in comparable advanced democracies, and where a proposal is genuinely new, its score says so. The question is not whether they work. It is how to build the political path from here to there.**
+> **Most of the policies in this framework are not experiments. They exist and function in comparable advanced democracies, and where a proposal is genuinely new, its evidence score says so. The question is not whether they work. It is how to build the political path from here to there.**
 
 ## What This Agenda Is — and Is Not
 
 - **It is not a party platform.** It is a governing vision for anyone — of any party or none — who believes government should work for the people it serves. It was authored by reform Democrats; it belongs to whoever will carry it.
-- **It is not a collection of wish-list items.** Every proposal is sequenced by feasibility and societal benefit, organized into implementation phases, and accompanied by defense strategies and fallback positions. It is designed to survive contact with political reality.
+- **It is not a collection of wish-list items.** Every proposal is sequenced by feasibility and by what it depends on, organized into implementation phases, and accompanied by defense strategies and fallback positions. It is designed to survive contact with political reality.
 - **It is not anti-business.** It is pro-competition. The antitrust provisions, the data-ownership framework, the patent reform proposals — these are designed to make markets work better for more people, not to eliminate them.
 - **It is not anti-military.** It is pro-national-security-broadly-defined. A nation whose grid is vulnerable, whose semiconductor supply chain depends on adversaries, and whose infrastructure is crumbling is not a secure nation — regardless of how large its defense budget is.
 
@@ -180,19 +180,19 @@ A governing plan should be able to answer its strongest objections in plain term
 
 **Is it too ambitious?** It is not attempted all at once. Three phases over thirty years: a five-year foundation of cost-of-living relief, anti-corruption, infrastructure, and automatic recession protection; then structural expansion of what has proven itself; then systemic change once those gains are secure. Nothing is promised before the conditions for it exist.
 
-**Can the country afford it?** The fiscal case in Part VI is built line by line to the rules the Congressional Budget Office uses, with every assumption and source shown and a published model anyone can rerun. Where credible estimates disagree, it takes the higher cost and the lower revenue, and it counts the billionaire income tax only at a risk-weighted value because a court could narrow it. On that basis the scored proposals of the agenda's first two phases add about $1.5 trillion to deficits over ten years, interest included, with a likely range of $1.1 trillion to $1.9 trillion; the few proposals not yet scored (listed in Part VI) and universal coverage, which begins in Phase III after the window, are outside that total. That is well under what the 2025 tax law adds: $4.1 trillion over FY2025–2034 by CBO's count, and about $5.0 trillion moved into the same FY2030–2039 window by the same rules. Paid leave pays for itself, ending Medicare overbilling pays for the coverage bridge, corporations pay a 23% rate (still below the 35% in force before 2018), and the Phase II family programs may spend only what their revenue brings in. It is not deficit-neutral, and Part VI says so; revenue measures come before new spending. The status quo is not free either: Americans pay far more for healthcare than any comparable country, and hundreds of billions in owed taxes go uncollected each year.
+**Can the country afford it?** The fiscal case in Part VI is built line by line to the rules the Congressional Budget Office uses, with every assumption and source shown and a published model anyone can rerun. Where credible estimates disagree, it takes the higher cost and the lower revenue, and it counts the billionaire income tax only at a risk-weighted value because a court could narrow it. On that basis the scored proposals of the agenda's first two phases add about $1.5 trillion to deficits over ten years, interest included, with a likely range of $1.1 trillion to $1.8 trillion; the few proposals not yet scored (listed in Part VI) and universal coverage, which begins in Phase III after the window and has no cost estimate yet for this design, are outside that total. It would be about $2.0 trillion without the two Medicare payment offsets, the line most likely to meet resistance, and the yearly effect is still rising when the window closes, at about $246 billion in 2039 (Part VI). That is well under what the 2025 tax law adds: $4.1 trillion over FY2025–2034 by CBO's count, and about $5.0 trillion moved into the same FY2030–2039 window by the same rules. Paid leave pays for itself, ending Medicare overbilling pays for the coverage bridge, corporations pay a 23% rate (still below the 35% in force before 2018), and the Phase II family programs may spend only what their revenue brings in. It is not deficit-neutral, and Part VI says so; revenue measures come before new spending. The status quo is not free either: Americans pay far more for healthcare than any comparable country, and hundreds of billions in owed taxes go uncollected each year.
 
-**Will it raise taxes on working people?** No income-tax rate rises for anyone earning under $400,000. New revenue comes from closing loopholes used by the very wealthy, taxing billionaires' investment gains as income, a levy on the largest digital platforms, a corporate rate of 23% — still well below the 35% in force before 2018 — and enforcement aimed at incomes over $400,000, with a statutory bar on raising audit rates below that line. Workers would see one new contribution, in Phase II: a paid-leave premium of under 1% of wages, split equally with employers and set each year no higher than the program needs, which buys a benefit they can draw on, as in the states that already run such programs. Economists differ on how much of a corporate tax workers ultimately bear; the same households are the ones the agenda's lower health, childcare, and filing costs are aimed at.
+**Will it raise taxes on working people?** Income-tax rates, no: none rises for anyone earning under $400,000. New revenue comes from closing loopholes used by the very wealthy, taxing billionaires' investment gains as income, a levy on the largest digital platforms, a corporate rate of 23% — still well below the 35% in force before 2018 — and enforcement aimed at incomes over $400,000, with a statutory bar on raising audit rates below that line. Payroll contributions, yes, in three places, and each pays for something named. In Phase II, a paid-leave premium of under 1% of wages, split equally with employers and set each year no higher than the program needs, buys a benefit workers can draw on, as in the states that already run such programs. Under S-6, the Social Security tax also applies to earnings above $250,000, which reaches people earning between $250,000 and $400,000; that money goes only to Social Security. And if Congress starts universal coverage in Phase III, a healthcare contribution on all wages pays for it, the way Medicare's hospital insurance is paid for, reaching its full rate in year nine at a rate Congress sets. That is the largest tax question in the agenda. For anyone who moves to the Fund, the contribution takes the place of premiums: the Fund charges none and caps cost-sharing by income. Everyone pays it, including people who keep a private plan, because a public plan that mostly sick people join cannot pay its way. Whether a household comes out ahead depends on the rate, so the estimate made before Congress sets the start date must show who pays more and who pays less (Part VII). Economists differ on how much of a corporate tax workers ultimately bear; the same households are the ones the agenda's lower health, childcare, and filing costs are aimed at.
 
-**Is this socialism?** The proposals exist and work in countries such as Germany, Canada, Australia, Japan, Denmark, and the United Kingdom. A public health option alongside private insurance is not a takeover; antitrust enforcement is a tradition as old as Theodore Roosevelt; pre-filled tax returns are standard across most advanced tax systems. The test the agenda applies is evidence, not ideology — and free-market conservatives and progressives alike have long opposed the capture of government by concentrated interests.
+**Is this socialism?** The proposals exist and work in countries such as Germany, Canada, Australia, Japan, Denmark, and the United Kingdom. A public health option alongside private insurance is not a takeover; antitrust enforcement is a tradition as old as Theodore Roosevelt; pre-filled tax returns are standard across most advanced tax systems. The agenda tests each proposal against the record of comparable democracies, and Part X says openly which values its scores weigh. Free-market conservatives and progressives alike have long opposed the capture of government by concentrated interests.
 
-**Have these ideas been tried?** Most have been tried almost everywhere except here, and Part V documents the international record for every proposal. Where a proposal is genuinely new, its Global Precedent score says so.
+**Have these ideas been tried?** Most have been tried almost everywhere except here, and Part V documents the international record for every proposal. Where a proposal is genuinely new, its evidence score says so.
 
 **Does it weaken national defense?** It treats national security broadly: a Pentagon that can pass an audit, less dependence on contractors, stronger cyber defenses, and the domestic grid, supply chains, and semiconductor capacity that are themselves security assets.
 
 **Will it survive the courts?** Part VII tests every bill against current constitutional doctrine and the Senate's reconciliation rules, including the 2025–26 Supreme Court decisions. No design depends on protections the Court has removed, the riskiest provisions are identified by name, and each carries a prepared fallback.
 
-**Who decides the scores?** The method in Part X is public and applied identically to this agenda, to Project 2025, and to the 2024 Democratic platform — and it does not always favor this agenda. Anyone can apply it and check the work. Independent scoring is invited: any person or organization may apply the published method to all three agendas, and outside scores will be reported beside the agenda's own.
+**Who decides the scores?** The method in Part X is public, and the scores are labeled as the project's own judgments, with the reason and sources for each one published. Each proposal gets two scores. Case strength judges how strong the case is that a proposal works and can be done, drawing evidence from the 38 OECD democracies, U.S. States and cities, and rigorous studies wherever they were done. Agenda fit judges how much good a proposal does and who gains, and that second part is the agenda's own value: more weight for benefits that reach lower- and middle-income households. The method says so and keeps that value out of case strength. Scores one band apart are within the method's error. Anyone can apply it and check the work. Independent scoring is invited, and outside scores will be reported beside the agenda's own.
 
 **Does it cut Medicare?** No. The bill bars any change to Medicare Advantage enrollees' benefits, premium protections, or cost-sharing limits. What changes is how much insurers and hospitals are paid: Medicare Advantage plans can no longer be overpaid for overstated diagnoses, and hospital-owned outpatient departments are paid the same as a doctor's office for the same service, which lowers patients' coinsurance. Rural, critical-access, and sole-community hospitals are exempt, and the same title makes rural health funding permanent. Both changes appear in the Congressional Budget Office's own list of deficit-reduction options.
 
@@ -200,7 +200,7 @@ A governing plan should be able to answer its strongest objections in plain term
 
 **Does childcare depend on the billionaire tax surviving in court?** The first stage does not. The Phase I childcare credit, capping costs at 7% of income for families up to about three times the poverty line, is paid for within its own bill. The Phase II expansion to nearly every family grows as fast as Phase II revenue allows, and no family's credit is ever reduced.
 
-**What about the trillions for universal coverage?** Estimates of $32–38 trillion over ten years are federal costs that largely replace what families and employers already pay in premiums and out-of-pocket costs; in the same studies, total national health spending ranges from about $0.7 trillion lower to $0.3 trillion higher in a single year. Universal coverage is Phase III, outside the ten-year window, and begins on a date Congress sets in the Act; once it is set, readiness reports cannot delay it.
+**What about the trillions for universal coverage?** Estimates of about $33–39 trillion over ten years, made for single-payer designs, are federal costs that largely replace what families and employers already pay in premiums and out-of-pocket costs; in the same studies, total national health spending ranges from about $0.7 trillion lower to $0.3 trillion higher in a single year. This agenda's own design, a Fund beside private and employer plans paid for by a healthcare contribution on all wages, has no cost estimate yet: the UCT Act requires readiness reports with a 30-year projection before coverage begins, and Part VII says what the estimate must show. Universal coverage is Phase III, outside the ten-year window, and begins on a date Congress sets in the Act; once it is set, readiness reports cannot delay it.
 
 **Was this written by AI?** It was written by a human author with AI assistance, disclosed in Part XII. The policy choices are the author's, the sources are public and checked line by line in the companion Source Reference Guide, and legislation on AI safety is reserved for human drafting.
 
@@ -224,24 +224,21 @@ Across every decision, material environmental effects are identified and weighed
 
 # PART III — The Policy Framework
 
-*112 proposals across 14 categories, each scored on three axes. Aggregate Score = (GP + UT + B) ÷ 1.5.*
+*112 proposals across 14 categories. Each scored proposal carries two scores, case strength and agenda fit, read in bands (Part X).*
 
 -----
 
 
 ## The Core Agenda
 
-The full framework runs thirty years. A first term needs a shorter list. The Core Agenda is that list: twelve priorities built from twenty-two proposals, plus the first-term stage of one more, that meet two tests at once.
-
-- **Critical.** Each scores 4 or 5 for Societal Benefit, or answers a fixed deadline — the Social Security shortfall projected for late 2032.
-- **Adoptable now.** Each has documented public support across party lines or a bipartisan legislative record, and each has drafted text in a bill or standalone vehicle scheduled for the first Congress of the term.
+The full framework runs thirty years. A first term needs a shorter list. The Core Agenda is that list: twelve priorities built from twenty-two proposals, plus the first-term stage of one more. Each has documented public support across party lines or a bipartisan legislative record, and each has drafted text in a bill or standalone vehicle scheduled for the first Congress of the term. Social Security is among them because its shortfall arrives in late 2032.
 
 Every proposal in this document carries one of three marks, used in the scored table below and on each proposal in Part V.
 
 |Mark|What it means|Proposals|
 |---|---|---|
-|◆ **Core**|Critical and adoptable now: the first-term agenda.|22|
-|● **Build**|Sound and scored, but needs a Core win, a later window, or more groundwork first.|80|
+|◆ **Core**|Adoptable now, with support across party lines and drafted text: the first-term agenda.|22|
+|● **Build**|Sound, but needs a Core win, a later window, or more groundwork first.|80|
 |○ **Long horizon**|Phase III or constitutional-amendment proposals that depend on what earlier phases prove.|10|
 
 |Priority|Proposals and vehicle|Why it matters|Evidence it can pass|
@@ -267,17 +264,17 @@ One entry is a stage, not a whole proposal: the coverage bridge is the Phase I s
 
 The three pillars — healthcare, education, infrastructure — are the public frame; the fourteen categories below are the full architecture, and each one serves at least one pillar.
 
-Each proposal's tier mark (◆ Core, ● Build, ○ Long horizon) follows its vehicle line. Each proposal carries three axis scores — **Global Precedent (GP)**, **US Transition Difficulty (UT)**, and **Societal Benefit (B)**, each 1–5 — and a Priority Score on a 10-point scale. The anchor line gives the legislative or executive vehicle; an arrow (→) marks a proposal enacted in stages across bills.
+Each proposal's tier mark (◆ Core, ● Build, ○ Long horizon) follows its vehicle line. Each scored proposal carries two scores (Part X): **case strength**, from the evidence that it works (E, counted twice), the path from here (T) and legal durability (L); and **agenda fit**, from reach (R) and who gains (W), the agenda's own value. Each measure is scored 1–5, both scores run to 10, and both are read in bands: Strong, Solid, Mixed and Weak. The anchor line gives the legislative or executive vehicle; an arrow (→) marks a proposal enacted in stages across bills.
 
 | Phase | Proposals | Cumulative |
 |---|---|---|
-| Phase I (Years 0–5) | 68 | 68 |
-| Phase II (Years 5–15) | 33 | 101 |
+| Phase I (Years 0–5) | 67 | 67 |
+| Phase II (Years 5–15) | 34 | 101 |
 | Phase III (Years 15–30) | 11 | 112 |
 
 A proposal enacted in stages (→) is counted once, under its principal stage; its row and card show both its first and its final phase. Social Security is the clearest case: the Social Security bill (S-6) is Phase I work, due before the late-2032 shortfall, while integration with children's investment accounts waits for Phase III.
 
-**Average Priority Score: 7.38.**
+**Case strength: 22 Strong · 37 Solid · 43 Mixed · 9 Weak. Agenda fit: 38 Strong · 23 Solid · 26 Mixed · 24 Weak.** P44 is scored once its text is drafted.
 
 -----
 
@@ -285,21 +282,21 @@ A proposal enacted in stages (→) is counted once, under its principal stage; i
 
 *Corporate capture, wage stagnation, tax equity — the cost of living is a policy failure, not a market outcome.*
 
-|Proposal|GP|UT|B|Score|Phase|
+|Proposal|Case strength|Agenda fit|E · T · L|R · W|Phase|
 |---|---|---|---|---|---|
-|**P1 · IRS Reform, Statutory Direct File & Pre-Filled Returns** — Bill 1 COLT Act, Title I ◆|★★★★★|★★★☆☆|★★★★☆|**8.0**|Ph I|
-|**P2 · Antitrust Enforcement & Corporate Accountability** — Bill 3A ACFM Act Part A, Title V ●|★★★★☆|★★★☆☆|★★★★☆|**7.3**|Ph I|
-|**P3 · Ban Waste Export** — Executive (EPA rulemaking) ●|★★★★☆|★★★☆☆|★★★☆☆|**6.7**|Ph I|
-|**P4 · Close Wealth Accumulation Loopholes** — Bill 5 BWDS Act, Title III ●|★★★★☆|★★☆☆☆|★★★★★|**7.3**|Ph II|
-|**P5 · Billionaire Income Tax & Digital Services Levy** — Bill 5 BWDS Act, Title II (billionaire income tax) and Title I (digital services levy) ●|★★★☆☆|★★☆☆☆|★★★★★|**6.7**|Ph II|
-|**P6 · US Sovereign AI & Autonomous Systems Wealth Fund** — Bill 10 AIPE Act, Secs. 4–7 ●|★★★☆☆|★★★★☆|★★★★★|**8.0**|Ph II|
-|**P7 · Universal Benefit & Wage Floor Indexing Act** — Bill 16 ECFA, Title I ◆|★★★★★|★★★★☆|★★★★★|**9.3**|Ph I|
-|**P8 · Automatic Countercyclical Stabilization Act** — Bill 16 ECFA, Title II ◆|★★★☆☆|★★★★☆|★★★★★|**8.0**|Ph I|
-|**P9 · SAFE Banking Act Adoption** — Bill 3A ACFM Act Part A, Title VII ●|★★★★☆|★★★★☆|★★★★☆|**8.0**|Ph I|
-|**P10 · Disruptive Technology Incentive Mechanism Design Act** — Bill 2 IIC Act, Title II ●|★★★★☆|★★★★☆|★★★★☆|**8.0**|Ph I|
-|**P11 · Debt-Equity Tax Parity Act** — Bill 5 BWDS Act, Title IV ●|★★★★☆|★★★☆☆|★★★☆☆|**6.7**|Ph II|
-|**P12 · Industrial Commons Preservation Act** — Bill 2 IIC Act, Title II ●|★★★★☆|★★★★☆|★★★★☆|**8.0**|Ph I|
-|**P13 · National Dual Apprenticeship Pipeline Act** — Bill 1 COLT Act, Title V ●|★★★★★|★★★★☆|★★★★☆|**8.7**|Ph I|
+|**P1 · IRS Reform, Statutory Direct File & Pre-Filled Returns** — Bill 1 COLT Act, Title I ◆|**8.5** Strong|**8** Strong|5 · 4 · 3|4 · 4|Ph I|
+|**P2 · Antitrust Enforcement & Corporate Accountability** — Bill 3A ACFM Act Part A, Title V ●|**6.5** Mixed|**8** Strong|3 · 3 · 4|4 · 4|Ph I|
+|**P3 · Ban Waste Export** — Executive (EPA rulemaking) ●|**6.5** Mixed|**5** Weak|3 · 3 · 4|2 · 3|Ph I|
+|**P4 · Close Wealth Accumulation Loopholes** — Bill 5 BWDS Act, Title III ●|**7.5** Solid|**8** Strong|4 · 3 · 4|3 · 5|Ph II|
+|**P5 · Billionaire Income Tax & Digital Services Levy** — Bill 5 BWDS Act, Title II (billionaire income tax) and Title I (digital services levy) ●|**4.5** Weak|**7** Solid|2 · 3 · 2|3 · 4|Ph II|
+|**P6 · US Sovereign AI & Autonomous Systems Wealth Fund** — Bill 10 AIPE Act, Secs. 4–7 ●|**6.5** Mixed|**7** Solid|3 · 3 · 4|3 · 4|Ph II|
+|**P7 · Universal Benefit & Wage Floor Indexing Act** — Bill 16 ECFA, Title I ◆|**9.0** Strong|**9** Strong|5 · 3 · 5|4 · 5|Ph I|
+|**P8 · Automatic Countercyclical Stabilization Act** — Bill 16 ECFA, Title II ◆|**8.5** Strong|**8** Strong|4 · 4 · 5|4 · 4|Ph I|
+|**P9 · SAFE Banking Act Adoption** — Bill 3A ACFM Act Part A, Title VII ●|**7.5** Solid|**5** Weak|3 · 4 · 5|2 · 3|Ph I|
+|**P10 · Disruptive Technology Incentive Mechanism Design Act** — Bill 2 IIC Act, Title II ●|**8.0** Strong|**6** Mixed|4 · 4 · 4|3 · 3|Ph I|
+|**P11 · Debt-Equity Tax Parity Act** — Bill 5 BWDS Act, Title IV ●|**7.5** Solid|**5** Weak|3 · 4 · 5|2 · 3|Ph II|
+|**P12 · Industrial Commons Preservation Act** — Bill 2 IIC Act, Title II ●|**6.0** Mixed|**5** Weak|2 · 4 · 4|2 · 3|Ph I|
+|**P13 · National Dual Apprenticeship Pipeline Act** — Bill 1 COLT Act, Title V ●|**7.0** Solid|**7** Solid|4 · 3 · 3|3 · 4|Ph I|
 
 -----
 
@@ -307,19 +304,19 @@ A proposal enacted in stages (→) is counted once, under its principal stage; i
 
 *The foundations of a functional life. Universal in comparable democracies. Non-negotiable in a serious governing agenda.*
 
-|Proposal|GP|UT|B|Score|Phase|
+|Proposal|Case strength|Agenda fit|E · T · L|R · W|Phase|
 |---|---|---|---|---|---|
-|**P14 · Restore Public Health Infrastructure & Biomedical Accountability** — Standalone S-3 ●|★★★★★|★★★☆☆|★★★★★|**8.7**|Ph I|
-|**P15 · Affordable, Available Childcare** — Bill 1 COLT Act, Title II — Phase I stage → Bill 4 FSW Act, Title I — Phase II stage ◆|★★★★★|★★★☆☆|★★★★★|**8.7**|Ph I → II|
-|**P16 · Universal Basic Investment for Children (Trump Account Progressive Top-Up)** — Bill 4 FSW Act, Title V ●|★★★☆☆|★★★★☆|★★★★★|**8.0**|Ph II|
-|**P17 · Non-Profit Prison System** — Executive (DOJ + state incentives) ●|★★★★☆|★★★☆☆|★★★★☆|**7.3**|Ph II|
-|**P18 · Drug Rescheduling & Harm Reduction** — Executive (DEA/HHS rulemaking) → Bill 14 SCPS Act, Title VI ●|★★★★☆|★★★☆☆|★★★★☆|**7.3**|Ph II|
-|**P19 · Universal Government-Funded Healthcare** — Bill 1 COLT Act, Title IV — bridge → Bill 6 POHE Act (public option: rural and small-business pools first; statutory expansion trigger) — Phase II stage → Bill 9 UCT Act (universal coverage by age band) ○|★★★★★|★☆☆☆☆|★★★★★|**7.3**|Ph I → III|
-|**P20 · Bodily Autonomy Legal Framework** — Legislation and constitutional amendment track (text to be drafted) ○|★★★★☆|★★☆☆☆|★★★★★|**7.3**|Ph III|
-|**P21 · Social Security Modernization** — Standalone S-6 Social Security Protection Act — first stage, before the late-2032 depletion date → Phase III integration with Universal Basic Investment ◆|★★★☆☆|★★☆☆☆|★★★★☆|**6.0**|Ph I → III|
-|**P22 · Emerging Reproductive Technology Protection & Oversight Act** — Standalone S-1 ●|★★★★★|★★★☆☆|★★★☆☆|**7.3**|Ph I|
-|**P23 · Rural Health Access Stabilization Act** — Bill 1 COLT Act, Title IV ◆|★★★☆☆|★★★★★|★★★★★|**8.7**|Ph I|
-|**P24 · Ground Ambulance Billing Protection & EMS Stabilization Act** — Bill 1 COLT Act, Title IV ◆|★★★☆☆|★★★☆☆|★★★★☆|**6.7**|Ph I|
+|**P14 · Restore Public Health Infrastructure & Biomedical Accountability** — Standalone S-3 ●|**6.5** Mixed|**7** Solid|3 · 3 · 4|4 · 3|Ph I|
+|**P15 · Affordable, Available Childcare** — Bill 1 COLT Act, Title II — Phase I stage → Bill 4 FSW Act, Title I — Phase II stage ◆|**8.5** Strong|**9** Strong|4 · 4 · 5|4 · 5|Ph I → II|
+|**P16 · Universal Basic Investment for Children (Trump Account Progressive Top-Up)** — Bill 4 FSW Act, Title V ●|**8.5** Strong|**9** Strong|4 · 4 · 5|4 · 5|Ph II|
+|**P17 · Non-Profit Prison System** — Executive (DOJ + state incentives) ●|**7.0** Solid|**8** Strong|3 · 3 · 5|3 · 5|Ph II|
+|**P18 · Drug Rescheduling & Harm Reduction** — Executive (DEA/HHS rulemaking) → Bill 14 SCPS Act, Title VI ●|**6.5** Mixed|**8** Strong|3 · 3 · 4|4 · 4|Ph II|
+|**P19 · Universal Government-Funded Healthcare** — Bill 1 COLT Act, Title IV — bridge → Bill 6 POHE Act (public option: rural and small-business pools first; statutory expansion trigger) — Phase II stage → Bill 9 UCT Act (universal coverage by age band) ○|**7.5** Solid|**9** Strong|5 · 2 · 3|5 · 4|Ph I → III|
+|**P20 · Bodily Autonomy Legal Framework** — Legislation and constitutional amendment track (text to be drafted) ○|**6.0** Mixed|**9** Strong|4 · 2 · 2|5 · 4|Ph III|
+|**P21 · Social Security Modernization** — Standalone S-6 Social Security Protection Act — first stage, before the late-2032 depletion date → Phase III integration with Universal Basic Investment ◆|**7.5** Solid|**10** Strong|4 · 2 · 5|5 · 5|Ph I → III|
+|**P22 · Emerging Reproductive Technology Protection & Oversight Act** — Standalone S-1 ●|**6.5** Mixed|**4** Weak|3 · 3 · 4|2 · 2|Ph I|
+|**P23 · Rural Health Access Stabilization Act** — Bill 1 COLT Act, Title IV ◆|**8.5** Strong|**8** Strong|4 · 4 · 5|4 · 4|Ph I|
+|**P24 · Ground Ambulance Billing Protection & EMS Stabilization Act** — Bill 1 COLT Act, Title IV ◆|**6.5** Mixed|**7** Solid|3 · 4 · 3|3 · 4|Ph I|
 
 -----
 
@@ -327,19 +324,19 @@ A proposal enacted in stages (→) is counted once, under its principal stage; i
 
 *A democracy that can be captured, gerrymandered, or flooded with foreign money is not a functioning democracy.*
 
-|Proposal|GP|UT|B|Score|Phase|
+|Proposal|Case strength|Agenda fit|E · T · L|R · W|Phase|
 |---|---|---|---|---|---|
-|**P25 · Address Gerrymandering** — Bill 3B ACFM Act Part B, Title I → Bill 11 DIR Act, Sec. 7(a) — state-legislative districts (amendment track) ●|★★★★☆|★★★☆☆|★★★★★|**8.0**|Ph I → III|
-|**P26 · National Voting Holiday** — Bill 3B ACFM Act Part B, Title II ●|★★★★☆|★★★☆☆|★★★☆☆|**6.7**|Ph I|
-|**P27 · Shutdown Accountability for Congress** — Bill 3B ACFM Act Part B, Title VII (pay) + House and Senate rules ●|★★☆☆☆|★★★☆☆|★★★★☆|**6.0**|Ph I|
-|**P28 · Local News Sustainability & Media Ownership Act** — Bill 1 COLT Act, Title VI ●|★★★★☆|★★★☆☆|★★★★★|**8.0**|Ph I|
-|**P29 · Fraud & Foreign Interference Enforcement Act** — Bill 3B ACFM Act Part B, Title VII ●|★★★★☆|★★★☆☆|★★★★☆|**7.3**|Ph II|
-|**P30 · National Firearm Standards Framework (Two-Track)** — Bill 12 NFSA, Titles I–IV ●|★★★★☆|★★★☆☆|★★★★★|**8.0**|Ph II|
-|**P31 · Voter Choice & Majority Support Act** — Bill 11 DIR Act, Sec. 7(b) ○|★★★★☆|★☆☆☆☆|★★★★☆|**6.0**|Ph III|
-|**P32 · Senate Deliberation & Accountability Standard** — Standalone S-2 ●|★☆☆☆☆|★★★★☆|★★★★☆|**6.0**|Ph I|
-|**P33 · National Popular Vote Compact — Federal Backstop** — Bill 11 DIR Act, Sec. 7(c) ○|★★★☆☆|★★★☆☆|★★★★☆|**6.7**|Ph III|
-|**P34 · Small-Donor Empowerment & Anti-Corruption Act** — Bill 3B ACFM Act Part B, Title III ●|★★★★☆|★★★☆☆|★★★★☆|**7.3**|Ph I|
-|**P35 · Voter Roll Accuracy & Registration Modernization Act** — Bill 3B ACFM Act Part B, Title II ●|★★★★★|★★★☆☆|★★★★★|**8.7**|Ph I|
+|**P25 · Address Gerrymandering** — Bill 3B ACFM Act Part B, Title I → Bill 11 DIR Act, Sec. 7(a) — state-legislative districts (amendment track) ●|**7.0** Solid|**6** Mixed|4 · 2 · 4|3 · 3|Ph I → III|
+|**P26 · National Voting Holiday** — Bill 3B ACFM Act Part B, Title II ●|**5.0** Weak|**3** Weak|1 · 3 · 5|1 · 2|Ph I|
+|**P27 · Shutdown Accountability for Congress** — Bill 3B ACFM Act Part B, Title VII (pay) + House and Senate rules ●|**6.5** Mixed|**6** Mixed|2 · 4 · 5|3 · 3|Ph I|
+|**P28 · Local News Sustainability & Media Ownership Act** — Bill 1 COLT Act, Title VI ●|**7.0** Solid|**6** Mixed|3 · 4 · 4|3 · 3|Ph I|
+|**P29 · Fraud & Foreign Interference Enforcement Act** — Bill 3B ACFM Act Part B, Title VII ●|**5.0** Weak|**5** Weak|2 · 3 · 3|2 · 3|Ph II|
+|**P30 · National Firearm Standards Framework (Two-Track)** — Bill 12 NFSA, Titles I–IV ●|**5.5** Mixed|**6** Mixed|3 · 2 · 3|3 · 3|Ph II|
+|**P31 · Voter Choice & Majority Support Act** — Bill 11 DIR Act, Sec. 7(b) ○|**6.0** Mixed|**5** Weak|3 · 2 · 4|2 · 3|Ph III|
+|**P32 · Senate Deliberation & Accountability Standard** — Standalone S-2 ●|**6.0** Mixed|**6** Mixed|2 · 3 · 5|3 · 3|Ph I|
+|**P33 · National Popular Vote Compact — Federal Backstop** — Bill 11 DIR Act, Sec. 7(c) ○|**4.0** Weak|**6** Mixed|2 · 2 · 2|3 · 3|Ph III|
+|**P34 · Small-Donor Empowerment & Anti-Corruption Act** — Bill 3B ACFM Act Part B, Title III ●|**6.5** Mixed|**6** Mixed|3 · 2 · 5|2 · 4|Ph I|
+|**P35 · Voter Roll Accuracy & Registration Modernization Act** — Bill 3B ACFM Act Part B, Title II ●|**8.0** Strong|**8** Strong|4 · 3 · 5|4 · 4|Ph I|
 
 -----
 
@@ -347,26 +344,26 @@ A proposal enacted in stages (→) is counted once, under its principal stage; i
 
 *The rules that apply to citizens must apply to representatives, corporations, and the wealthiest individuals.*
 
-|Proposal|GP|UT|B|Score|Phase|
+|Proposal|Case strength|Agenda fit|E · T · L|R · W|Phase|
 |---|---|---|---|---|---|
-|**P36 · Citizen Data Ownership Laws** — Bill 7 DRDO Act, Title I–IV ●|★★★★☆|★★★☆☆|★★★★★|**8.0**|Ph I|
-|**P37 · Ban Congressional Insider Trading** — Bill 3A ACFM Act Part A, Title I–II ◆|★★★★☆|★★★☆☆|★★★★☆|**7.3**|Ph I|
-|**P38 · Higher Standards & Accountability for Officials** — Bill 3A ACFM Act Part A, Titles I–II and IV ◆|★★★★☆|★★★☆☆|★★★★☆|**7.3**|Ph I|
-|**P39 · Full Financial Transparency for Presidents** — Bill 3A ACFM Act Part A, Title I–II ●|★★★☆☆|★★★☆☆|★★★★☆|**6.7**|Ph I|
-|**P40 · Bipartisan Oversight of Detention Facilities** — Executive (EO + congressional directive) ●|★★☆☆☆|★★★☆☆|★★★★☆|**6.0**|Ph I|
-|**P41 · Residential Ownership Fairness Act (Institutional & Foreign Acquisition)** — Bill 8 HCI Act, Title I ◆|★★★☆☆|★★★★★|★★★★☆|**8.0**|Ph I|
-|**P42 · Stricter Advertising Laws** — Bill 7 DRDO Act, Title I–IV ●|★★★★★|★★★☆☆|★★★☆☆|**7.3**|Ph I|
-|**P43 · Age & Term Limits for Officials** — Bill 3B ACFM Act Part B, Title VII — statutory part → Bill 11 DIR Act, Sec. 4 — Supreme Court part ●|★★★★☆|★★★☆☆|★★★★☆|**7.3**|Ph II → III|
-|**P44 · AI Safety & Rights Framework** — Standalone S-4 ●|★★☆☆☆|★★★☆☆|★★★★☆|**6.0**|Ph II|
-|**P45 · Patent Law Reform** — Executive (Commerce/USPTO rulemaking) ●|★★★★☆|★★☆☆☆|★★★★☆|**6.7**|Ph II|
-|**P46 · Repeal / Reform Citizens United** — Bill 11 DIR Act, Secs. 5–6 (statutory and amendment tracks) ○|★★★★☆|★☆☆☆☆|★★★★★|**6.7**|Ph III|
-|**P47 · Supreme Court Reform** — Bill 11 DIR Act, Sec. 4 ○|★★★☆☆|★★☆☆☆|★★★★★|**6.7**|Ph III|
-|**P48 · Emergency Powers, Power of the Purse & Rescission Reform Act** — Bill 3B ACFM Act Part B, Title IV ◆|★★★★☆|★★★★☆|★★★★☆|**8.0**|Ph I|
-|**P49 · Inspector General Independence & Whistleblower Protection Act** — Bill 3B ACFM Act Part B, Title V ●|★★★★☆|★★★☆☆|★★★★☆|**7.3**|Ph I|
-|**P50 · DOJ Prosecutorial Integrity & Transparency Act** — Bill 3B ACFM Act Part B, Title VII ●|★★★★☆|★★☆☆☆|★★★★☆|**6.7**|Ph II|
-|**P51 · Insurrection Act Reform Act** — Bill 3B ACFM Act Part B, Title VI ◆|★★★★☆|★★★★☆|★★★★☆|**8.0**|Ph I|
-|**P52 · Judicial Nominating Commission & Supreme Court Ethics Enforcement Act** — Bill 3B ACFM Act Part B, Title VII ●|★★★★☆|★★☆☆☆|★★★★☆|**6.7**|Ph II|
-|**P53 · Federal Right to Repair Act** — Bill 3A ACFM Act Part A, Title VIII ●|★★★★☆|★★★☆☆|★★★★☆|**7.3**|Ph I|
+|**P36 · Citizen Data Ownership Laws** — Bill 7 DRDO Act, Title I–IV ●|**6.5** Mixed|**8** Strong|3 · 3 · 4|4 · 4|Ph I|
+|**P37 · Ban Congressional Insider Trading** — Bill 3A ACFM Act Part A, Title I–II ◆|**8.0** Strong|**5** Weak|4 · 4 · 4|2 · 3|Ph I|
+|**P38 · Higher Standards & Accountability for Officials** — Bill 3A ACFM Act Part A, Titles I–II and IV ◆|**8.0** Strong|**6** Mixed|4 · 4 · 4|3 · 3|Ph I|
+|**P39 · Full Financial Transparency for Presidents** — Bill 3A ACFM Act Part A, Title I–II ●|**7.0** Solid|**5** Weak|4 · 3 · 3|2 · 3|Ph I|
+|**P40 · Bipartisan Oversight of Detention Facilities** — Executive (EO + congressional directive) ●|**7.5** Solid|**8** Strong|3 · 4 · 5|3 · 5|Ph I|
+|**P41 · Residential Ownership Fairness Act (Institutional & Foreign Acquisition)** — Bill 8 HCI Act, Title I ◆|**7.0** Solid|**7** Solid|3 · 4 · 4|3 · 4|Ph I|
+|**P42 · Stricter Advertising Laws** — Bill 7 DRDO Act, Title I–IV ●|**7.0** Solid|**6** Mixed|4 · 3 · 3|3 · 3|Ph I|
+|**P43 · Age & Term Limits for Officials** — Bill 3B ACFM Act Part B, Title VII — statutory part → Bill 11 DIR Act, Sec. 4 — Supreme Court part ●|**5.5** Mixed|**5** Weak|3 · 2 · 3|2 · 3|Ph II → III|
+|**P44 · AI Safety & Rights Framework** — Standalone S-4 ●|Not scored|Not scored|—|—|Ph II|
+|**P45 · Patent Law Reform** — Executive (Commerce/USPTO rulemaking) ●|**5.5** Mixed|**8** Strong|3 · 3 · 2|4 · 4|Ph II|
+|**P46 · Repeal / Reform Citizens United** — Bill 11 DIR Act, Secs. 5–6 (statutory and amendment tracks) ○|**5.5** Mixed|**7** Solid|3 · 1 · 4|3 · 4|Ph III|
+|**P47 · Supreme Court Reform** — Bill 11 DIR Act, Sec. 4 ○|**6.5** Mixed|**5** Weak|4 · 2 · 3|2 · 3|Ph III|
+|**P48 · Emergency Powers, Power of the Purse & Rescission Reform Act** — Bill 3B ACFM Act Part B, Title IV ◆|**6.5** Mixed|**6** Mixed|3 · 3 · 4|3 · 3|Ph I|
+|**P49 · Inspector General Independence & Whistleblower Protection Act** — Bill 3B ACFM Act Part B, Title V ●|**7.0** Solid|**5** Weak|3 · 4 · 4|2 · 3|Ph I|
+|**P50 · DOJ Prosecutorial Integrity & Transparency Act** — Bill 3B ACFM Act Part B, Title VII ●|**4.0** Weak|**5** Weak|2 · 2 · 2|2 · 3|Ph II|
+|**P51 · Insurrection Act Reform Act** — Bill 3B ACFM Act Part B, Title VI ◆|**5.0** Weak|**6** Mixed|2 · 3 · 3|3 · 3|Ph I|
+|**P52 · Judicial Nominating Commission & Supreme Court Ethics Enforcement Act** — Bill 3B ACFM Act Part B, Title VII ●|**5.5** Mixed|**5** Weak|3 · 2 · 3|2 · 3|Ph II|
+|**P53 · Federal Right to Repair Act** — Bill 3A ACFM Act Part A, Title VIII ●|**7.5** Solid|**6** Mixed|4 · 3 · 4|3 · 3|Ph I|
 
 -----
 
@@ -374,15 +371,15 @@ A proposal enacted in stages (→) is counted once, under its principal stage; i
 
 *Human capital is infrastructure. The workforce of 2040 is the student of 2025.*
 
-|Proposal|GP|UT|B|Score|Phase|
+|Proposal|Case strength|Agenda fit|E · T · L|R · W|Phase|
 |---|---|---|---|---|---|
-|**P54 · Reduce Tuition & Expand Adult Education** — Bill 4 FSW Act, Title II ●|★★★★☆|★★★☆☆|★★★★☆|**7.3**|Ph I|
-|**P55 · Digital Minor Protection Standards (Three-Tier)** — Bill 7 DRDO Act, Title V ●|★★★★☆|★★★☆☆|★★★★★|**8.0**|Ph II|
-|**P56 · Shift Corporate Role from Healthcare to Training** — Bill 4 FSW Act, Title IV ●|★★☆☆☆|★★★☆☆|★★★★☆|**6.0**|Ph II|
-|**P57 · Adopt High-Performing Education Systems Model** — Executive (voluntary State incentive program) ○|★★★★★|★★☆☆☆|★★★★★|**8.0**|Ph III|
-|**P58 · Federal Teacher Minimum Salary & Protection Act** — Bill 1 COLT Act, Title V ●|★★★★☆|★★★☆☆|★★★★☆|**7.3**|Ph I|
-|**P59 · Modernized CIPA & Education Network Security Act** — Bill 7 DRDO Act, Title VI ●|★★★★☆|★★☆☆☆|★★★★☆|**6.7**|Ph II|
-|**P60 · Education Functions Restoration & Oversight Act** — Standalone S-5 ●|★★★★☆|★★☆☆☆|★★★★★|**7.3**|Ph II|
+|**P54 · Reduce Tuition & Expand Adult Education** — Bill 4 FSW Act, Title II ●|**7.0** Solid|**8** Strong|4 · 3 · 3|4 · 4|Ph II|
+|**P55 · Digital Minor Protection Standards (Three-Tier)** — Bill 7 DRDO Act, Title V ●|**5.5** Mixed|**7** Solid|2 · 4 · 3|4 · 3|Ph II|
+|**P56 · Shift Corporate Role from Healthcare to Training** — Bill 4 FSW Act, Title IV ●|**5.5** Mixed|**6** Mixed|2 · 2 · 5|3 · 3|Ph II|
+|**P57 · Adopt High-Performing Education Systems Model** — Executive (voluntary State incentive program) ○|**6.0** Mixed|**8** Strong|3 · 1 · 5|4 · 4|Ph III|
+|**P58 · Federal Teacher Minimum Salary & Protection Act** — Bill 1 COLT Act, Title V ●|**7.0** Solid|**8** Strong|4 · 3 · 3|4 · 4|Ph I|
+|**P59 · Modernized CIPA & Education Network Security Act** — Bill 7 DRDO Act, Title VI ●|**5.5** Mixed|**5** Weak|2 · 3 · 4|2 · 3|Ph II|
+|**P60 · Education Functions Restoration & Oversight Act** — Standalone S-5 ●|**6.5** Mixed|**7** Solid|3 · 2 · 5|3 · 4|Ph II|
 
 -----
 
@@ -390,15 +387,15 @@ A proposal enacted in stages (→) is counted once, under its principal stage; i
 
 *The country stopped building. The result is visible in every crumbling bridge, every supply chain crisis.*
 
-|Proposal|GP|UT|B|Score|Phase|
+|Proposal|Case strength|Agenda fit|E · T · L|R · W|Phase|
 |---|---|---|---|---|---|
-|**P61 · Clean Firm Power, Grid & Energy Investment** — Bill 2 IIC Act, Title I ◆|★★★★★|★★★☆☆|★★★★★|**8.7**|Ph I|
-|**P62 · Restore & Expand Federal Inspectors** — Bill 2 IIC Act, Title IV ●|★★★★☆|★★★★☆|★★★★☆|**8.0**|Ph I|
-|**P64 · Strategic Domestic Technology Investment** — Bill 2 IIC Act, Title II ◆|★★★★★|★★★☆☆|★★★★★|**8.7**|Ph I|
-|**P65 · Cooperative Mining with Allied Nations** — Executive (State Department) ●|★★★★☆|★★★☆☆|★★★★☆|**7.3**|Ph I|
-|**P66 · Modernize Airports & Air Traffic Control** — Bill 2 IIC Act, Title III ●|★★★★☆|★★★★☆|★★★☆☆|**7.3**|Ph I|
-|**P67 · Electrify & Modernize USPS** — Bill 2 IIC Act, Title III ●|★★★★☆|★★★★☆|★★★☆☆|**7.3**|Ph I|
-|**P68 · National High-Speed Rail Network** — Executive (Phase III major authorization) ○|★★★★★|★★☆☆☆|★★★★☆|**7.3**|Ph III|
+|**P61 · Clean Firm Power, Grid & Energy Investment** — Bill 2 IIC Act, Title I ◆|**8.0** Strong|**7** Solid|4 · 4 · 4|4 · 3|Ph I|
+|**P62 · Restore & Expand Federal Inspectors** — Bill 2 IIC Act, Title IV ●|**9.0** Strong|**8** Strong|5 · 3 · 5|4 · 4|Ph I|
+|**P64 · Strategic Domestic Technology Investment** — Bill 2 IIC Act, Title II ◆|**8.0** Strong|**6** Mixed|4 · 4 · 4|3 · 3|Ph I|
+|**P65 · Cooperative Mining with Allied Nations** — Executive (State Department) ●|**6.5** Mixed|**6** Mixed|3 · 2 · 5|3 · 3|Ph I|
+|**P66 · Modernize Airports & Air Traffic Control** — Bill 2 IIC Act, Title III ●|**7.0** Solid|**5** Weak|3 · 3 · 5|3 · 2|Ph I|
+|**P67 · Electrify & Modernize USPS** — Bill 2 IIC Act, Title III ●|**8.5** Strong|**7** Solid|4 · 4 · 5|3 · 4|Ph I|
+|**P68 · National High-Speed Rail Network** — Executive (Phase III major authorization) ○|**6.5** Mixed|**5** Weak|4 · 1 · 4|3 · 2|Ph III|
 
 -----
 
@@ -406,15 +403,15 @@ A proposal enacted in stages (→) is counted once, under its principal stage; i
 
 *National security broadly defined — grid, supply chain, alliances — not just procurement and contractor relationships.*
 
-|Proposal|GP|UT|B|Score|Phase|
+|Proposal|Case strength|Agenda fit|E · T · L|R · W|Phase|
 |---|---|---|---|---|---|
-|**P69 · Expand Cyberwarfare Defenses** — Executive (DoD/NSA directive) ●|★★★★☆|★★★☆☆|★★★★★|**8.0**|Ph I|
-|**P70 · Expand NASA & Space Force** — Executive (NDAA authorization) ●|★★★★☆|★★★★☆|★★★☆☆|**7.3**|Ph II|
-|**P71 · Reinforce War Powers Act** — Executive (Congressional resolution) ●|★★★★☆|★★★☆☆|★★★★☆|**7.3**|Ph I|
-|**P72 · Pentagon Budget Audit Accountability** — Executive (NDAA + IG directive) ●|★★★☆☆|★★★☆☆|★★★★☆|**6.7**|Ph I|
-|**P73 · Reduce Military Contractor Dependence** — Executive (DoD procurement reform) ●|★★★★☆|★★★☆☆|★★★★☆|**7.3**|Ph I|
-|**P74 · Strategic Military Workforce Pivot to Infrastructure** — Bill 4 FSW Act, Title VI ●|★★★☆☆|★★★☆☆|★★★★☆|**6.7**|Ph II|
-|**P75 · Multilateral Peacekeeping Coalition** — Executive (State Department) ●|★★★★☆|★★★☆☆|★★★★☆|**7.3**|Ph II|
+|**P69 · Expand Cyberwarfare Defenses** — Executive (DoD/NSA directive) ●|**7.5** Solid|**7** Solid|3 · 4 · 5|4 · 3|Ph I|
+|**P70 · Expand NASA & Space Force** — Executive (NDAA authorization) ●|**7.5** Solid|**6** Mixed|3 · 4 · 5|3 · 3|Ph II|
+|**P71 · Reinforce War Powers Act** — Executive (Congressional resolution) ●|**5.5** Mixed|**7** Solid|3 · 2 · 3|3 · 4|Ph I|
+|**P72 · Pentagon Budget Audit Accountability** — Executive (NDAA + IG directive) ●|**6.5** Mixed|**5** Weak|2 · 4 · 5|2 · 3|Ph I|
+|**P73 · Reduce Military Contractor Dependence** — Executive (DoD procurement reform) ●|**7.0** Solid|**5** Weak|3 · 3 · 5|2 · 3|Ph I|
+|**P74 · Strategic Military Workforce Pivot to Infrastructure** — Bill 4 FSW Act, Title VI ●|**5.0** Weak|**7** Solid|2 · 3 · 3|3 · 4|Ph II|
+|**P75 · Multilateral Peacekeeping Coalition** — Executive (State Department) ●|**7.0** Solid|**5** Weak|3 · 3 · 5|2 · 3|Ph II|
 
 -----
 
@@ -422,21 +419,21 @@ A proposal enacted in stages (→) is counted once, under its principal stage; i
 
 *Food security, water rights, and ecological foundations are national security assets.*
 
-|Proposal|GP|UT|B|Score|Phase|
+|Proposal|Case strength|Agenda fit|E · T · L|R · W|Phase|
 |---|---|---|---|---|---|
-|**P63 · Shoreline & Fishery Protection** — Executive (NOAA/EPA rulemaking) ●|★★★★☆|★★★☆☆|★★★★☆|**7.3**|Ph I|
-|**P76 · Water Rights & Foreign Ownership Ban** — Bill 8 HCI Act, Title I ●|★★★★☆|★★★☆☆|★★★★★|**8.0**|Ph I|
-|**P77 · Domestic Food Security Reserve** — Executive (USDA, Commodity Credit Corporation) ●|★★★★☆|★★★☆☆|★★★★☆|**7.3**|Ph I|
-|**P78 · Protect Marine Life & Expand Aquaculture** — Executive (NOAA rulemaking) ●|★★★★☆|★★☆☆☆|★★★★★|**7.3**|Ph I|
-|**P79 · Subsidize Agricultural Electrification** — Executive (USDA/DOE grants) ●|★★★★☆|★★★☆☆|★★★★☆|**7.3**|Ph I|
-|**P80 · Address Farm Labor Abuses** — Executive (DOL enforcement) ●|★★★★☆|★★★☆☆|★★★★☆|**7.3**|Ph I|
-|**P81 · Break Up Agricultural Monopolies** — Bill 3A ACFM Act Part A, Title V ●|★★★★☆|★★★☆☆|★★★★☆|**7.3**|Ph I|
-|**P82 · National Climate Preparedness Corps** — Bill 2 IIC Act, Title VI ●|★★★☆☆|★★★☆☆|★★★★★|**7.3**|Ph I|
-|**P84 · FDA Split & Reform** — Executive study (E-9), then legislation ●|★★★★★|★★★☆☆|★★★★☆|**8.0**|Ph II|
-|**P85 · Data Center Water & Energy Transparency Standard** — Bill 8 HCI Act, Title V ●|★★★☆☆|★★★★☆|★★★☆☆|**6.7**|Ph I|
-|**P86 · Water Utility Anti-Monopoly & Ratepayer Protection Act** — Bill 3A ACFM Act Part A, Title XI–XII ●|★★★★☆|★★☆☆☆|★★★☆☆|**6.0**|Ph II|
-|**P87 · Water Infrastructure Modernization Fund** — Bill 2 IIC Act, Title V ●|★★★☆☆|★★★★☆|★★★★★|**8.0**|Ph I|
-|**P88 · State Disaster Relief Trust Accounts (Pre-Allocated, Formula-Based Drawdown Act)** — Bill 2 IIC Act, Title VI ●|★★★★☆|★★★☆☆|★★★★★|**8.0**|Ph II|
+|**P63 · Shoreline & Fishery Protection** — Executive (NOAA/EPA rulemaking) ●|**9.0** Strong|**6** Mixed|5 · 4 · 4|3 · 3|Ph I|
+|**P76 · Water Rights & Foreign Ownership Ban** — Bill 8 HCI Act, Title I ●|**5.0** Weak|**5** Weak|2 · 3 · 3|2 · 3|Ph I|
+|**P77 · Domestic Food Security Reserve** — Executive (USDA, Commodity Credit Corporation) ●|**7.5** Solid|**7** Solid|3 · 4 · 5|3 · 4|Ph I|
+|**P78 · Protect Marine Life & Expand Aquaculture** — Executive (NOAA rulemaking) ●|**6.5** Mixed|**6** Mixed|3 · 3 · 4|3 · 3|Ph I|
+|**P79 · Subsidize Agricultural Electrification** — Executive (USDA/DOE grants) ●|**6.0** Mixed|**5** Weak|2 · 3 · 5|2 · 3|Ph I|
+|**P80 · Address Farm Labor Abuses** — Executive (DOL enforcement) ●|**7.5** Solid|**8** Strong|3 · 4 · 5|3 · 5|Ph I|
+|**P81 · Break Up Agricultural Monopolies** — Bill 3A ACFM Act Part A, Title V ●|**5.5** Mixed|**7** Solid|2 · 3 · 4|3 · 4|Ph I|
+|**P82 · National Climate Preparedness Corps** — Bill 2 IIC Act, Title VI ●|**7.0** Solid|**8** Strong|3 · 3 · 5|4 · 4|Ph I|
+|**P84 · FDA Split & Reform** — Executive study (E-9), then legislation ●|**6.5** Mixed|**6** Mixed|3 · 3 · 4|3 · 3|Ph II|
+|**P85 · Data Center Water & Energy Transparency Standard** — Bill 8 HCI Act, Title V ●|**6.0** Mixed|**5** Weak|2 · 4 · 4|2 · 3|Ph I|
+|**P86 · Water Utility Anti-Monopoly & Ratepayer Protection Act** — Bill 3A ACFM Act Part A, Title XI–XII ●|**5.5** Mixed|**6** Mixed|3 · 2 · 3|2 · 4|Ph II|
+|**P87 · Water Infrastructure Modernization Fund** — Bill 2 IIC Act, Title V ●|**9.0** Strong|**8** Strong|4 · 5 · 5|4 · 4|Ph I|
+|**P88 · State Disaster Relief Trust Accounts (Pre-Allocated, Formula-Based Drawdown Act)** — Bill 2 IIC Act, Title VI ●|**7.5** Solid|**6** Mixed|3 · 4 · 5|3 · 3|Ph II|
 
 -----
 
@@ -444,11 +441,11 @@ A proposal enacted in stages (→) is counted once, under its principal stage; i
 
 *Strategic relationships are asymmetric advantages. Immigration managed intelligently is a net economic positive.*
 
-|Proposal|GP|UT|B|Score|Phase|
+|Proposal|Case strength|Agenda fit|E · T · L|R · W|Phase|
 |---|---|---|---|---|---|
-|**P89 · Diplomatic Restoration & Strategic Investment** — Executive (State) + statute (MCC/DFC/development charter) ●|★★★★☆|★★★☆☆|★★★★★|**8.0**|Ph I|
-|**P90 · Selective & Streamlined Immigration Policy** — Executive (DHS/DOS rulemaking) ●|★★★★☆|★★★☆☆|★★★★☆|**7.3**|Ph I|
-|**P91 · Nuclear Diplomacy via Allied Mediation** — Executive (State Department) ●|★★★★☆|★★★☆☆|★★★★★|**8.0**|Ph II|
+|**P89 · Diplomatic Restoration & Strategic Investment** — Executive (State) + statute (MCC/DFC/development charter) ●|**6.5** Mixed|**6** Mixed|2 · 4 · 5|3 · 3|Ph I|
+|**P90 · Selective & Streamlined Immigration Policy** — Executive (DHS/DOS rulemaking) ●|**7.5** Solid|**6** Mixed|4 · 3 · 4|3 · 3|Ph I|
+|**P91 · Nuclear Diplomacy via Allied Mediation** — Executive (State Department) ●|**6.0** Mixed|**7** Solid|2 · 3 · 5|4 · 3|Ph II|
 
 -----
 
@@ -456,12 +453,12 @@ A proposal enacted in stages (→) is counted once, under its principal stage; i
 
 *Work should pay, and a family emergency shouldn't cost anyone their job.*
 
-|Proposal|GP|UT|B|Score|Phase|
+|Proposal|Case strength|Agenda fit|E · T · L|R · W|Phase|
 |---|---|---|---|---|---|
-|**P92 · Workplace Representation Fairness Act** — Bill 13 WFA, Title I ◆|★★★★★|★★★☆☆|★★★★☆|**8.0**|Ph II|
-|**P93 · National Paid Family & Medical Leave Standard** — Bill 13 WFA, Title II ●|★★★★★|★★★☆☆|★★★★☆|**8.0**|Ph II|
-|**P94 · Federal Paid Sick Leave Standard** — Bill 13 WFA, Title III ●|★★★★★|★★★☆☆|★★★☆☆|**7.3**|Ph I|
-|**P95 · Worker Mobility & Fair Competition Act** — Bill 13 WFA, Title IV ●|★★★☆☆|★★★☆☆|★★★☆☆|**6.0**|Ph I|
+|**P92 · Workplace Representation Fairness Act** — Bill 13 WFA, Title I ◆|**7.5** Solid|**7** Solid|4 · 4 · 3|3 · 4|Ph II|
+|**P93 · National Paid Family & Medical Leave Standard** — Bill 13 WFA, Title II ●|**7.0** Solid|**8** Strong|4 · 3 · 3|4 · 4|Ph II|
+|**P94 · Federal Paid Sick Leave Standard** — Bill 13 WFA, Title III ●|**8.0** Strong|**9** Strong|4 · 3 · 5|4 · 5|Ph I|
+|**P95 · Worker Mobility & Fair Competition Act** — Bill 13 WFA, Title IV ●|**8.0** Strong|**8** Strong|4 · 3 · 5|4 · 4|Ph I|
 
 -----
 
@@ -469,13 +466,13 @@ A proposal enacted in stages (→) is counted once, under its principal stage; i
 
 *Fewer repeat offenders, safer streets, and a real second chance for people who have paid their debt.*
 
-|Proposal|GP|UT|B|Score|Phase|
+|Proposal|Case strength|Agenda fit|E · T · L|R · W|Phase|
 |---|---|---|---|---|---|
-|**P96 · Fresh Start & Workforce Reentry Act** — Bill 14 SCPS Act, Title I ◆|★★★★☆|★★★★☆|★★★★☆|**8.0**|Ph I|
-|**P97 · Expand First Step Act Nationwide** — Bill 14 SCPS Act, Title II ◆|★★★★☆|★★★★☆|★★★★☆|**8.0**|Ph I|
-|**P98 · Recidivism Reduction & Correctional Standards Act** — Bill 14 SCPS Act, Title III ●|★★★★☆|★★☆☆☆|★★★★☆|**6.7**|Ph II|
-|**P99 · Pretrial Risk-Based Release Act** — Bill 14 SCPS Act, Title IV ●|★★★★★|★★☆☆☆|★★★☆☆|**6.7**|Ph II|
-|**P100 · National Public Safety & Officer Standards Act** — Bill 14 SCPS Act, Title V ○|★★★★☆|★★☆☆☆|★★★★☆|**6.7**|Ph III|
+|**P96 · Fresh Start & Workforce Reentry Act** — Bill 14 SCPS Act, Title I ◆|**7.5** Solid|**8** Strong|3 · 4 · 5|3 · 5|Ph I|
+|**P97 · Expand First Step Act Nationwide** — Bill 14 SCPS Act, Title II ◆|**8.5** Strong|**8** Strong|4 · 4 · 5|3 · 5|Ph I|
+|**P98 · Recidivism Reduction & Correctional Standards Act** — Bill 14 SCPS Act, Title III ●|**7.0** Solid|**9** Strong|4 · 1 · 5|4 · 5|Ph II|
+|**P99 · Pretrial Risk-Based Release Act** — Bill 14 SCPS Act, Title IV ●|**7.0** Solid|**8** Strong|4 · 2 · 4|3 · 5|Ph II|
+|**P100 · National Public Safety & Officer Standards Act** — Bill 14 SCPS Act, Title V ○|**5.0** Weak|**7** Solid|2 · 2 · 4|3 · 4|Ph III|
 
 -----
 
@@ -483,13 +480,13 @@ A proposal enacted in stages (→) is counted once, under its principal stage; i
 
 *The country stopped building homes too. Permission to build is a policy choice.*
 
-|Proposal|GP|UT|B|Score|Phase|
+|Proposal|Case strength|Agenda fit|E · T · L|R · W|Phase|
 |---|---|---|---|---|---|
-|**P101 · National Baseline Zoning Standard** — Bill 8 HCI Act, Title II ●|★★★★☆|★★★★☆|★★★★★|**8.7**|Ph II|
-|**P102 · Federal Permitting Shot Clock** — Bill 8 HCI Act, Title II ◆|★★★☆☆|★★★★☆|★★★★☆|**7.3**|Ph I|
-|**P103 · End Single-Family-Only Zoning Nationwide** — Bill 8 HCI Act, Title II ◆|★★★★☆|★★★★☆|★★★★☆|**8.0**|Ph I|
-|**P104 · NEPA Categorical Exclusion for Infill Housing** — Bill 8 HCI Act, Title II ●|★★★☆☆|★★★★★|★★☆☆☆|**6.7**|Ph I|
-|**P105 · Modular & Manufactured Housing Code Harmonization** — Bill 8 HCI Act, Title II ●|★★★★☆|★★★★★|★★★☆☆|**8.0**|Ph I|
+|**P101 · National Baseline Zoning Standard** — Bill 8 HCI Act, Title II ●|**7.5** Solid|**9** Strong|4 · 3 · 4|5 · 4|Ph II|
+|**P102 · Federal Permitting Shot Clock** — Bill 8 HCI Act, Title II ◆|**7.0** Solid|**7** Solid|3 · 4 · 4|3 · 4|Ph I|
+|**P103 · End Single-Family-Only Zoning Nationwide** — Bill 8 HCI Act, Title II ◆|**8.0** Strong|**8** Strong|4 · 4 · 4|4 · 4|Ph I|
+|**P104 · NEPA Categorical Exclusion for Infill Housing** — Bill 8 HCI Act, Title II ●|**7.0** Solid|**6** Mixed|2 · 5 · 5|2 · 4|Ph I|
+|**P105 · Modular & Manufactured Housing Code Harmonization** — Bill 8 HCI Act, Title II ●|**6.5** Mixed|**6** Mixed|2 · 4 · 5|2 · 4|Ph I|
 
 -----
 
@@ -497,13 +494,13 @@ A proposal enacted in stages (→) is counted once, under its principal stage; i
 
 *Honest prices, real access to court, and fair credit — markets work when the rules are clear.*
 
-|Proposal|GP|UT|B|Score|Phase|
+|Proposal|Case strength|Agenda fit|E · T · L|R · W|Phase|
 |---|---|---|---|---|---|
-|**P106 · All-In Pricing & Fee Transparency Act** — Bill 3A ACFM Act Part A, Title IX ◆|★★★★★|★★★☆☆|★★★★★|**8.7**|Ph I|
-|**P107 · Court Access Restoration Act** — Bill 3A ACFM Act Part A, Title XI–XII ○|★★☆☆☆|★★☆☆☆|★★★★☆|**5.3**|Ph III|
-|**P108 · Underbanked Access Pilot Program** — Bill 7 DRDO Act, Title VII ●|★★★★★|★★★☆☆|★★★☆☆|**7.3**|Ph II|
-|**P109 · Medical Debt Fairness & Credit Accuracy Act** — Bill 3A ACFM Act Part A, Title X ◆|★★★☆☆|★★★☆☆|★★★★☆|**6.7**|Ph I|
-|**P110 · Servicemember-Standard Lending Protection Act** — Bill 3A ACFM Act Part A, Title VI ◆|★★★★☆|★★★★☆|★★★☆☆|**7.3**|Ph I|
+|**P106 · All-In Pricing & Fee Transparency Act** — Bill 3A ACFM Act Part A, Title IX ◆|**8.0** Strong|**8** Strong|4 · 3 · 5|4 · 4|Ph I|
+|**P107 · Court Access Restoration Act** — Bill 3A ACFM Act Part A, Title XI–XII ○|**6.5** Mixed|**7** Solid|3 · 2 · 5|3 · 4|Ph III|
+|**P108 · Underbanked Access Pilot Program** — Bill 7 DRDO Act, Title VII ●|**6.5** Mixed|**8** Strong|3 · 3 · 4|3 · 5|Ph II|
+|**P109 · Medical Debt Fairness & Credit Accuracy Act** — Bill 3A ACFM Act Part A, Title X ◆|**7.0** Solid|**7** Solid|3 · 3 · 5|3 · 4|Ph I|
+|**P110 · Servicemember-Standard Lending Protection Act** — Bill 3A ACFM Act Part A, Title VI ◆|**8.0** Strong|**8** Strong|4 · 3 · 5|3 · 5|Ph I|
 
 -----
 
@@ -511,11 +508,11 @@ A proposal enacted in stages (→) is counted once, under its principal stage; i
 
 *Keeping the promises the United States already made — offered as an invitation, shaped by tribal nations.*
 
-|Proposal|GP|UT|B|Score|Phase|
+|Proposal|Case strength|Agenda fit|E · T · L|R · W|Phase|
 |---|---|---|---|---|---|
-|**P111 · IHS Mandatory Funding & Trust Fund Act** — Bill 15 TSTR Act, Title I ●|★★★☆☆|★★★★☆|★★★★☆|**7.3**|Ph I|
-|**P112 · Truth and Healing Commission on Indian Boarding School Policies** — Bill 15 TSTR Act, Title II ●|★★★★☆|★★★★★|★★★☆☆|**8.0**|Ph I|
-|**P113 · MMIW Jurisdictional Restoration & Cold Case Office** — Bill 15 TSTR Act, Title III ●|★★★☆☆|★★★☆☆|★★★★☆|**6.7**|Ph II|
+|**P111 · IHS Mandatory Funding & Trust Fund Act** — Bill 15 TSTR Act, Title I ●|**6.0** Mixed|**9** Strong|2 · 3 · 5|4 · 5|Ph I|
+|**P112 · Truth and Healing Commission on Indian Boarding School Policies** — Bill 15 TSTR Act, Title II ●|**7.0** Solid|**7** Solid|2 · 5 · 5|2 · 5|Ph I|
+|**P113 · MMIW Jurisdictional Restoration & Cold Case Office** — Bill 15 TSTR Act, Title III ●|**6.5** Mixed|**8** Strong|3 · 4 · 3|3 · 5|Ph II|
 
 -----
 
@@ -535,7 +532,7 @@ Every proposal carries a phase assignment and an implementation route. The phasi
 |---|---|---|---|
 |Before power|Years 0–5|Years 5–15|Years 15–30|
 |Primary wins · coalition · personnel pipeline|COLT Act · IIC Act · ACFM Act — Part A · ECFA · WFA · TSTR Act · ACFM Act — Part B · SCPS Act · HCI Act · S-6 Social Security protection (before late 2032)|BWDS Act · FSW Act · POHE Act · DRDO Act · NFSA · AIPE Act|UCT Act on a date Congress sets in the Act · DIR Act after its preconditions|
-|0 enacted|68 proposals|+33 (101)|+11 (112)|
+|0 enacted|67 proposals|+34 (101)|+11 (112)|
 
 *Bill abbreviations are defined in Part IX.*
 
@@ -649,24 +646,24 @@ The phases are not a calendar. A program advances when its preconditions are met
 
 ## Implementation Readiness — The Highest-Consequence Proposals
 
-The Priority Score compares proposals on their merits. This table answers a different question for the proposals where an error would cost the most: how much is at stake, what must happen first, and how firmly the delivery mechanism can be relied on. Ratings are derived from the fiscal ledger (Part VI), the gates above, and each proposal's US Transition score; they are not additional scores.
+The scores in Part III compare proposals on their case and on their fit with the agenda's values (Part X). This table answers a different question for the proposals where an error would cost the most: how much is at stake, what must happen first, and how firmly the delivery mechanism can be relied on. Ratings are derived from the fiscal ledger (Part VI), the gates above, and each proposal's path-from-here score (T); they are not additional scores.
 
-|Proposal|Fiscal exposure (10-yr central)|Gated?|Instrument|Delivery confidence (from UT)|
+|Proposal|Fiscal exposure (10-yr central)|Gated?|Instrument|Delivery confidence (from T)|
 |---|---|---|---|---|
-|P19 · Universal healthcare|High — $421B bridge, fully offset by $438B in Medicare payment accuracy; full system outside the window|Date set by Congress in the Act — UCT Sec. 101|Statute|Low (UT 1)|
-|P5 · Billionaire tax|High — $335B central (risk-weighted); the bill's fallback keeps part if the annual inclusion is struck down|Yes — counts only when in force|Statute|Low (UT 2)|
-|P21 · Social Security|High — $1.8T in its own trust fund|Yes — before 2032|Statute|Low (UT 2)|
-|P15 · Childcare|High — $628B across two stages|Yes — capacity check|Statute|Medium (UT 3)|
-|P111 · IHS mandatory funding|High — $556B|Yes — consultation|Statute|High (UT 4)|
-|P16 · Children's investment accounts|High — $578B|No|Statute|High (UT 4)|
-|P6 · AI public wealth fund|Unscored|Yes — calibration panel|Statute|High (UT 4)|
-|P93 · Paid family and medical leave|Low — $592B in benefits and administration, matched by its own contribution (net about zero)|No|Statute|Medium (UT 3)|
-|P1 · Direct File and IRS enforcement|Medium — $125B revenue|No|Statute|Medium (UT 3)|
-|P101 · Baseline zoning|Unscored|Yes — production results|Statute (incentive)|High (UT 4)|
-|P64 · Domestic technology|Unscored|Yes — milestones and recapture|Statute|Medium (UT 3)|
-|P47 · Supreme Court term limits|Low|No — requires an OLC opinion before introduction|Statute or amendment|Low (UT 2)|
+|P19 · Universal healthcare|High — $421B bridge, fully offset by $438B in Medicare payment accuracy; full system outside the window|Date set by Congress in the Act — UCT Sec. 101|Statute|Low (T 2)|
+|P5 · Billionaire tax|High — $335B central (risk-weighted); the bill's fallback keeps part if the annual inclusion is struck down|Yes — counts only when in force|Statute|Medium (T 3)|
+|P21 · Social Security|High — $1.8T in its own trust fund|Yes — before 2032|Statute|Low (T 2)|
+|P15 · Childcare|High — $628B across two stages|Yes — capacity check|Statute|High (T 4)|
+|P111 · IHS mandatory funding|High — $556B|Yes — consultation|Statute|Medium (T 3)|
+|P16 · Children's investment accounts|High — $578B|No|Statute|High (T 4)|
+|P6 · AI public wealth fund|Unscored|Yes — calibration panel|Statute|Medium (T 3)|
+|P93 · Paid family and medical leave|Low — $592B in benefits and administration, matched by its own contribution (net about zero)|No|Statute|Medium (T 3)|
+|P1 · Direct File and IRS enforcement|Medium — $125B revenue|No|Statute|High (T 4)|
+|P101 · Baseline zoning|Unscored|Yes — production results|Statute (incentive)|Medium (T 3)|
+|P64 · Domestic technology|Unscored|Yes — milestones and recapture|Statute|High (T 4)|
+|P47 · Supreme Court term limits|Low|No — requires an OLC opinion before introduction|Statute or amendment|Low (T 2)|
 
-*Fiscal exposure: High at $300 billion or more, Medium at $50–300 billion, Low under $50 billion. Delivery confidence: High at UT 4–5, Medium at UT 3, Low at UT 1–2.*
+*Fiscal exposure: High at $300 billion or more, Medium at $50–300 billion, Low under $50 billion. Delivery confidence: High at T 4–5, Medium at T 3, Low at T 1–2 (path from here, Part X).*
 
 ## How You'll Know It's Working — Phase I Targets
 
@@ -727,7 +724,7 @@ A plan that asks to be held accountable should say in advance what success looks
 |Indicator|Baseline|Year 2|Year 5 target|Data series|Delivered by|
 |---|---|---|---|---|---|
 |Revenue first|Enforcement funding rescinded and IRS workforce reduced since 2025|Enforcement collections on pace with CBO's estimate|Net enforcement revenue at or above CBO's central estimate|Treasury; CBO|COLT Title I|
-|Net fiscal effect|Central case +$1.5 trillion with interest, FY2030–2039; likely range +$1.1T to +$1.9T (Part VI)|Independent re-estimate published|Cumulative effect within the likely range|CBO; independent scorekeepers|All Phase I bills|
+|Net fiscal effect|Central case +$1.5 trillion with interest, FY2030–2039; likely range +$1.1T to +$1.8T (Part VI)|Independent re-estimate published|Cumulative effect within the likely range|CBO; independent scorekeepers|All Phase I bills|
 
 *Baselines are drawn from the CDC (2026), the Department of Labor (2024–2026), the Bureau of Labor Statistics (2025), the Census Bureau (2026), the CFPB (2024), the Chartis Center for Rural Health (2026), Lawrence Berkeley National Laboratory (2025–2026), Northwestern Medill (2025), the Indian Health Service (2024), and Realtor.com (2026); full citations are in Part XI, Section 21.*
 
@@ -735,7 +732,7 @@ A plan that asks to be held accountable should say in advance what success looks
 
 # PART V — The Proposals in Depth
 
-*Every proposal, with the evidence behind each axis score. Source numbers key to Part XI. Each entry gives the proposal's vehicle, phase, and Priority Score, the rationale for each of the three axes, and — where relevant — its current legislative, legal, or administrative status as of October 2026 unless a later date is given.*
+*Every proposal, with the evidence behind its scores. Source numbers key to Part XI. Each entry gives the proposal's vehicle, phase and two scores (Part X): case strength, with its evidence (E), path (T) and legal (L) measures, and agenda fit, with reach (R) and who gains (W). Then come the evidence, the path from here, and the reach and who gains, and — where relevant — its current legislative, legal, or administrative status as of October 2026 unless a later date is given. The reason for every score, with its sources, is in the scoring sheet published with this edition.*
 
 -----
 
@@ -744,24 +741,24 @@ A plan that asks to be held accountable should say in advance what success looks
 ### P1 · IRS Reform, Statutory Direct File & Pre-Filled Returns
 *Pre-calculate citizen tax liability; end the need to pay a private company to meet a basic filing obligation.*
 
-**Vehicle:** Bill 1 COLT Act, Title I · **Phase I** · **Score 8.0** (GP 5 / UT 3 / B 4) · ◆ **Core**
+**Vehicle:** Bill 1 COLT Act, Title I · **Phase I** · **Case strength 8.5 · Strong** (E 5 / T 4 / L 3) · **Agenda fit 8 · Strong** (R 4 / W 4) · ◆ **Core**
 
-**Global Precedent.** Close to 90% of the tax administrations the OECD surveys pre-fill personal income tax returns (87.7% in 2023); 10+ Tier 1 nations with documented high-compliance, high-satisfaction outcomes; IRS Direct File (about 141,000 returns in the 2024 pilot; 296,531 accepted returns and 94% satisfaction in 2025) validates US feasibility. Sources: 1, 2, 8.
+**Evidence.** Close to 90% of the tax administrations the OECD surveys pre-fill personal income tax returns (87.7% in 2023); 10+ comparable democracies with documented high-compliance, high-satisfaction outcomes; IRS Direct File (about 141,000 returns in the 2024 pilot; 296,531 accepted returns and 94% satisfaction in 2025) validates US feasibility. Sources: 1, 2, 8.
 
-**US Transition.** IRS Direct File suspended for Filing Season 2026 (Treasury report to Congress, Oct. 2025), despite 2025 usage roughly doubling to 296,531 returns. COLT Act Title I statutorily creates free direct e-filing and pre-populated returns rather than relying on an administrative program a future Treasury can cancel. Sources: 600, 602.
+**Path from here.** IRS Direct File suspended for Filing Season 2026 (Treasury report to Congress, Oct. 2025), despite 2025 usage roughly doubling to 296,531 returns. COLT Act Title I statutorily creates free direct e-filing and pre-populated returns rather than relying on an administrative program a future Treasury can cancel. Sources: 600, 602.
 
-**Societal Benefit.** ~150M filing households benefit; IRS estimates an average individual return costs about 8 hours and $140 out of pocket to prepare, much of it avoidable for simple returns, with paid help remaining available for complex ones; burden relief most progressive for lower-income filers (highest share of income spent on tax prep); each $1 of IRS audit spending raises about $2 in initial revenue, and more than $12 for audits of the top 10% of earners once later compliance is counted. Sources: 7, 1022.
+**Reach and who gains.** ~150M filing households benefit; IRS estimates an average individual return costs about 8 hours and $140 out of pocket to prepare, much of it avoidable for simple returns, with paid help remaining available for complex ones; burden relief most progressive for lower-income filers (highest share of income spent on tax prep); each $1 of IRS audit spending raises about $2 in initial revenue, and more than $12 for audits of the top 10% of earners once later compliance is counted. Sources: 7, 1022.
 
 ### P2 · Antitrust Enforcement & Corporate Accountability
 *Extend antitrust law to duopolies and captured markets; escalating criminal consequences for repeat violations.*
 
-**Vehicle:** Bill 3A ACFM Act Part A, Title V · **Phase I** · **Score 7.3** (GP 4 / UT 3 / B 4) · ● **Build**
+**Vehicle:** Bill 3A ACFM Act Part A, Title V · **Phase I** · **Case strength 6.5 · Mixed** (E 3 / T 3 / L 4) · **Agenda fit 8 · Strong** (R 4 / W 4) · ● **Build**
 
-**Global Precedent.** Over 75% of US industries increased concentration over 20 years; EU DMA (2022) and German GWB §19a demonstrate structural remedy frameworks with documented deterrence; criminal executive liability for repeat violators has documented behavioral-change effect in European enforcement. Sources: 64, 67.
+**Evidence.** Over 75% of US industries increased concentration over 20 years; EU DMA (2022) and German GWB §19a demonstrate structural remedy frameworks with documented deterrence; criminal executive liability for repeat violators has documented behavioral-change effect in European enforcement. Sources: 64, 67.
 
-**US Transition.** 60-vote Senate threshold applies to statutory criminal liability; executive enforcement posture (FTC/DOJ) can begin immediately; American Innovation and Choice Online Act (2022) stalled in Senate demonstrating political headwinds; 5–8 year timeline to structural market change. Sources: 994.
+**Path from here.** 60-vote Senate threshold applies to statutory criminal liability; executive enforcement posture (FTC/DOJ) can begin immediately; American Innovation and Choice Online Act (2022) stalled in Senate demonstrating political headwinds; 5–8 year timeline to structural market change. Sources: 994.
 
-**Societal Benefit.** Treasury (2022) estimates that weak labor-market competition lowers wages by roughly 15–25%; consumers bear further excess rents across concentrated sectors; distributional impact progressive (lower-income households spend higher share of income in concentrated markets). Sources: 67, 69, 951.
+**Reach and who gains.** Treasury (2022) estimates that weak labor-market competition lowers wages by roughly 15–25%; consumers bear further excess rents across concentrated sectors; distributional impact progressive (lower-income households spend higher share of income in concentrated markets). Sources: 67, 69, 951.
 
 **How liability works.** Concentration triggers scrutiny, not liability: Title V targets exclusionary conduct without a procompetitive justification and leaves structural remedies to the courts where conduct remedies fail. Individual criminal exposure arises only under the graduated tiers of Title III — a misdemeanor requires a prior repeat adjudication and knowledge or reasonable notice, and a felony requires a further repeat with knowledge and specific intent.
 
@@ -770,71 +767,71 @@ A plan that asks to be held accountable should say in advance what success looks
 ### P3 · Ban Waste Export
 *Restrict exports of hazardous waste and of plastic and mixed recyclables lacking verified environmentally sound management; build domestic processing capacity first.*
 
-**Vehicle:** Executive (EPA rulemaking) · **Phase I** · **Score 6.7** (GP 4 / UT 3 / B 3) · ● **Build**
+**Vehicle:** Executive (EPA rulemaking) · **Phase I** · **Case strength 6.5 · Mixed** (E 3 / T 3 / L 4) · **Agenda fit 5 · Weak** (R 2 / W 3) · ● **Build**
 
-**Global Precedent.** The Basel Convention's Ban Amendment (in force since December 2019 for the parties that ratified it) prohibits hazardous-waste exports from OECD and EU countries to developing countries; the EU has banned plastic-waste exports to non-OECD countries since 21 November 2026; China's 2018 import ban (National Sword) will displace an estimated 111 million metric tons of plastic waste by 2030. Sources: 607, 1068, 1069.
+**Evidence.** The Basel Convention's Ban Amendment (in force since December 2019 for the parties that ratified it) prohibits hazardous-waste exports from OECD and EU countries to developing countries; the EU has banned plastic-waste exports to non-OECD countries since 21 November 2026; China's 2018 import ban (National Sword) will displace an estimated 111 million metric tons of plastic waste by 2030. Sources: 607, 1068, 1069.
 
-**US Transition.** RCRA already governs exports of hazardous plastic waste, but exports of non-hazardous plastic scrap are not regulated under RCRA, so restricting them likely needs new statutory authority; building domestic processing capacity is the primary constraint; synergy with Bill 2/IIC capital investment. Sources: 1080.
+**Path from here.** RCRA already governs exports of hazardous plastic waste, but exports of non-hazardous plastic scrap are not regulated under RCRA, so restricting them likely needs new statutory authority; building domestic processing capacity is the primary constraint; synergy with Bill 2/IIC capital investment. Sources: 1080.
 
-**Societal Benefit.** After China's 2018 import ban, illegal plastic-waste shipments rose sharply, with a surge to Malaysia mostly from Europe and North America, so much of the environmental benefit accrues to destination countries; domestic benefit concentrates near processing facilities; recycling and reuse already account for 757,000 US jobs in a single year. Sources: 1070, 1071.
+**Reach and who gains.** After China's 2018 import ban, illegal plastic-waste shipments rose sharply, with a surge to Malaysia mostly from Europe and North America, so much of the environmental benefit accrues to destination countries; domestic benefit concentrates near processing facilities; recycling and reuse already account for 757,000 US jobs in a single year. Sources: 1070, 1071.
 
 ### P4 · Close Wealth Accumulation Loopholes
 *Eliminate offshore accounts, shell corporations, and investment-account loopholes that enable indefinite tax-deferred wealth accumulation.*
 
-**Vehicle:** Bill 5 BWDS Act, Title III · **Phase II** · **Score 7.3** (GP 4 / UT 2 / B 5) · ● **Build**
+**Vehicle:** Bill 5 BWDS Act, Title III · **Phase II** · **Case strength 7.5 · Solid** (E 4 / T 3 / L 4) · **Agenda fit 8 · Strong** (R 3 / W 5) · ● **Build**
 
-**Global Precedent.** OECD FATF enforcement frameworks documented across Tier 1 nations; Tax Justice Network (2020) estimates $427B a year in global tax revenue lost to cross-border corporate tax abuse and private offshore evasion; EU's ATAD I/II and FATF standards establish international compliance architecture. Sources: 19.
+**Evidence.** OECD FATF enforcement frameworks documented across comparable democracies; Tax Justice Network (2020) estimates $427B a year in global tax revenue lost to cross-border corporate tax abuse and private offshore evasion; EU's ATAD I/II and FATF standards establish international compliance architecture. Sources: 19.
 
-**US Transition.** Requires 60-vote Senate threshold; offshore enforcement requires multilateral cooperation with IRS data-sharing agreements; comparable regimes took years to reach scale: FATCA (2010) began automatic exchanges in 2015, and the OECD Common Reporting Standard, approved in 2014, began exchanges in 2017–18; Moore v. United States (2024) constrains property-tax framing — income-inclusion approach more durable. Sources: 203, 1072, 1073.
+**Path from here.** A tax change that moves with the BWDS Act in the Phase II reconciliation window, so a simple Senate majority can pass it (Parts IV and VII); offshore enforcement requires multilateral cooperation with IRS data-sharing agreements; comparable regimes took years to reach scale: FATCA (2010) began automatic exchanges in 2015, and the OECD Common Reporting Standard, approved in 2014, began exchanges in 2017–18; Moore v. United States (2024) constrains property-tax framing — income-inclusion approach more durable. Sources: 203, 1072, 1073.
 
-**Societal Benefit.** $160B+ annually in taxes top 1% choose not to pay; enforcement directly progressive — captures income that currently bypasses taxation at highest-wealth levels. Sources: 3, 4.
+**Reach and who gains.** $160B+ annually in taxes top 1% choose not to pay; enforcement directly progressive — captures income that currently bypasses taxation at highest-wealth levels. Sources: 3, 4.
 
 **Recent sources.** 804, 610.
 
 ### P5 · Billionaire Income Tax & Digital Services Levy
 *Tax billionaires' investment gains as income each year, as wages already are, with a deferral charge and tax at death for assets without a market price; a targeted levy on large digital services platforms.*
 
-**Vehicle:** Bill 5 BWDS Act, Title II (billionaire income tax) and Title I (digital services levy) · **Phase II** · **Score 6.7** (GP 3 / UT 2 / B 5) · ● **Build**
+**Vehicle:** Bill 5 BWDS Act, Title II (billionaire income tax) and Title I (digital services levy) · **Phase II** · **Case strength 4.5 · Weak** (E 2 / T 3 / L 2) · **Agenda fit 7 · Solid** (R 3 / W 4) · ● **Build**
 
-**Global Precedent.** For taxing billionaires' wealth or unrealized gains, comparable-country precedent is mixed: most European countries that once taxed net worth have repealed it, while Norway, Spain, and Switzerland retain versions — hence GP 3. For the digital services levy, the OECD side-by-side package (Jan. 5, 2026, 147 jurisdictions) exempts US-parented groups from the Pillar Two IIR and UTPR, removing the multilateral precedent once cited for it; the levy is therefore structured as a separate title within Bill 5. Sources: 614, 616.
+**Evidence.** For taxing billionaires' wealth or unrealized gains, comparable-country precedent is mixed: net-worth taxes have mostly been repealed — 12 OECD countries levied one in 1990, four in 2017 — and where they have been studied, the wealth people report responds strongly. In Denmark, wealth-tax changes had clear effects on wealth accumulation, largest among the very wealthy (Jakobsen et al., 2020); in Switzerland, a one-point cut in the rate raised reported wealth at least 43% after six years, about a quarter of it from people moving and a fifth from house prices, with much of the rest read by the authors as evasion (Brülhart et al., 2022). For the digital services levy, the OECD side-by-side package (Jan. 5, 2026, 147 jurisdictions) exempts US-parented groups from the Pillar Two IIR and UTPR, removing the multilateral precedent once cited for it; the levy is therefore structured as a separate title within Bill 5. Sources: 614, 1233, 1231, 1232.
 
-**US Transition.** Moore v. United States (2024) constrains net-worth property-tax framing; income-inclusion approach more constitutionally durable; 60-vote Senate threshold; billionaire lobbying and constitutional litigation risk are primary barriers; 5–8 year implementation even under favorable conditions. Sources: 15, 203.
+**Path from here.** Moore v. United States (2024) constrains net-worth property-tax framing; income-inclusion approach more constitutionally durable; it moves with the BWDS Act in the Phase II reconciliation window, so a simple Senate majority suffices (Parts IV and VII); billionaire lobbying and constitutional litigation risk are primary barriers; 5–8 year implementation even under favorable conditions. Sources: 15, 203.
 
-**Societal Benefit.** Top 1% pay estimated $160B less annually than legally owed; mark-to-market taxation corrects the realization asymmetry that enables indefinite tax-deferred compounding; revenue directly finances healthcare, childcare, and infrastructure with documented progressive benefit. Sources: 3, 4, 14, 15.
+**Reach and who gains.** Top 1% pay estimated $160B less annually than legally owed; mark-to-market taxation corrects the realization asymmetry that enables indefinite tax-deferred compounding; revenue directly finances healthcare, childcare, and infrastructure with documented progressive benefit. Sources: 3, 4, 14, 15.
 
 ### P6 · US Sovereign AI & Autonomous Systems Wealth Fund
 *Federally managed wealth fund capitalized through AI/autonomous systems licensing, taxation, and equity stakes.*
 
-**Vehicle:** Bill 10 AIPE Act, Secs. 4–7 · **Phase II** · **Score 8.0** (GP 3 / UT 4 / B 5) · ● **Build**
+**Vehicle:** Bill 10 AIPE Act, Secs. 4–7 · **Phase II** · **Case strength 6.5 · Mixed** (E 3 / T 3 / L 4) · **Agenda fit 7 · Solid** (R 3 / W 4) · ● **Build**
 
-**Global Precedent.** Norway Government Pension Fund Global (NBIM, $1.78T as of 2024, authorized 1990) is the canonical model; 6.3% average annual return since 1998 at 0.04% management cost; governance: Ministry of Finance → Norges Bank mandate → NBIM execution. Sources: 286.
+**Evidence.** Norway Government Pension Fund Global (NBIM, $1.78T as of 2024, authorized 1990) is the canonical model; 6.3% average annual return since 1998 at 0.04% management cost; governance: Ministry of Finance → Norges Bank mandate → NBIM execution. Sources: 286.
 
-**US Transition.** Trump Accounts launched July 4, 2026 with a $1,000 Treasury seed: a functioning federal vehicle for broad public asset ownership. Fund dividends can distribute through the same rails as the P16 accounts. Sources: 617.
+**Path from here.** Trump Accounts launched July 4, 2026 with a $1,000 Treasury seed: a functioning federal vehicle for broad public asset ownership. Fund dividends can distribute through the same rails as the P16 accounts. Sources: 617.
 
-**Societal Benefit.** Fund returns projected to finance healthcare, Social Security, Universal Basic Investment, and infrastructure; automation displacement creates long-term distributional pressure that sovereign fund returns can offset; universal distribution of AI productivity gains. Sources: 286.
+**Reach and who gains.** Fund returns projected to finance healthcare, Social Security, Universal Basic Investment, and infrastructure; automation displacement creates long-term distributional pressure that sovereign fund returns can offset; universal distribution of AI productivity gains. Sources: 286.
 
 **Design note.** Governed by an independent Board under a published investment policy, audited each year by the Comptroller General, and reporting annually to Congress (AIPE Act, Secs. 4 and 12).
 
 ### P7 · Universal Benefit & Wage Floor Indexing Act
 *Index minimum wage, benefit-eligibility thresholds, and program income caps to CPI automatically.*
 
-**Vehicle:** Bill 16 ECFA, Title I · **Phase I** · **Score 9.3** (GP 5 / UT 4 / B 5) · ◆ **Core**
+**Vehicle:** Bill 16 ECFA, Title I · **Phase I** · **Case strength 9.0 · Strong** (E 5 / T 3 / L 5) · **Agenda fit 9 · Strong** (R 4 / W 5) · ◆ **Core**
 
-**Assessment.** GP=5 — automatic wage/benefit indexing to inflation is close to a universal norm among Tier 1 comparators (France's SMIC, Belgium's wage indexation). Sources: 987.
+**Assessment.** Automatic wage and benefit indexing to inflation is close to a universal norm among comparable democracies (France's SMIC, Belgium's wage indexation). Sources: 987.
 
 **Current status.** Includes an independent wage advisory commission (UK Low Pay Commission model) recommending real increases above the indexed floor.
 
 ### P8 · Automatic Countercyclical Stabilization Act
 *Codified Sahm Rule direct payments.*
 
-**Vehicle:** Bill 16 ECFA, Title II · **Phase I** · **Score 8.0** (GP 3 / UT 4 / B 5) · ◆ **Core**
+**Vehicle:** Bill 16 ECFA, Title II · **Phase I** · **Case strength 8.5 · Strong** (E 4 / T 4 / L 5) · **Agenda fit 8 · Strong** (R 4 / W 4) · ◆ **Core**
 
 **Assessment.** Codifies the recession trigger economist Claudia Sahm proposed in 2019: automatic payments once the three-month average unemployment rate rises 0.5 points above its low of the prior 12 months, capped near 0.7% of GDP in the first year, and administered by formula rather than by discretionary declaration. A confirming second indicator guards against false signals like the one in August 2024. Sources: 471, 472, 988.
 
 ### P9 · SAFE Banking Act Adoption
 *Cannabis banking access.*
 
-**Vehicle:** Bill 3A ACFM Act Part A, Title VII · **Phase I** · **Score 8.0** (GP 4 / UT 4 / B 4) · ● **Build**
+**Vehicle:** Bill 3A ACFM Act Part A, Title VII · **Phase I** · **Case strength 7.5 · Solid** (E 3 / T 4 / L 5) · **Agenda fit 5 · Weak** (R 2 / W 3) · ● **Build**
 
 **Assessment.** SAFE Banking has passed the House **seven separate times since 2013** and never once received a Senate floor vote, reintroduced yet again in June 2026 with bipartisan sponsors (Merkley, Warren, Murkowski, Daines). The inconsistency: any other state-legal business gets ordinary banking access; cannabis businesses in the same states are forced into cash-only operation, creating a well-documented public-safety problem (robbery risk, money laundering exposure) that banking access would directly solve. The 2026 move of medical marijuana to Schedule III did not fix this — it is a banking-regulation gap, not a scheduling gap. Sources: 478, 629, 989.
 
@@ -843,32 +840,32 @@ A plan that asks to be held accountable should say in advance what success looks
 ### P10 · Disruptive Technology Incentive Mechanism Design Act
 *Advance market commitments, milestone payments, prizes, and other pay-for-results tools in one federal framework, paid only when results are delivered.*
 
-**Vehicle:** Bill 2 IIC Act, Title II · **Phase I** · **Score 8.0** (GP 4 / UT 4 / B 4) · ● **Build**
+**Vehicle:** Bill 2 IIC Act, Title II · **Phase I** · **Case strength 8.0 · Strong** (E 4 / T 4 / L 4) · **Agenda fit 6 · Mixed** (R 3 / W 3) · ● **Build**
 
 **Assessment.** Four already-proven mechanisms, standardized into one framework rather than left to ad hoc program design: advance market commitments — fixed-price purchases paid only on delivery against a defined performance bar (Gavi's pneumococcal vaccine commitment; Operation Warp Speed); milestone prizes paid only for objectively verified technical results (the $10 million Ansari X Prize drew more than $100 million in private investment); fixed-price milestone contracting as the default over cost-plus, modeled on NASA's commercial cargo program; and production-linked tax credits tied to verified output rather than spending (the 45X and 45Y credits). The common principle: pay for delivered results, never for promises or announcements. Sources: 502, 503, 504, 505, 506.
 
 ### P11 · Debt-Equity Tax Parity Act
 *Reduce the tax code's bias toward debt by restoring the tighter limit on business interest deductions.*
 
-**Vehicle:** Bill 5 BWDS Act, Title IV · **Phase II** · **Score 6.7** (GP 4 / UT 3 / B 3) · ● **Build**
+**Vehicle:** Bill 5 BWDS Act, Title IV · **Phase II** · **Case strength 7.5 · Solid** (E 3 / T 4 / L 5) · **Agenda fit 5 · Weak** (R 2 / W 3) · ● **Build**
 
-**Assessment.** Corrects a real tilt in the tax code: interest on debt is deductible while the return to equity is not, which favors financial engineering over productive investment. The existing 1% stock-buyback excise tax (2022) does not fix the imbalance — analysts across the spectrum (Tax Foundation, AEI) note it can worsen it, because it raises the cost of equity distributions without touching interest deductibility. The proposal narrows the tilt from the debt side: it restores the stricter limit on business interest deductions, measured after depreciation and amortization, that applied from 2022 until the 2025 law loosened it. Equity allowances of the kind once used abroad are not proposed; Belgium and Italy have repealed theirs. US Transition is scored 3 because the stricter limit was federal law for several years; Societal Benefit is scored 3 because the effect is real but indirect. Sources: 514, 515, 516, 966.
+**Assessment.** Corrects a real tilt in the tax code: interest on debt is deductible while the return to equity is not, which favors financial engineering over productive investment. The existing 1% stock-buyback excise tax (2022) does not fix the imbalance — analysts across the spectrum (Tax Foundation, AEI) note it can worsen it, because it raises the cost of equity distributions without touching interest deductibility. The proposal narrows the tilt from the debt side: it restores the stricter limit on business interest deductions, measured after depreciation and amortization, that applied from 2022 until the 2025 law loosened it. Equity allowances of the kind once used abroad are not proposed; Belgium and Italy have repealed theirs. The stricter limit was federal law for several years, which eases the path back, and its effect is real but indirect. The evidence cuts both ways: after the 2017 law limited interest deductions, affected firms cut leverage by 7.6% of assets (Carrizosa, Gaertner and Lynch, 2023), and a study of small high-interest firms found they also cut investment and hiring (Sanati). Sources: 514, 515, 516, 966, 1208, 1209.
 
 **Current status.** The 2025 reconciliation law (P.L. 119-21) restored the EBITDA base for §163(j), moving federal policy toward greater interest deductibility, the opposite direction from this proposal. Sources: 966.
 
 ### P12 · Industrial Commons Preservation Act
 *Weights R&D incentives toward domestic co-location of manufacturing and research.*
 
-**Vehicle:** Bill 2 IIC Act, Title II · **Phase I** · **Score 8.0** (GP 4 / UT 4 / B 4) · ● **Build**
+**Vehicle:** Bill 2 IIC Act, Title II · **Phase I** · **Case strength 6.0 · Mixed** (E 2 / T 4 / L 4) · **Agenda fit 5 · Weak** (R 2 / W 3) · ● **Build**
 
-**Assessment.** Formalizes Pisano and Shih's "industrial commons" thesis within the mechanism-design framework of P10: manufacturing and research capability are not separable in the way policy often assumes. Losing the factory floor eventually costs the ability to invent in that field, because innovation depends on feedback between builders and designers working in the same place, so research incentives are weighted toward domestic co-location of manufacturing and research. Sources: 517.
+**Assessment.** Formalizes Pisano and Shih's "industrial commons" thesis within the mechanism-design framework of P10: manufacturing and research capability are not separable in the way policy often assumes. Losing the factory floor eventually costs the ability to invent in that field, because innovation depends on feedback between builders and designers working in the same place, so research incentives are weighted toward domestic co-location of manufacturing and research. The mechanism has support: five years after a large manufacturing plant opened, existing plants in the winning county were about 12% more productive than those in the runner-up county (Greenstone, Hornbeck and Moretti, 2010). No study yet tests incentives for keeping research and production together. Sources: 517, 1257.
 
 ### P13 · National Dual Apprenticeship Pipeline Act
 *German-model apprenticeships run through production employers.*
 
-**Vehicle:** Bill 1 COLT Act, Title V · **Phase I** · **Score 8.7** (GP 5 / UT 4 / B 4) · ● **Build**
+**Vehicle:** Bill 1 COLT Act, Title V · **Phase I** · **Case strength 7.0 · Solid** (E 4 / T 3 / L 3) · **Agenda fit 7 · Solid** (R 3 / W 4) · ● **Build**
 
-**Assessment.** German- and Swiss-model dual apprenticeships run through production employers. Part of the shift toward a service economy is genuine "cost disease" common to every mature economy and not fully reversible by policy, but part reflects a US tax-code tilt toward financial engineering over productive investment, which is fixable; US manufacturing fell from about 28% of GDP in the 1950s to roughly 10% today. This proposal builds the workforce half of the production-and-research chain, complementing the capital-allocation focus of P11 and P12. Sources: 519, 992, 993.
+**Assessment.** German- and Swiss-model dual apprenticeships run through production employers. Part of the shift toward a service economy is genuine "cost disease" common to every mature economy and not fully reversible by policy, but part reflects a US tax-code tilt toward financial engineering over productive investment, which is fixable; US manufacturing fell from about 28% of GDP in the 1950s to roughly 10% today. This proposal builds the workforce half of the production-and-research chain, complementing the capital-allocation focus of P11 and P12. The model's results are measured: in ten US States, registered apprentices earned about $6,600 more a year than similar non-participants by the sixth year, with benefits far above costs (Mathematica for the Labor Department, 2012), and firm surveys in Switzerland and Germany find that many employers recoup their training costs by the end of training (Muehlemann and Wolter, 2014). Sources: 519, 992, 993, 1039, 1256.
 
 -----
 
@@ -877,74 +874,74 @@ A plan that asks to be held accountable should say in advance what success looks
 ### P14 · Restore Public Health Infrastructure & Biomedical Accountability
 *Restore ACIP statutory independence; return CDC/NIH funding to an inflation-adjusted 2019 baseline; rebuild public health infrastructure.*
 
-**Vehicle:** Standalone S-3 · **Phase I** · **Score 8.7** (GP 5 / UT 3 / B 5) · ● **Build**
+**Vehicle:** Standalone S-3 · **Phase I** · **Case strength 6.5 · Mixed** (E 3 / T 3 / L 4) · **Agenda fit 7 · Solid** (R 4 / W 3) · ● **Build**
 
-**Global Precedent.** UK NICE, Germany RKI, France Santé Publique France, Australia ATAGI all operate with statutory independence and multi-year funding stability; OECD documents consistent correlation between infrastructure investment and population outcomes; US CDC was global leader through mid-2010s. Sources: 39, 192.
+**Evidence.** UK NICE, Germany RKI, France Santé Publique France, Australia ATAGI all operate with statutory independence and multi-year funding stability; OECD documents consistent correlation between infrastructure investment and population outcomes; US CDC was global leader through mid-2010s. Sources: 39, 192.
 
-**US Transition.** Day 1 executive component (funding restoration, ACIP independence) requires no congressional action; legislative components (vaccine advisory committee standards) require Phase I legislation; 1–3 year timeline to operational restoration; Yale Budget Lab documents $600B deficit impact of IRS defunding — same root cause documented for CDC. Sources: 5, 54, 311.
+**Path from here.** Executive steps under existing authority can begin on Day 1, but returning CDC and NIH funding to the 2019 baseline needs appropriations, and the vaccine advisory committee standards need Phase I legislation (S-3); 1–3 year timeline to operational restoration; Yale Budget Lab documents $600B deficit impact of IRS defunding — same root cause documented for CDC. Sources: 5, 54, 311.
 
-**Societal Benefit.** COVID-19 demonstrated the population-wide cost of infrastructure deterioration: CDC test failure (Feb 2020) attributable to budget cuts contributed to pandemic spread costing hundreds of thousands of lives; measles resurgence (2,289 cases in 2025 and more than 5,000 in 2026, the most since 1991; CDC, Nov 2026) is the current consequence of ACIP authority erosion; public health workforce shortfall ~80,000. Sources: 39, 40, 54, 192.
+**Reach and who gains.** COVID-19 demonstrated the population-wide cost of infrastructure deterioration: CDC test failure (Feb 2020) attributable to budget cuts contributed to pandemic spread costing hundreds of thousands of lives; measles resurgence (2,289 cases in 2025 and more than 5,000 in 2026, the most since 1991; CDC, Nov 2026) is the current consequence of ACIP authority erosion; public health workforce shortfall ~80,000. Sources: 39, 40, 54, 192.
 
 **Current status.** The CDC's January 2026 schedule change was stayed in March 2026 because ACIP is named in statute, showing statutory codification is the effective safeguard. Codify ACIP membership qualifications, conflict-of-interest rules and the evidence-to-recommendation process, and tie insurer coverage obligations to that codified process. Sources: 619, 621.
 
 ### P15 · Affordable, Available Childcare
 *Childcare made affordable through a refundable federal credit reaching households up to 300% of the poverty line, with provider supply grants that raise capacity and workforce pay; Nordic public systems are the long-run model.*
 
-**Vehicle:** Bill 1 COLT Act, Title II — Phase I stage → Bill 4 FSW Act, Title I — Phase II stage · **Phase I → II** · **Score 8.7** (GP 5 / UT 3 / B 5) · ◆ **Core**
+**Vehicle:** Bill 1 COLT Act, Title II — Phase I stage → Bill 4 FSW Act, Title I — Phase II stage · **Phase I → II** · **Case strength 8.5 · Strong** (E 4 / T 4 / L 5) · **Agenda fit 9 · Strong** (R 4 / W 5) · ◆ **Core**
 
-**Global Precedent.** UNICEF ranks the childcare policies of 41 high-income OECD and EU countries; OECD countries spend on average just over 0.8% of GDP on early childhood education and care, while the US spends less than 0.5%; Germany and Estonia: net cost 0–1% of household wages; Quebec natural experiment (Baker-Gruber-Milligan, JPE 2008) is Tier A evidence; US childcare costs are among the highest in the OECD as a share of wages. Sources: 42, 43, 44, 46, 1081.
+**Evidence.** UNICEF ranks the childcare policies of 41 high-income OECD and EU countries; OECD countries spend on average just over 0.8% of GDP on early childhood education and care, while the US spends less than 0.5%; Germany and Estonia: net cost 0–1% of household wages; Quebec natural experiment (Baker-Gruber-Milligan, JPE 2008) is Tier A evidence that subsidized care raised mothers' employment, though the same study found children worse off on measures from aggression to motor and social skills to illness; US childcare costs are among the highest in the OECD as a share of wages. Sources: 42, 43, 44, 46, 1081.
 
-**US Transition.** Reconciliation vehicle via Bill 4/FSW (IRC §21 structure); CBO BBB childcare score ($381.5B gross over 6 years) establishes scoring precedent; 3–5 year to meaningful implementation; Connecticut, Vermont, and DC programs demonstrate state-level feasibility. Sources: 47.
+**Path from here.** Reconciliation vehicle via Bill 4/FSW (IRC §21 structure); CBO BBB childcare score ($381.5B gross over 6 years) establishes scoring precedent; 3–5 year to meaningful implementation; Connecticut, Vermont, and DC programs demonstrate state-level feasibility. Sources: 47.
 
-**Societal Benefit.** Quebec: every $1 invested returned about $1.47 to government ($1.04 to Quebec, $0.43 to Ottawa); ~70,000 additional mothers employed, $5.1B Quebec GDP impact (Fortin-Godbout-St-Cerny, 2013); affects 70%+ of families with children; strongly progressive burden relief — childcare costs represent highest share of income for lower-income working families. Sources: 45, 46.
+**Reach and who gains.** Quebec: every $1 invested returned about $1.47 to government ($1.04 to Quebec, $0.43 to Ottawa); ~70,000 additional mothers employed, $5.1B Quebec GDP impact (Fortin-Godbout-St-Cerny, 2013); affects 70%+ of families with children; strongly progressive burden relief — childcare costs represent highest share of income for lower-income working families. Sources: 45, 46.
 
 **Financing.** The first stage (COLT Act, Phase I) is paid for within that bill and does not depend on any Phase II revenue. The near-universal expansion (FSW Act) phases in as fast as Phase II revenue allows (FSW Sec. 5); no family's credit is ever reduced. Sources: 925.
 
 ### P16 · Universal Basic Investment for Children (Trump Account Progressive Top-Up)
 *Annual progressive contributions to the investment account of every child in a low- or middle-income household from age 1 to 16, invested in index funds or Treasury securities and available at 18.*
 
-**Vehicle:** Bill 4 FSW Act, Title V · **Phase II** · **Score 8.0** (GP 3 / UT 4 / B 5) · ● **Build**
+**Vehicle:** Bill 4 FSW Act, Title V · **Phase II** · **Case strength 8.5 · Strong** (E 4 / T 4 / L 5) · **Agenda fit 9 · Strong** (R 4 / W 5) · ● **Build**
 
-**Global Precedent.** Connecticut CT Baby Bonds (launched July 2023, ~13,300 enrolled in first 9 months at $3,200/Medicaid birth) is the US analog; UK Child Trust Fund (2002–2011) and Singapore Baby Bonus demonstrate Tier 1 precedent for government-initiated child investment accounts. Sources: 287.
+**Evidence.** Connecticut CT Baby Bonds (launched July 2023, ~13,300 enrolled in first 9 months at $3,200/Medicaid birth) is the US analog; UK Child Trust Fund (2002–2011) and Singapore's Baby Bonus are precedents for government-initiated child investment accounts; a statewide randomized experiment in Oklahoma, which opened accounts with $1,000 at birth, found very large positive effects on financial outcomes by age 12 and some positive nonfinancial effects. Sources: 287, 1196.
 
-**US Transition.** Trump Accounts (P.L. 119-21) are live with 60M+ children auto-enrolled (Treasury, Sept–Oct 2026). Designed to deliver the ARA's progressive, income-tested deposits through Trump Account rails, auto-claim the $1,000 seed, and cap account fees, building on the existing vehicle rather than creating a parallel one. Sources: 617, 624.
+**Path from here.** Trump Accounts (P.L. 119-21) are live with 60M+ children auto-enrolled (Treasury, Sept–Oct 2026). Designed to deliver the ARA's progressive, income-tested deposits through Trump Account rails, auto-claim the $1,000 seed, and cap account fees, building on the existing vehicle rather than creating a parallel one. Sources: 617, 624.
 
-**Societal Benefit.** Expanded Child Tax Credit (2021) kept 3.7M children out of poverty in December 2021, cutting monthly child poverty by close to 30%; universal baby bonds directly address intergenerational wealth gap; distributional impact maximally progressive — highest benefit to children born into lowest-wealth households. Sources: 48, 287.
+**Reach and who gains.** Deposits reach every child in a low- or middle-income household from age 1 to 16, with the largest amounts for the lowest-income families; the bill leaves the amounts open. The accounts build wealth for adulthood rather than raising income now, so they work on the gap in family wealth, not on current poverty.
 
 ### P17 · Non-Profit Prison System
 *Eliminate private prisons; nonprofit management of all facilities; expand mental and behavioral health programs.*
 
-**Vehicle:** Executive (DOJ + state incentives) · **Phase II** · **Score 7.3** (GP 4 / UT 3 / B 4) · ● **Build**
+**Vehicle:** Executive (DOJ + state incentives) · **Phase II** · **Case strength 7.0 · Solid** (E 3 / T 3 / L 5) · **Agenda fit 8 · Strong** (R 3 / W 5) · ● **Build**
 
-**Global Precedent.** US incarceration rate: 550 per 100,000 (BJS, 2023) vs. a median of 110 across Council of Europe prison systems (2025) and 69 in Germany; peer systems are predominantly public: 109 of 125 prisons in England and Wales are public-sector (2025), as are 89 of 97 in Australia, where private prisons hold 16.5% of prisoners; DOJ rulemaking and contracting authority allow transition from private to non-profit management without new legislation. Sources: 60, 1074, 1075, 1082, 1083.
+**Evidence.** US incarceration rate: 550 per 100,000 (BJS, 2023) vs. a median of 110 across Council of Europe prison systems (2025) and 69 in Germany; peer systems are predominantly public: 109 of 125 prisons in England and Wales are public-sector (2025), as are 89 of 97 in Australia, where private prisons hold 16.5% of prisoners; DOJ rulemaking and contracting authority allow transition from private to non-profit management without new legislation. Sources: 60, 1074, 1075, 1082, 1083.
 
-**US Transition.** Federal facilities (BOP): executive authority sufficient for contract non-renewal; state facilities require DOJ incentive grants and cooperative agreements; opening a private prison modestly lengthens criminal sentences in that state (Dippel and Poyker, 2019); full transition 5–10 years. Sources: 968.
+**Path from here.** Federal facilities (BOP): executive authority sufficient for contract non-renewal; state facilities require DOJ incentive grants and cooperative agreements; opening a private prison modestly lengthens criminal sentences in that state (Dippel and Poyker, 2019); full transition 5–10 years. Sources: 968.
 
-**Societal Benefit.** A meta-analysis finds no reliable cost savings from private prisons and similar quality of confinement (Lundahl et al., 2009); expanded behavioral health treatment reduces recidivism: 48.2% of Bureau of Prisons residential drug treatment completers recidivated within eight years, against 68.0% of eligible non-participants, consistent with the Bureau's earlier TRIAD evaluation; distributional impact progressive — incarceration falls disproportionately on lower-income and minority populations. Sources: 61, 985, 1084, 1085.
+**Reach and who gains.** A meta-analysis finds no reliable cost savings from private prisons and similar quality of confinement (Lundahl et al., 2009); expanded behavioral health treatment reduces recidivism: 48.2% of Bureau of Prisons residential drug treatment completers recidivated within eight years, against 68.0% of eligible non-participants, consistent with the Bureau's earlier TRIAD evaluation; distributional impact progressive — incarceration falls disproportionately on lower-income and minority populations. Sources: 61, 985, 1084, 1085.
 
 ### P18 · Drug Rescheduling & Harm Reduction
 *Regulated recreational/social drug schedule; enforce quality testing, taxation, and safe delivery research.*
 
-**Vehicle:** Executive (DEA/HHS rulemaking) → Bill 14 SCPS Act, Title VI — regulated adult market and tax · **Phase II** · **Score 7.3** (GP 4 / UT 3 / B 4) · ● **Build**
+**Vehicle:** Executive (DEA/HHS rulemaking) → Bill 14 SCPS Act, Title VI — regulated adult market and tax · **Phase II** · **Case strength 6.5 · Mixed** (E 3 / T 3 / L 4) · **Agenda fit 8 · Strong** (R 4 / W 4) · ● **Build**
 
-**Global Precedent.** Portugal decriminalization (2001) with harm reduction services documented 75% reduction in drug-related deaths; Netherlands, Switzerland, Canada supervised consumption sites; DEA partial final order (April 23, 2026) moved FDA-approved and state-medical marijuana to Schedule III — first US executive step. Sources: 289.
+**Evidence.** Portugal decriminalization (2001) with harm reduction services documented 75% reduction in drug-related deaths; Netherlands, Switzerland, Canada supervised consumption sites; DEA partial final order (April 23, 2026) moved FDA-approved and state-medical marijuana to Schedule III — first US executive step. Sources: 289.
 
-**US Transition.** DOJ final order (April 2026) moved state-licensed medical and FDA-approved marijuana to Schedule III; a DEA hearing on broader rescheduling ran June 29–July 15, 2026, and the administrative law judge's recommended decision is pending. Sources: 628, 629, 630.
+**Path from here.** DOJ final order (April 2026) moved state-licensed medical and FDA-approved marijuana to Schedule III; a DEA hearing on broader rescheduling ran June 29–July 15, 2026, and the administrative law judge's recommended decision is pending. Sources: 628, 629, 630.
 
-**Societal Benefit.** Regulated recreational drug schedule with quality testing and taxation reduces overdose deaths, reduces incarceration for non-violent drug offenses, and generates state/federal tax revenue; harm reduction interventions have Tier A evidence for reducing HIV transmission and overdose mortality. Sources: 289.
+**Reach and who gains.** Regulated recreational drug schedule with quality testing and taxation reduces overdose deaths, reduces incarceration for non-violent drug offenses, and generates state/federal tax revenue; harm reduction interventions have Tier A evidence for reducing HIV transmission and overdose mortality. Sources: 289.
 
 **Design note.** Rescheduling, harm reduction, and testing research proceed under existing executive authority. A regulated adult market and its tax need a statute, carried in the Second Chance & Public Safety Act; no State is required to permit sales.
 
 ### P19 · Universal Government-Funded Healthcare
 *Universal public coverage of medically necessary care from a date Congress sets in the Act: everyone without other coverage is covered from that date, and people with another plan may switch by age band, children, young adults, and people aged 55–64 without job-based coverage first; built on the public option and Medicare's provider network, and existing private and employer plans may continue; funded by a healthcare contribution every worker and employer pays, as with Medicare's hospital tax, and general revenue, with new revenue and a certified military budget reallocation building its reserve.*
 
-**Vehicle:** Bill 1 COLT Act, Title IV — bridge → Bill 6 POHE Act (public option: rural and small-business pools first; statutory expansion trigger) — Phase II stage → Bill 9 UCT Act (universal coverage by age band) · **Phase I → III** · **Score 7.3** (GP 5 / UT 1 / B 5) · ○ **Long horizon**
+**Vehicle:** Bill 1 COLT Act, Title IV — bridge → Bill 6 POHE Act (public option: rural and small-business pools first; statutory expansion trigger) — Phase II stage → Bill 9 UCT Act (universal coverage by age band) · **Phase I → III** · **Case strength 7.5 · Solid** (E 5 / T 2 / L 3) · **Agenda fit 9 · Strong** (R 5 / W 4) · ○ **Long horizon**
 
-**Global Precedent.** Implemented at national scale in all 16 Tier 1 comparators; US spends $14,885/capita (17.2% of GDP) vs. OECD average $5,967 (9.3%); every peer nation provides universal coverage at lower cost; Commonwealth Fund (2024): the US ranks last of 10 countries overall, and last on access to care, equity, and health outcomes. Sources: 39, 40, 41, 192.
+**Evidence.** Almost every comparable democracy covers its whole population; US spends $14,885/capita (17.2% of GDP) vs. OECD average $5,967 (9.3%); every peer nation provides universal coverage at lower cost; Commonwealth Fund (2024): the US ranks last of 10 countries overall, and last on access to care, equity, and health outcomes. Sources: 39, 40, 41, 192.
 
-**US Transition.** Structural barrier: ERISA §502 coordination, provider rate-setting (employers and private insurers paid hospitals 254% of what Medicare would have paid in 2022), displacement of private insurance as enrollment shifts (private health insurance spending was $1.64 trillion in 2024), 60-vote Senate threshold, and organized industry opposition combine to make transition genuinely structural rather than merely political; the UCT Act builds on the public option and Medicare's provider network rather than a new system: Medicare covered about 18.9 million people aged 65 and over when it began in July 1966, and a Medicare-based public option open to individuals and employers would cut federal deficits by about $388 billion over ten years (Urban Institute, 2023); 7+ year phased implementation minimum; CBO single-payer: +$1.5–3.0T federal subsidies in 2030 alone. Sources: 55, 56, 1188, 1189, 1194.
+**Path from here.** Structural barrier: ERISA §502 coordination, provider rate-setting (employers and private insurers paid hospitals 254% of what Medicare would have paid in 2022), displacement of private insurance as enrollment shifts (private health insurance spending was $1.64 trillion in 2024), 60-vote Senate threshold, and organized industry opposition combine to make transition genuinely structural rather than merely political; the UCT Act builds on the public option and Medicare's provider network rather than a new system: Medicare covered about 18.9 million people aged 65 and over when it began in July 1966, and a Medicare-based public option open to individuals and employers would cut federal deficits by about $388 billion over ten years (Urban Institute, 2023); 7+ year phased implementation minimum; CBO single-payer: +$1.5–3.0T federal subsidies in 2030 alone. Sources: 55, 56, 1188, 1189, 1194.
 
-**Societal Benefit.** Two-thirds of personal bankruptcy filers surveyed in 2013–2016 cited medical bills or illness-related work loss as contributors, about 530,000 bankruptcies a year (Himmelstein et al., AJPH 2019); Sommers, Baicker, and Epstein (NEJM 2012): state Medicaid expansions were associated with a 6.1% reduction in adjusted mortality; universal coverage eliminates the coverage gaps, network inadequacy, and cost-sharing barriers that disproportionately burden lower-income Americans. Sources: 1192, 1193, 40.
+**Reach and who gains.** Two-thirds of personal bankruptcy filers surveyed in 2013–2016 cited medical bills or illness-related work loss as contributors, about 530,000 bankruptcies a year (Himmelstein et al., AJPH 2019); Sommers, Baicker, and Epstein (NEJM 2012): state Medicaid expansions were associated with a 6.1% reduction in adjusted mortality; universal coverage eliminates the coverage gaps, network inadequacy, and cost-sharing barriers that disproportionately burden lower-income Americans. Sources: 1192, 1193, 40.
 
 **Design note.** Healthcare is a universal public guarantee; delivery and medical innovation stay open to competition. The guarantee covers medically necessary care: coverage follows medical need and evidence, care for appearance alone is outside it, and any disputed decision can go to independent clinical review. From a date Congress sets in the UCT Act, everyone without other coverage is covered, enrolled when they apply or receive care, and people with another plan may switch by age band, children, young adults, and people aged 55–64 without job-based coverage first. No one is enrolled without contact, no one is turned away for lack of coverage, and no one is compelled to leave an existing plan. The Fund is built on the public option and Medicare's provider network: any provider that takes Medicare must take Fund patients. There are no premiums, and cost-sharing is capped as a share of household income, as Germany caps co-payments at 2% of gross income, or 1% with a chronic illness. Every worker and employer pays the healthcare contribution whether or not they keep a private plan, as every worker pays Medicare's hospital insurance tax. That keeps a voluntary system stable: where private coverage runs beside public coverage, stable systems pool money or risk across everyone. Germany generally keeps people who left statutory insurance for private plans from returning after age 55, the Netherlands equalizes risk across insurers, and in Chile, where private premiums follow health risk and public premiums follow income, higher-risk people sort into the public plan. The Act sets which program pays first; AIPE returns, BWDS revenue, and the defense reallocation build the Fund's reserve and never carry the guarantee. After full rollout, Congress chooses between a permanent hybrid and single payer on a side-by-side report. The single-payer cost figures in Part VI are the upper bound, reached only if enrollment becomes universal. Sources: 964, 965, 1185, 1186, 1187, 1190.
 
@@ -955,49 +952,49 @@ A plan that asks to be held accountable should say in advance what success looks
 ### P20 · Bodily Autonomy Legal Framework
 *Federal bodily autonomy standard protecting abortion, contraception, gender-affirming care, and IVF from state compulsion.*
 
-**Vehicle:** Legislation and constitutional amendment track (text to be drafted); executive pathway memorandum E-26 · **Phase III** · **Score 7.3** (GP 4 / UT 2 / B 5) · ○ **Long horizon**
+**Vehicle:** Legislation and constitutional amendment track (text to be drafted); executive pathway memorandum E-26 · **Phase III** · **Case strength 6.0 · Mixed** (E 4 / T 2 / L 2) · **Agenda fit 9 · Strong** (R 5 / W 4) · ○ **Long horizon**
 
-**Global Precedent.** France's constitution has guaranteed women's freedom to have an abortion since March 2024; Canada's Supreme Court struck down the criminal abortion law as unconstitutional in 1988 (R. v. Morgentaler); Germany exempts abortion in the first 12 weeks after counselling from punishment (§218a StGB); 43 of 49 European countries allow abortion on request, at least in early pregnancy; WHO research finds the share of safe abortions far lower where abortion is legally restricted. Sources: 50, 1086, 1087, 1088, 1089.
+**Evidence.** France's constitution has guaranteed women's freedom to have an abortion since March 2024; Canada's Supreme Court struck down the criminal abortion law as unconstitutional in 1988 (R. v. Morgentaler); Germany exempts abortion in the first 12 weeks after counselling from punishment (§218a StGB); 43 of 49 European countries allow abortion on request, at least in early pregnancy; WHO research finds the share of safe abortions far lower where abortion is legally restricted. Sources: 50, 1086, 1087, 1088, 1089.
 
-**US Transition.** Post-Dobbs constitutional landscape: federal statutory protection faces immediate challenge; interstate travel and commerce clause architecture requires doctrinal development; 60-vote Senate threshold; most durable protection requires constitutional amendment or significant Court composition change; UT=2 reflects statutory track feasibility under favorable conditions.
+**Path from here.** Post-Dobbs constitutional landscape: federal statutory protection faces immediate challenge; interstate travel and commerce clause architecture requires doctrinal development; 60-vote Senate threshold; most durable protection requires constitutional amendment or significant Court composition change; the statutory track is feasible only under favorable conditions.
 
-**Societal Benefit.** ACOG warns that abortion restrictions increase maternal mortality, complicate miscarriage and ectopic pregnancy care, and delay cancer treatment; assisted reproduction such as IVF produced 98,289 infants in 2022, about 2.6% of US births, the births IVF restrictions would put at risk; Turnaway Study (Foster et al.): women denied abortions show worse economic, health, and child welfare outcomes across 5-year follow-up; gender-affirming care (Endocrine Society) associated with significant mental health improvements. Sources: 49, 51, 53, 1076.
+**Reach and who gains.** ACOG warns that abortion restrictions increase maternal mortality, complicate miscarriage and ectopic pregnancy care, and delay cancer treatment; assisted reproduction such as IVF produced 98,289 infants in 2022, about 2.6% of US births, the births IVF restrictions would put at risk; Turnaway Study (Foster et al.): women denied abortions show worse economic, health, and child welfare outcomes across 5-year follow-up; gender-affirming care (Endocrine Society) associated with significant mental health improvements. Sources: 49, 51, 53, 1076.
 
 **Recent sources.** 634.
 
 ### P21 · Social Security Modernization
 *Close 57% of the long-range gap by applying the payroll tax to earnings above $250,000, which keeps full benefits payable for about two more decades while Congress completes the rest; add a special minimum benefit for long-career low earners; protect every current beneficiary's benefit; later integrate with Universal Basic Investment.*
 
-**Vehicle:** Standalone S-6 Social Security Protection Act — first stage, before the late-2032 depletion date → Phase III integration with Universal Basic Investment · **Phase I → III** · **Score 6.0** (GP 3 / UT 2 / B 4) · ◆ **Core**
+**Vehicle:** Standalone S-6 Social Security Protection Act — first stage, before the late-2032 depletion date → Phase III integration with Universal Basic Investment · **Phase I → III** · **Case strength 7.5 · Solid** (E 4 / T 2 / L 5) · **Agenda fit 10 · Strong** (R 5 / W 5) · ◆ **Core**
 
-**Global Precedent.** Australia's superannuation system requires employer contributions of 12% of ordinary earnings (from July 2025), and Sweden's multi-pillar system puts 16% of pensionable income into the income pension and 2.5% into the premium pension, with a guarantee pension as a floor; US-specific challenge — preserving earned-benefit covenant while integrating Universal Basic Investment — has limited direct peer analog. Sources: 1090, 1091.
+**Evidence.** Australia's superannuation system requires employer contributions of 12% of ordinary earnings (from July 2025), and Sweden's multi-pillar system puts 16% of pensionable income into the income pension and 2.5% into the premium pension, with a guarantee pension as a floor; US-specific challenge — preserving earned-benefit covenant while integrating Universal Basic Investment — has limited direct peer analog. Sources: 1090, 1091.
 
-**US Transition.** SSA Trustees Report (2026): retirement (OASI) trust fund depletion in late 2032, after which its income covers 78% of scheduled benefits; combined OASDI in 2034, at 83%; Social Security Fairness Act (2025) worsened the trajectory by $195.7B/10yr; the 60-vote threshold, AARP political mobilization, and cross-partisan constituent attachment make reform extremely politically constrained; 10+ year implementation. Sources: 808, 1046.
+**Path from here.** SSA Trustees Report (2026): retirement (OASI) trust fund depletion in late 2032, after which its income covers 78% of scheduled benefits; combined OASDI in 2034, at 83%; Social Security Fairness Act (2025) worsened the trajectory by $195.7B/10yr; the 60-vote threshold, AARP political mobilization, and cross-partisan constituent attachment make reform extremely politically constrained; 10+ year implementation. Sources: 808, 1046.
 
-**Societal Benefit.** 2026 Trustees Report: 75-year actuarial deficit 4.42% of taxable payroll; closing all of it with the payroll tax alone would take a rate of about 17.0% from 2027, up from 12.4% (Chief Actuary, provision E1.1); reorientation toward greatest need would increase replacement rate for lowest-income retirees who currently receive smallest share of pre-retirement income; integration with Universal Basic Investment creates two-pillar retirement system. Sources: 808, 810.
+**Reach and who gains.** 2026 Trustees Report: 75-year actuarial deficit 4.42% of taxable payroll; closing all of it with the payroll tax alone would take a rate of about 17.0% from 2027, up from 12.4% (Chief Actuary, provision E1.1); reorientation toward greatest need would increase replacement rate for lowest-income retirees who currently receive smallest share of pre-retirement income; integration with Universal Basic Investment creates two-pillar retirement system. Sources: 808, 810.
 
 **Current status.** Current projections show the retirement trust fund running short in late 2032 and a 75-year gap of 4.42% of payroll; applying the payroll tax to earnings above $250,000 would close 57% of it, in a separate trust-fund ledger (Part VI), and in the Chief Actuary's estimate for a 2027 start would keep full benefits payable until 2057. Sources: 636, 638, 950.
 
 ### P22 · Emerging Reproductive Technology Protection & Oversight Act
 *Gamete bank licensing & family limits; donor-conceived person rights; artificial womb/ectogenesis FDA trial pathway + novel consent framework.*
 
-**Vehicle:** Standalone S-1 · **Phase I** · **Score 7.3** (GP 5 / UT 3 / B 3) · ● **Build**
+**Vehicle:** Standalone S-1 · **Phase I** · **Case strength 6.5 · Mixed** (E 3 / T 3 / L 4) · **Agenda fit 4 · Weak** (R 2 / W 2) · ● **Build**
 
 **Assessment.** Combines licensing and family-size limits for gamete banks, rights for donor-conceived people, and an FDA trial pathway for artificial-womb technology. Its third component, a joint-authorization consent framework for ex-utero gestation, answers a question current law does not: who may make medical decisions for a pregnancy that neither gamete contributor physically carries. It addresses that new question directly without taking a position on abortion law itself. Sources: 421, 422, 423, 424, 425, 426, 427.
 
 ### P23 · Rural Health Access Stabilization Act
 *Permanent Rural Health Transformation funding, prioritizing hospitals at risk of closure, rural obstetric care, and the rural health workforce; rural hospitals exempt from site-neutral payment changes.*
 
-**Vehicle:** Bill 1 COLT Act, Title IV · **Phase I** · **Score 8.7** (GP 3 / UT 5 / B 5) · ◆ **Core**
+**Vehicle:** Bill 1 COLT Act, Title IV · **Phase I** · **Case strength 8.5 · Strong** (E 4 / T 4 / L 5) · **Agenda fit 8 · Strong** (R 4 / W 4) · ◆ **Core**
 
-**Assessment.** 417 rural hospitals are currently rated "vulnerable to closure" (41.2% of all rural hospitals operate in the red), and more than half of US counties now lack any hospital with labor and delivery services, affecting nearly 370,000 births a year, and roughly 140 rural hospitals have stopped delivering babies since 2020. Each closure is largely irreversible (staff scatter, equipment is sold, the facility does not reopen), so the proposal is a Phase I bridge that works regardless of whether or how universal coverage eventually arrives. Congress's 2025 response, a $50 billion Rural Health Transformation Program in that year's reconciliation law, has been called "too little, too late" by the leading independent tracker (Chartis), given the pace of closures. Sources: 450, 451, 452, 453, 454.
+**Assessment.** 417 rural hospitals are currently rated "vulnerable to closure" (41.2% of all rural hospitals operate in the red), and more than half of US counties now lack any hospital with labor and delivery services, affecting nearly 370,000 births a year, and roughly 140 rural hospitals have stopped delivering babies since 2020. Each closure is largely irreversible (staff scatter, equipment is sold, the facility does not reopen), so the proposal is a Phase I bridge that works regardless of whether or how universal coverage eventually arrives. Congress's 2025 response, a $50 billion Rural Health Transformation Program in that year's reconciliation law, has been called "too little, too late" by the leading independent tracker (Chartis), given the pace of closures. Federal support does keep rural hospitals open: Critical Access Hospital designation reduced closures (McCarthy and Leinenbach, 2026), and hospitals funded by USDA's Community Facilities Program were 94% less likely to close within six years than similar hospitals that were not (USDA, 2025). Sources: 450, 451, 452, 453, 454, 1197, 1198.
 
 **Current status.** The $50B Rural Health Transformation Program (FY2026–2030) is operating, with first-year awards to all 50 states; the proposal extends and makes permanent a running program, against an estimated $137B over ten years in offsetting rural Medicaid losses. Sources: 454, 1051.
 
 ### P24 · Ground Ambulance Billing Protection & EMS Stabilization Act
 *Close the No Surprises Act carve-out.*
 
-**Vehicle:** Bill 1 COLT Act, Title IV · **Phase I** · **Score 6.7** (GP 3 / UT 3 / B 4) · ◆ **Core**
+**Vehicle:** Bill 1 COLT Act, Title IV · **Phase I** · **Case strength 6.5 · Mixed** (E 3 / T 4 / L 3) · **Agenda fit 7 · Solid** (R 3 / W 4) · ◆ **Core**
 
 **Assessment.** Ground ambulances are the one emergency service left outside the No Surprises Act's balance-billing protections. The proposal closes that carve-out and pairs it with an essential-service designation and workforce stabilization for emergency medical services. Sources: 476, 477, 483, 484, 485, 486.
 
@@ -1010,76 +1007,76 @@ A plan that asks to be held accountable should say in advance what success looks
 ### P25 · Address Gerrymandering
 *Federal districting standards for congressional elections; ranked-choice voting rules are set in P31.*
 
-**Vehicle:** Bill 3B ACFM Act Part B, Title I → Bill 11 DIR Act, Sec. 7(a) — state-legislative districts (amendment track) · **Phase I → III** · **Score 8.0** (GP 4 / UT 3 / B 5) · ● **Build**
+**Vehicle:** Bill 3B ACFM Act Part B, Title I → Bill 11 DIR Act, Sec. 7(a) — state-legislative districts (amendment track) · **Phase I → III** · **Case strength 7.0 · Solid** (E 4 / T 2 / L 4) · **Agenda fit 6 · Mixed** (R 3 / W 3) · ● **Build**
 
-**Global Precedent.** Australia Electoral Commission, Canada provincial boundary commissions, UK Boundary Commissions, and New Zealand Representation Commission all remove partisan control from districting; Arizona AIRC and California IIRC demonstrate US state-level feasibility; AIRC upheld in Arizona State Legislature v. AIRC (2015). Sources: 264.
+**Evidence.** Australia Electoral Commission, Canada provincial boundary commissions, UK Boundary Commissions, and New Zealand Representation Commission all remove partisan control from districting; Arizona AIRC and California IIRC demonstrate US state-level feasibility; AIRC upheld in Arizona State Legislature v. AIRC (2015). Sources: 264.
 
-**US Transition.** Federal authority under Elections Clause (Art. I §4) for congressional elections is constitutionally established; Callais (U.S. Supreme Court, April 29, 2026) narrowed VRA §2 to cases where the evidence supports a strong inference of intentional discrimination, complicating enforcement but not Elections Clause authority; 30+ state transition requires either legislative compliance or federal enforcement; one redistricting cycle (2–3 years) for meaningful impact. Sources: 640.
+**Path from here.** Federal authority under Elections Clause (Art. I §4) for congressional elections is constitutionally established; Callais (U.S. Supreme Court, April 29, 2026) narrowed VRA §2 to cases where the evidence supports a strong inference of intentional discrimination, complicating enforcement but not Elections Clause authority; 30+ state transition requires either legislative compliance or federal enforcement; one redistricting cycle (2–3 years) for meaningful impact. Sources: 640.
 
-**Societal Benefit.** Competitive districts structurally increase constituent responsiveness; a study of newsroom cuts found less competitive mayoral races, and suggestive evidence of lower turnout, where coverage shrank (Rubado and Jennings, 2020); every other ARA proposal's durability depends on Congress that faces real electoral accountability; distributional impact universal. Sources: 995.
+**Reach and who gains.** Districts drawn without partisan control should make more congressional races competitive; that competition makes members more responsive is this agenda's argument, not a measured result, and the effect on welfare is indirect. Every other proposal's durability depends on a Congress that faces real electoral accountability. The rules apply to every voter alike.
 
 **Current status.** The proposal already rested on the Elections Clause, which Callais does not reach. Rely solely on the Elections Clause for congressional districts (independent commissions, neutral criteria, partisan-fairness metrics) and add a ban on mid-decade redistricting in response to the 2025–26 redistricting wars. Sources: 639, 640.
 
 ### P26 · National Voting Holiday
 *Establish Election Day as a federal holiday; consolidate minor federal holidays to maintain work-schedule neutrality.*
 
-**Vehicle:** Bill 3B ACFM Act Part B, Title II · **Phase I** · **Score 6.7** (GP 4 / UT 3 / B 3) · ● **Build**
+**Vehicle:** Bill 3B ACFM Act Part B, Title II · **Phase I** · **Case strength 5.0 · Weak** (E 1 / T 3 / L 5) · **Agenda fit 3 · Weak** (R 1 / W 2) · ● **Build**
 
-**Global Precedent.** France votes on Sundays and Australia and New Zealand on Saturdays, while the US is one of 28 democracies that routinely vote on an ordinary weekday; cross-national studies find mixed effects of weekend voting on turnout; 10+ Tier 1 comparators with documented structure. Sources: 997, 998.
+**Evidence.** France votes on Sundays and Australia and New Zealand on Saturdays, while the US is one of 28 democracies that routinely vote on an ordinary weekday; cross-national studies find mixed effects of weekend voting on turnout. Sources: 997, 998.
 
-**US Transition.** Achievable via simple majority legislation or executive proclamation — no structural barrier to enactment; but federal designation alone falls short of the 60–90% population-affected threshold within 10 years: about 47% of private employers gave Martin Luther King Jr. Day as a paid holiday in 2022, nearly four decades after it became a federal holiday in 1983, and access to paid holidays is lowest for service (56%) and part-time (47%) workers. Sources: 1077, 1092.
+**Path from here.** Achievable via simple majority legislation or executive proclamation — no structural barrier to enactment; but federal designation alone falls short of the 60–90% population-affected threshold within 10 years: about 47% of private employers gave Martin Luther King Jr. Day as a paid holiday in 2022, nearly four decades after it became a federal holiday in 1983, and access to paid holidays is lowest for service (56%) and part-time (47%) workers. Sources: 1077, 1092.
 
-**Societal Benefit.** Farber (2009, Princeton) found approximately zero statistically significant effect on voter turnout from Election Day federal holiday designation; policy retains real value as civic signal and marginal scheduling improvement for some workers, but the primary claimed mechanism (turnout increase) is not supported by Tier A evidence. Sources: 297.
+**Reach and who gains.** Farber (2009, Princeton) found approximately zero statistically significant effect on voter turnout from Election Day federal holiday designation; policy retains real value as civic signal and marginal scheduling improvement for some workers, but the primary claimed mechanism (turnout increase) is not supported by Tier A evidence. Sources: 297.
 
 ### P27 · Shutdown Accountability for Congress
 *Strip congressional salaries during shutdowns; require members to remain in DC until resolved.*
 
-**Vehicle:** Bill 3B ACFM Act Part B, Title VII — pay held in escrow, effective after the next House election + House and Senate rules (attendance) · **Phase I** · **Score 6.0** (GP 2 / UT 3 / B 4) · ● **Build**
+**Vehicle:** Bill 3B ACFM Act Part B, Title VII — pay held in escrow, effective after the next House election + House and Senate rules (attendance) · **Phase I** · **Case strength 6.5 · Mixed** (E 2 / T 4 / L 5) · **Agenda fit 6 · Mixed** (R 3 / W 3) · ● **Build**
 
-**Global Precedent.** Government shutdowns are a U.S. exception among peer democracies; Germany's Basic Law lets the federal government make necessary expenditures until a late budget law takes effect (Art. 111), and Australia passes Supply Acts for interim appropriations until the annual bills pass; the principle (legislators bear the cost of failure) is common, but the US mechanism is a structural outlier. Sources: 1093, 1094, 1095.
+**Evidence.** Government shutdowns are a U.S. exception among peer democracies; Germany's Basic Law lets the federal government make necessary expenditures until a late budget law takes effect (Art. 111), and Australia passes Supply Acts for interim appropriations until the annual bills pass; the principle (legislators bear the cost of failure) is common, but the US mechanism is a structural outlier. Sources: 1093, 1094, 1095.
 
-**US Transition.** 27th Amendment constraints on pay reduction require prospective compensation forfeiture rather than retroactive reduction; House and Senate rules changes achievable by majority vote without presidential signature; primary political difficulty: the majority that changes the rules benefits from shutdown threats.
+**Path from here.** 27th Amendment constraints on pay reduction require prospective compensation forfeiture rather than retroactive reduction; House and Senate rules changes achievable by majority vote without presidential signature; primary political difficulty: the majority that changes the rules benefits from shutdown threats. There is an enacted precedent: the No Budget, No Pay Act of 2013 held members' pay until their chamber adopted a budget resolution; it passed the House 285–144 and the Senate 64–34 with votes from both parties, and both chambers then adopted one, the Senate for the first time in four years. Sources: 1258.
 
-**Societal Benefit.** 2018–2019 35-day shutdown: $11B direct economic cost (CBO); 800,000+ workers affected; federal contractor harm and long-term recruitment damage documented; shutdown normalization degrades federal workforce capacity and public trust in government functioning. Sources: 643.
+**Reach and who gains.** 2018–2019 35-day shutdown: $11B direct economic cost (CBO); 800,000+ workers affected; federal contractor harm and long-term recruitment damage documented; shutdown normalization degrades federal workforce capacity and public trust in government functioning. CBO estimated that the 2025 shutdown would leave $7 billion to $14 billion of real GDP unrecovered, depending on its length. Sources: 643, 1259.
 
 **Recent sources.** 643.
 
 ### P28 · Local News Sustainability & Media Ownership Act
 *Restore public funding for local news; reinstate FCC ownership caps; mandatory local news production minimums; editorial independence from ownership.*
 
-**Vehicle:** Bill 1 COLT Act, Title VI · **Phase I** · **Score 8.0** (GP 4 / UT 3 / B 5) · ● **Build**
+**Vehicle:** Bill 1 COLT Act, Title VI · **Phase I** · **Case strength 7.0 · Solid** (E 3 / T 4 / L 4) · **Agenda fit 6 · Mixed** (R 3 / W 3) · ● **Build**
 
-**Global Precedent.** BBC (UK), CBC (Canada), ABC (Australia), ARD/ZDF (Germany), NRK (Norway) demonstrate well-documented public media models; EU Media Freedom Act (2024) requires a media-pluralism review of media mergers; the FCC's newspaper/broadcast cross-ownership rule, adopted in 1975, stood until the FCC repealed it in 2017, a repeal the Supreme Court upheld in 2021 — restoration is reversion, not novelty. Sources: 999, 1096.
+**Evidence.** BBC (UK), CBC (Canada), ABC (Australia), ARD/ZDF (Germany), NRK (Norway) demonstrate well-documented public media models; EU Media Freedom Act (2024) requires a media-pluralism review of media mergers; the FCC's newspaper/broadcast cross-ownership rule, adopted in 1975, stood until the FCC repealed it in 2017, a repeal the Supreme Court upheld in 2021 — restoration is reversion, not novelty. Sources: 999, 1096.
 
-**US Transition.** FCC rulemaking to reinstate ownership caps is within existing statutory authority; CPB funding restoration (~$500M/yr) achievable through reconciliation; structural editorial separation requirements face First Amendment challenge but commercial speech and broadcast licensing frameworks provide footing; 3–5 year timeline for market structural change. Sources: 644, 1182.
+**Path from here.** FCC rulemaking to reinstate ownership caps is within existing statutory authority; CPB funding restoration (~$500M/yr) achievable through reconciliation; structural editorial separation requirements face First Amendment challenge but commercial speech and broadcast licensing frameworks provide footing; 3–5 year timeline for market structural change. Sources: 644, 1182.
 
-**Societal Benefit.** Medill's State of Local News 2025: nearly 3,500 newspapers closed since 2005; Rubado and Jennings (Urban Affairs Review, 2020): newsroom cuts were followed by less competitive mayoral races and, more tentatively, lower turnout; Gao, Lee and Murphy (Journal of Financial Economics, 2020): municipal borrowing costs rise after a local newspaper closes; democratic accountability infrastructure is at stake. Sources: 183, 995, 996.
+**Reach and who gains.** Medill's State of Local News 2025: nearly 3,500 newspapers closed since 2005; Rubado and Jennings (Urban Affairs Review, 2020): newsroom cuts were followed by less competitive mayoral races and, more tentatively, lower turnout; Gao, Lee and Murphy (Journal of Financial Economics, 2020): municipal borrowing costs rise after a local newspaper closes; democratic accountability infrastructure is at stake. Sources: 183, 995, 996.
 
 **Current status.** CPB was defunded by the Rescissions Act of 2025 and shut down in January 2026; post-Slaughter, FCC commissioners cannot count on protection from removal. A Local News Sustainability Fund through refundable tax credits for local journalism employment (bipartisan Local Journalism Sustainability Act model) plus state block grants modeled on New Jersey's Civic Information Consortium. FCC ownership caps remain a secondary track. Sources: 644, 1182, 604, 645, 646.
 
 ### P29 · Fraud & Foreign Interference Enforcement Act
 *Legal definitions and criminal penalties for coordinated domestic fraud and foreign-linked disinformation, narrowly scoped to protect lawful speech.*
 
-**Vehicle:** Bill 3B ACFM Act Part B, Title VII · **Phase II** · **Score 7.3** (GP 4 / UT 3 / B 4) · ● **Build**
+**Vehicle:** Bill 3B ACFM Act Part B, Title VII · **Phase II** · **Case strength 5.0 · Weak** (E 2 / T 3 / L 3) · **Agenda fit 5 · Weak** (R 2 / W 3) · ● **Build**
 
-**Global Precedent.** EU Digital Services Act (2022) establishes platform accountability for disinformation; Germany's NetzDG (2017) required large social networks to remove manifestly unlawful content within 24 hours of a complaint and to report on complaints; UK Online Safety Act (2023) requires platforms to find and remove illegal content, including foreign interference, under Ofcom enforcement; US DOJ has existing authority under FARA and computer fraud statutes. Sources: 138, 1023, 1024.
+**Evidence.** EU Digital Services Act (2022) establishes platform accountability for disinformation; Germany's NetzDG (2017) required large social networks to remove manifestly unlawful content within 24 hours of a complaint and to report on complaints; UK Online Safety Act (2023) requires platforms to find and remove illegal content, including foreign interference, under Ofcom enforcement; US DOJ has existing authority under FARA and computer fraud statutes. Sources: 138, 1023, 1024.
 
-**US Transition.** DOJ and FBI enforcement under existing FARA, computer fraud, and election interference statutes can begin immediately; new statutory criminal penalties for coordinated domestic fraud require legislation; First Amendment constraints require narrow scoping to avoid overbreadth; 3–5 year timeline for full statutory and enforcement infrastructure.
+**Path from here.** DOJ and FBI enforcement under existing FARA, computer fraud, and election interference statutes can begin immediately; new statutory criminal penalties for coordinated domestic fraud require legislation; First Amendment constraints require narrow scoping to avoid overbreadth; 3–5 year timeline for full statutory and enforcement infrastructure.
 
-**Societal Benefit.** Foreign-linked disinformation campaigns (documented in 2016, 2018, 2020, 2022, 2024 election cycles) impose welfare costs on democratic decision-making; domestic coordinated fraud causes direct economic harm; enforcement deters future interference with democratic institutions. Sources: 1000.
+**Reach and who gains.** Foreign-linked disinformation campaigns (documented in 2016, 2018, 2020, 2022, 2024 election cycles) impose welfare costs on democratic decision-making; domestic coordinated fraud causes direct economic harm; enforcement deters future interference with democratic institutions. Sources: 1000.
 
 **Current status.** The FBI Foreign Influence Task Force was disbanded in 2025. Create the task force in statute with a mandate limited to foreign actors, public transparency reports, and First Amendment guardrails after Murthy v. Missouri (no undisclosed content requests to platforms). Sources: 647.
 
 ### P30 · National Firearm Standards Framework (Two-Track)
 *Track A: existing state hunting and sporting licenses for manual-action long guns. Track B: a shall-issue Federal Civilian Ownership Certificate based on objective criteria.*
 
-**Vehicle:** Bill 12 NFSA, Titles I–IV · **Phase II** · **Score 8.0** (GP 4 / UT 3 / B 5) · ● **Build**
+**Vehicle:** Bill 12 NFSA, Titles I–IV · **Phase II** · **Case strength 5.5 · Mixed** (E 3 / T 2 / L 3) · **Agenda fit 6 · Mixed** (R 3 / W 3) · ● **Build**
 
-**Global Precedent.** Maryland Firearm Safety Act (2013): Crifasi (2017) 82% reduction in firearm diversion indicators in Baltimore; Doucette (2024): 32.3% reduction in firearm injury hospitalization rates; NFA eForms system achieves 4–10 day processing turnaround, demonstrating federal firearms processing feasibility. Sources: 294, 295.
+**Evidence.** Maryland Firearm Safety Act (2013): Crifasi (2017) 82% reduction in firearm diversion indicators in Baltimore; Doucette (2024): 32.3% reduction in firearm injury hospitalization rates; NFA eForms system achieves 4–10 day processing turnaround, demonstrating federal firearms processing feasibility. Sources: 294, 295.
 
-**US Transition.** Track B (FCOC) is constitutionally achievable post-Bruen — history and tradition of licensing for dangerous activities supports certification framework; ATF finalized about 2.5 million NFA applications in 2026 (roughly 240,000 a month), mostly within days; Maryland HQL implementation: 3–4 years from enactment to measured outcome; 5–8 year timeline to full FCOC compliance. Sources: 294, 295.
+**Path from here.** Track B (FCOC) is constitutionally achievable post-Bruen — history and tradition of licensing for dangerous activities supports certification framework; ATF finalized about 2.5 million NFA applications in 2026 (roughly 240,000 a month), mostly within days; Maryland HQL implementation: 3–4 years from enactment to measured outcome; 5–8 year timeline to full FCOC compliance. Sources: 294, 295.
 
-**Societal Benefit.** RAND's Gun Policy in America review (updated 2026): limited evidence that licensing and permitting requirements reduce firearm and total homicides, and inconclusive evidence on suicide; FCOC compliance would apply at the point of transfer, where NICS ran about 28.1 million firearm background checks in 2024 (checks, not sales); Track A preserves existing state-administered hunting/sporting licenses — no disruption to existing lawful users. Sources: 295, 651, 1078.
+**Reach and who gains.** RAND's Gun Policy in America review (updated 2026): limited evidence that licensing and permitting requirements reduce firearm and total homicides, and inconclusive evidence on suicide; FCOC compliance would apply at the point of transfer, where NICS ran about 28.1 million firearm background checks in 2024 (checks, not sales); Track A preserves existing state-administered hunting/sporting licenses — no disruption to existing lawful users. Sources: 295, 651, 1078.
 
 **One standard for two rights.** The certificate is free, shall-issue, and is accepted as voter identification in any State that requires it under Bill 3B, with a firewall that keeps voter files and firearm records apart: the agenda asks the same of the right to vote and the right to bear arms. Sources: 920.
 
@@ -1090,7 +1087,7 @@ A plan that asks to be held accountable should say in advance what success looks
 ### P31 · Voter Choice & Majority Support Act
 *Ranked-choice voting for House and Senate elections, unless a State adopts an alternative the Election Assistance Commission certifies as achieving comparable results.*
 
-**Vehicle:** Bill 11 DIR Act, Sec. 7(b) · **Phase III** · **Score 6.0** (GP 4 / UT 1 / B 4) · ○ **Long horizon**
+**Vehicle:** Bill 11 DIR Act, Sec. 7(b) · **Phase III** · **Case strength 6.0 · Mixed** (E 3 / T 2 / L 4) · **Agenda fit 5 · Weak** (R 2 / W 3) · ○ **Long horizon**
 
 **Assessment.** Ranked-choice and preferential voting have more than a century of national use in Australia and Ireland — genuine precedent among comparable democracies. The US terrain cuts the other way: about 20 states now ban ranked-choice voting outright, and Alaska's 2024 repeal initiative failed by about 0.2%. Precedent and feasibility pulling in opposite directions is what places this proposal in Phase III. Sources: 416, 417, 1040.
 
@@ -1101,14 +1098,14 @@ A plan that asks to be held accountable should say in advance what success looks
 ### P32 · Senate Deliberation & Accountability Standard
 *Talking filibuster; carve-outs for voting rights & appropriations.*
 
-**Vehicle:** Standalone S-2 · **Phase I** · **Score 6.0** (GP 1 / UT 4 / B 4) · ● **Build**
+**Vehicle:** Standalone S-2 · **Phase I** · **Case strength 6.0 · Mixed** (E 2 / T 3 / L 5) · **Agenda fit 6 · Mixed** (R 3 / W 3) · ● **Build**
 
-**Assessment.** GP=1 is not a mark against the policy; it reflects the structure of the axis, since filibusters largely do not exist in parliamentary systems and there is no meaningful comparator pool. The standard restores the talking filibuster, exempts voting-rights and appropriations measures from the three-fifths cloture threshold, and records and publishes each senator's opposition to cloture.
+**Assessment.** Filibusters largely do not exist in parliamentary systems, so there is no evidence from abroad either way. The standard restores the talking filibuster, exempts voting-rights and appropriations measures from the three-fifths cloture threshold, and records and publishes each senator's opposition to cloture.
 
 ### P33 · National Popular Vote Compact — Federal Backstop
 *Congressional consent to the interstate compact, effective once states holding a majority of electoral votes join, with expedited three-judge review of disputes.*
 
-**Vehicle:** Bill 11 DIR Act, Sec. 7(c) · **Phase III** · **Score 6.7** (GP 3 / UT 3 / B 4) · ○ **Long horizon**
+**Vehicle:** Bill 11 DIR Act, Sec. 7(c) · **Phase III** · **Case strength 4.0 · Weak** (E 2 / T 2 / L 2) · **Agenda fit 6 · Mixed** (R 3 / W 3) · ○ **Long horizon**
 
 **Assessment.** The compact mechanism would likely draw a constitutional challenge the moment it reaches 270 electoral votes, and a federal "backstop" role invites its own separation-of-powers fight — which is why it is sequenced for Phase III. Sources: 974.
 
@@ -1117,16 +1114,16 @@ A plan that asks to be held accountable should say in advance what success looks
 ### P34 · Small-Donor Empowerment & Anti-Corruption Act
 *Matching-funds, House/Senate.*
 
-**Vehicle:** Bill 3B ACFM Act Part B, Title III · **Phase I** · **Score 7.3** (GP 4 / UT 3 / B 4) · ● **Build**
+**Vehicle:** Bill 3B ACFM Act Part B, Title III · **Phase I** · **Case strength 6.5 · Mixed** (E 3 / T 2 / L 5) · **Agenda fit 6 · Mixed** (R 2 / W 4) · ● **Build**
 
-**Assessment.** Small-donor matching for House and Senate candidates, designed around the Supreme Court's decision in Arizona Free Enterprise Club v. Bennett (2011): payments never vary with an opponent's spending, and the program is funded by a surcharge on corporate fines and penalties rather than general taxpayer funds. Sources: 419.
+**Assessment.** Small-donor matching for House and Senate candidates, designed around the Supreme Court's decision in Arizona Free Enterprise Club v. Bennett (2011): payments never vary with an opponent's spending, and the program is funded by a surcharge on corporate fines and penalties rather than general taxpayer funds. A related small-donor program, Seattle's democracy vouchers, moved the donor pool in a more egalitarian direction, though it remained unrepresentative of the electorate, and brought candidates about 270% more in small donations and 86% more candidates. Matching funds themselves work in some places and not others: New York City's program increased the number, share and diversity of small donors in council races, while Los Angeles's was substantially less effective (Malbin, 2017). Sources: 419, 1199, 1200, 1267.
 
 ### P35 · Voter Roll Accuracy & Registration Modernization Act
 *Automatic voter registration with roll-accuracy rules; States choose whether to require voter ID, and any State that does must provide free IDs and free documents.*
 
-**Vehicle:** Bill 3B ACFM Act Part B, Title II · **Phase I** · **Score 8.7** (GP 5 / UT 3 / B 5) · ● **Build**
+**Vehicle:** Bill 3B ACFM Act Part B, Title II · **Phase I** · **Case strength 8.0 · Strong** (E 4 / T 3 / L 5) · **Agenda fit 8 · Strong** (R 4 / W 4) · ● **Build**
 
-**Assessment.** Automatic registration is near-universal among Tier 1 comparators, most of which register citizens by default through civil registries. More than 20 US states already run a version (Oregon since 2015), and the reach approaches foundational; pairing registration with roll-accuracy standards answers both access and integrity concerns. Bill 3B adds a version of the trade the bipartisan Carter–Baker Commission recommended in 2005: each State decides whether to require identification, and any State that does must provide free IDs and free underlying documents and accept a sworn affidavit, and a firewall between voter files and firearm records — the same free, objective standard the agenda applies to firearm certification (P30). Voters in several States approved identification requirements in 2026. Sources: 420, 920, 921, 975.
+**Assessment.** Automatic registration is near-universal among comparable democracies, most of which register citizens by default through civil registries. More than 20 US states already run a version (Oregon since 2015), and the reach approaches foundational; pairing registration with roll-accuracy standards answers both access and integrity concerns. Bill 3B adds a version of the trade the bipartisan Carter–Baker Commission recommended in 2005: each State decides whether to require identification, and any State that does must provide free IDs and free underlying documents and accept a sworn affidavit, and a firewall between voter files and firearm records — the same free, objective standard the agenda applies to firearm certification (P30). Voters in several States approved identification requirements in 2026. Sources: 420, 920, 921, 975.
 
 -----
 
@@ -1135,165 +1132,167 @@ A plan that asks to be held accountable should say in advance what success looks
 ### P36 · Citizen Data Ownership Laws
 *Data fiduciary standard: companies hold user data in trust, with duties of care, loyalty, and confidentiality, and users hold consent and portability rights.*
 
-**Vehicle:** Bill 7 DRDO Act, Title I–IV · **Phase I** · **Score 8.0** (GP 4 / UT 3 / B 5) · ● **Build**
+**Vehicle:** Bill 7 DRDO Act, Title I–IV · **Phase I** · **Case strength 6.5 · Mixed** (E 3 / T 3 / L 4) · **Agenda fit 8 · Strong** (R 4 / W 4) · ● **Build**
 
-**Global Precedent.** EU GDPR (2018) set a fiduciary-style data-protection standard with measurable effects: websites' use of web technology vendors fell 15% for EU residents after it took effect, while vendor concentration rose 17%; California's CCPA/CPRA at state level, and the UK GDPR, Canada's PIPEDA, Japan's APPI, and South Korea's PIPA nationally, provide comparable frameworks. Sources: 1097.
+**Evidence.** EU GDPR (2018) set a fiduciary-style data-protection standard with measurable effects: websites' use of web technology vendors fell 15% for EU residents after it took effect, while vendor concentration rose 17%; California's CCPA/CPRA at state level, and the UK GDPR, Canada's PIPEDA, Japan's APPI, and South Korea's PIPA nationally, provide comparable frameworks. Sources: 1097.
 
-**US Transition.** Congress has never adopted a comprehensive consumer privacy law, relying instead on statutes for particular industries and data, while at least 19 states have adopted their own; after Loper Bright (2024) courts no longer defer to agencies on ambiguous statutes, so a statutory framework is the durable route; Bill 7/DRDO provides one, with FTC enforcement; 60-vote threshold; multi-year compliance buildout. Sources: 1180, 260.
+**Path from here.** Congress has never adopted a comprehensive consumer privacy law, relying instead on statutes for particular industries and data, while at least 19 states have adopted their own; after Loper Bright (2024) courts no longer defer to agencies on ambiguous statutes, so a statutory framework is the durable route; Bill 7/DRDO provides one, with FTC enforcement; 60-vote threshold; multi-year compliance buildout. Sources: 1180, 260.
 
-**Societal Benefit.** Data extraction harms are documented: data brokers sort consumers into segments such as "Urban Scramble" and "Mobile Mixers," with high concentrations of low-income Latino and Black consumers; Meta settled Justice Department allegations that its housing-ad delivery discriminated; risk-equivalent Latino and Black borrowers pay higher mortgage interest rates, including from algorithmic lenders; abusers exploit technology to monitor and harass intimate partners; harms concentrate in lower-income and minority populations; baseline consent and fiduciary protection is foundational to digital participation. Sources: 1098, 1099, 1100, 1101.
+**Reach and who gains.** Data extraction harms are documented: data brokers sort consumers into segments such as "Urban Scramble" and "Mobile Mixers," with high concentrations of low-income Latino and Black consumers; Meta settled Justice Department allegations that its housing-ad delivery discriminated; risk-equivalent Latino and Black borrowers pay higher mortgage interest rates, including from algorithmic lenders; abusers exploit technology to monitor and harass intimate partners; harms concentrate in lower-income and minority populations; baseline consent and fiduciary protection is foundational to digital participation. Sources: 1098, 1099, 1100, 1101.
 
 ### P37 · Ban Congressional Insider Trading
 *Prohibit members of Congress from trading individual securities while in office; mandatory blind trusts; criminal penalties and disgorgement for violations.*
 
-**Vehicle:** Bill 3A ACFM Act Part A, Title I–II · **Phase I** · **Score 7.3** (GP 4 / UT 3 / B 4) · ◆ **Core**
+**Vehicle:** Bill 3A ACFM Act Part A, Title I–II · **Phase I** · **Case strength 8.0 · Strong** (E 4 / T 4 / L 4) · **Agenda fit 5 · Weak** (R 2 / W 3) · ◆ **Core**
 
-**Global Precedent.** UK MPs must register their shareholdings, and ministers' interests are published twice a year; Canada requires ministers and other senior office holders to sell publicly traded securities or place them in a blind trust; Australia requires ministers to sell their company shareholdings (broadly diversified funds excepted); European Commissioners must declare financial interests that could create a conflict; STOCK Act (2012) provides US statutory basis — gap is enforcement, not authority. Sources: 1001, 1002, 1003, 1004.
+**Evidence.** UK MPs must register their shareholdings, and ministers' interests are published twice a year; Canada requires ministers and other senior office holders to sell publicly traded securities or place them in a blind trust; Australia requires ministers to sell their company shareholdings (broadly diversified funds excepted); European Commissioners must declare financial interests that could create a conflict; STOCK Act (2012) provides US statutory basis — gap is enforcement, not authority. Sources: 1001, 1002, 1003, 1004.
 
-**US Transition.** Constitutional framework sound (under Brewster 1972 and Gravel 1972, the Speech or Debate Clause protects legislative acts, and securities trading is not one); Bill 3/ACFM strengthens penalties and establishes blind trust requirements beyond STOCK Act; 60-vote threshold; the House passed a ban on new stock purchases (H.R. 7008, combined with a photo voter ID requirement) 232–198 on July 22, 2026, but it failed a Senate cloture vote 53–47 on Sept. 30, 2026, demonstrating political headwinds. Sources: 241, 242, 656, 655.
+**Path from here.** Constitutional framework sound (under Brewster 1972 and Gravel 1972, the Speech or Debate Clause protects legislative acts, and securities trading is not one); Bill 3/ACFM strengthens penalties and establishes blind trust requirements beyond STOCK Act; 60-vote threshold; the House passed a ban on new stock purchases (H.R. 7008, combined with a photo voter ID requirement) 232–198 on July 22, 2026, but it failed a Senate cloture vote 53–47 on Sept. 30, 2026, demonstrating political headwinds. Sources: 241, 242, 656, 655.
 
-**Societal Benefit.** Members with personal investment in regulated sectors have documented structural conflict of interest; mandatory blind trusts eliminate ongoing conflict; disgorgement and criminal penalties provide deterrence; democratic legitimacy benefit from eliminating appearance of self-dealing. Sources: 122.
+**Reach and who gains.** Members with personal investment in regulated sectors have documented structural conflict of interest; mandatory blind trusts eliminate ongoing conflict; disgorgement and criminal penalties provide deterrence; democratic legitimacy benefit from eliminating appearance of self-dealing. Sources: 122.
 
 **Design note.** P38 sets one integrity standard for senior officials; this proposal applies it to Members of Congress, and P39 applies it to the President and Vice President.
 
 ### P38 · Higher Standards & Accountability for Officials
 *One standard for senior officials in Congress and the executive branch: real-time disclosure, blind trusts, two-year revolving-door limits, and criminal penalties for trading on nonpublic information.*
 
-**Vehicle:** Bill 3A ACFM Act Part A, Titles I–II and IV · **Phase I** · **Score 7.3** (GP 4 / UT 3 / B 4) · ◆ **Core**
+**Vehicle:** Bill 3A ACFM Act Part A, Titles I–II and IV · **Phase I** · **Case strength 8.0 · Strong** (E 4 / T 4 / L 4) · **Agenda fit 6 · Mixed** (R 3 / W 3) · ◆ **Core**
 
-**Global Precedent.** UK Bribery Act (2010) makes giving or taking a bribe a crime and holds companies liable for failing to prevent bribery unless they had adequate procedures; Germany's Criminal Code punishes officials who take bribes, with six months to five years in prison where the bribe is for breaching official duty (sections 331–332); France's HATVP collects and checks asset and interest declarations from ministers, members of parliament and other senior officials. Sources: 1005, 1006, 1007.
+**Evidence.** UK Bribery Act (2010) makes giving or taking a bribe a crime and holds companies liable for failing to prevent bribery unless they had adequate procedures; Germany's Criminal Code punishes officials who take bribes, with six months to five years in prison where the bribe is for breaching official duty (sections 331–332); France's HATVP collects and checks asset and interest declarations from ministers, members of parliament and other senior officials. Sources: 1005, 1006, 1007.
 
-**US Transition.** Enhanced criminal penalties for official misconduct require legislation (Bill 3/ACFM); under Brewster (1972), the Speech or Debate Clause does not bar prosecuting a Member for conduct that is not a legislative act, such as taking a bribe, and securities trading is not a legislative act; ethics measures of this kind pass by wide margins — the 2012 STOCK Act cleared the Senate 96–3 and the House 417–2, and 86% of voters back a ban on stock trading by Members — so passage is achievable. Sources: 120, 241, 1102.
+**Path from here.** Enhanced criminal penalties for official misconduct require legislation (Bill 3/ACFM); under Brewster (1972), the Speech or Debate Clause does not bar prosecuting a Member for conduct that is not a legislative act, such as taking a bribe, and securities trading is not a legislative act; ethics measures of this kind pass by wide margins — the 2012 STOCK Act cleared the Senate 96–3 and the House 417–2, and 86% of voters back a ban on stock trading by Members — so passage is achievable. Sources: 120, 241, 1102.
 
-**Societal Benefit.** World Bank research that built the governance indicators (Kaufmann, Kraay and Zoido-Lobatón, 1999) finds, across more than 150 countries, a strong causal link from better governance, including the rule of law and control of graft, to better development outcomes; adverse selection reduction (self-interested actors less likely to seek office when consequences are high). Sources: 197.
+**Reach and who gains.** World Bank research that built the governance indicators (Kaufmann, Kraay and Zoido-Lobatón, 1999) finds, across more than 150 countries, a strong causal link from better governance, including the rule of law and control of graft, to better development outcomes; adverse selection reduction (self-interested actors less likely to seek office when consequences are high). Sources: 197.
 
 **Design note.** This is the agenda's single integrity standard for senior officials; P37 and P39 apply it to Congress and the presidency.
 
 ### P39 · Full Financial Transparency for Presidents
 *Real-time disclosure of the President's and Vice President's financial transactions, annual release of their tax returns, a blind-trust-or-full-disclosure rule for their holdings, and an annual public report on fitness for office.*
 
-**Vehicle:** Bill 3A ACFM Act Part A, Title I–II · **Phase I** · **Score 6.7** (GP 3 / UT 3 / B 4) · ● **Build**
+**Vehicle:** Bill 3A ACFM Act Part A, Title I–II · **Phase I** · **Case strength 7.0 · Solid** (E 4 / T 3 / L 3) · **Agenda fit 5 · Weak** (R 2 / W 3) · ● **Build**
 
-**Global Precedent.** France's HATVP publishes presidential candidates' asset and interest declarations before the first round; Canada's Conflict of Interest Act applies to the Prime Minister and requires ministers to sell publicly traded holdings or place them in a blind trust; Germany's Basic Law bars the Chancellor and federal ministers from holding other paid office, practising a trade or profession, or sitting on a company's management board (Art. 66). Sources: 1007, 1001, 1008.
+**Evidence.** France's HATVP publishes presidential candidates' asset and interest declarations before the first round; Canada's Conflict of Interest Act applies to the Prime Minister and requires ministers to sell publicly traded holdings or place them in a blind trust; Germany's Basic Law bars the Chancellor and federal ministers from holding other paid office, practising a trade or profession, or sitting on a company's management board (Art. 66). Sources: 1007, 1001, 1008.
 
-**US Transition.** Trump v. Mazars (2020) established four-factor balancing test; statutory mandatory disclosure as condition of public office is constitutionally distinguishable from subpoena power; Duplantier v. United States (5th Cir. 1979) upheld mandatory financial disclosure for federal judges; novel Article II questions counsel external legal review before introduction. Sources: 1009, 249.
+**Path from here.** Trump v. Mazars (2020) established four-factor balancing test; statutory mandatory disclosure as condition of public office is constitutionally distinguishable from subpoena power; Duplantier v. United States (5th Cir. 1979) upheld mandatory financial disclosure for federal judges; novel Article II questions counsel external legal review before introduction. Sources: 1009, 249.
 
-**Societal Benefit.** Federal conflict-of-interest law does not reach the President or Vice President (18 U.S.C. §202(c) exempts them from §208), so divestment and recusal are voluntary; fuller disclosure lets Congress, the courts, and the public judge apparent conflicts for themselves, whoever holds the office; mechanism is accountability-enabling. Sources: 1048.
+**Reach and who gains.** Federal conflict-of-interest law does not reach the President or Vice President (18 U.S.C. §202(c) exempts them from §208), so divestment and recusal are voluntary; fuller disclosure lets Congress, the courts, and the public judge apparent conflicts for themselves, whoever holds the office; mechanism is accountability-enabling. Sources: 1048.
 
 **Design note.** Applies the P38 integrity standard to the President and Vice President.
 
 ### P40 · Bipartisan Oversight of Detention Facilities
-*Migrant facilities managed by balanced party committee; mandatory rotating congressional inspections.*
+*A bipartisan board inspects immigration detention facilities unannounced and publishes its findings; Members of Congress may visit without notice; every detention contract carries enforceable standards.*
 
-**Vehicle:** Executive (EO + congressional directive) · **Phase I** · **Score 6.0** (GP 2 / UT 3 / B 4) · ● **Build**
+**Vehicle:** Executive (EO + congressional directive) · **Phase I** · **Case strength 7.5 · Solid** (E 3 / T 4 / L 5) · **Agenda fit 8 · Strong** (R 3 / W 5) · ● **Build**
 
-**Global Precedent.** The EU Reception Conditions Directive sets an exhaustive list of grounds for detaining asylum applicants, and OPCAT monitors such as Australia's Commonwealth Ombudsman make regular preventive visits to immigration detention; bipartisan committee structure for detention oversight is structurally novel among Tier 1 comparators whose parliamentary systems provide oversight through different mechanisms. Sources: 1103, 1104.
+**Evidence.** The EU Reception Conditions Directive sets an exhaustive list of grounds for detaining asylum applicants, and OPCAT monitors such as Australia's Commonwealth Ombudsman make regular preventive visits to immigration detention; bipartisan committee structure for detention oversight is new among comparable democracies, whose parliamentary systems provide oversight through other mechanisms. A 16-country study over 30 years found that torture prevention works, above all through safeguards practiced in the first hours and days of custody (Carver and Handley, 2016); at home, DHS's Inspector General found in 2018 that ICE's contracted inspections and onsite monitoring did not ensure consistent compliance with detention standards. Sources: 1103, 1104, 1264, 1265.
 
-**US Transition.** Partial implementation via executive order (mandatory inspection schedules, reporting requirements for privately managed facilities); full statutory bipartisan committee structure requires legislation; DHS rulemaking can establish facility standards within existing authority.
+**Path from here.** Partial implementation via executive order (mandatory inspection schedules, reporting requirements for privately managed facilities); full statutory bipartisan committee structure requires legislation; DHS rulemaking can establish facility standards within existing authority.
 
-**Societal Benefit.** DHS's Inspector General found unsafe and unhealthy conditions at ICE detention facilities and dangerous overcrowding in Border Patrol facilities in 2019, and medical care short of standards at ICE's Krome center in 2024; deaths in ICE custody rose from 3 in FY2022 to 36 in FY2026 by ICE's own count, and the detention population reached a record of about 73,000 in January 2026; detention limits participation in proceedings — only 14% of detained immigrants obtained counsel, and detained immigrants with counsel were nearly 11 times as likely to seek relief such as asylum. Sources: 132, 658, 962, 963, 1105, 1106, 1107.
+**Reach and who gains.** DHS's Inspector General found unsafe and unhealthy conditions at ICE detention facilities and dangerous overcrowding in Border Patrol facilities in 2019, and medical care short of standards at ICE's Krome center in 2024; deaths in ICE custody rose from 3 in FY2022 to 36 in FY2026 by ICE's own count, and the detention population reached a record of about 73,000 in January 2026; detention limits participation in proceedings — only 14% of detained immigrants obtained counsel, and detained immigrants with counsel were nearly 11 times as likely to seek relief such as asylum. Sources: 132, 658, 962, 963, 1105, 1106, 1107.
+
+**Current status.** In December 2025 a federal court stayed DHS policies requiring Members of Congress to give advance notice before visiting immigration detention facilities, under an appropriations provision enacted every year since 2020 (Neguse v. ICE); a further stay followed in March 2026. Sources: 1266.
 
 ### P41 · Residential Ownership Fairness Act (Institutional & Foreign Acquisition)
 *Federal incentives for states that restrict large corporate owners from buying existing single-family homes or holding them vacant, with new construction and build-to-rent exempt; a model progressive tax on residential holdings beyond two homes; a national ownership registry.*
 
-**Vehicle:** Bill 8 HCI Act, Title I · **Phase I** · **Score 8.0** (GP 3 / UT 5 / B 4) · ◆ **Core**
+**Vehicle:** Bill 8 HCI Act, Title I · **Phase I** · **Case strength 7.0 · Solid** (E 3 / T 4 / L 4) · **Agenda fit 7 · Solid** (R 3 / W 4) · ◆ **Core**
 
-**Global Precedent.** Canada Prohibition on Purchase by Non-Canadians Act (2023); Australia planning approval requirements; New Zealand Overseas Investment Act (2018 amendments); EU member states emerging restrictions; domestic corporate (vs. foreign) single-family acquisition restrictions are more novel. Sources: 133, 134.
+**Evidence.** Canada Prohibition on Purchase by Non-Canadians Act (2023); Australia planning approval requirements; New Zealand Overseas Investment Act (2018 amendments); EU member states emerging restrictions; domestic corporate (vs. foreign) single-family acquisition restrictions are more novel. Measured results are mixed. Foreign-buyer taxes lowered prices in Vancouver (about 5%) and Toronto (about 7–9%) (Du, Yin and Zhang, 2022), and a five-place study found larger effects where taxes were larger, while New Zealand's 2018 ban and the smaller taxes in Sydney and Melbourne had no statistically significant effect (Hartley et al., working paper). For domestic investors the best estimate is a trade-off: each home institutional investors bought cut homeownership by 0.22 homes but added 0.5 rental homes, lowering rents (Coven, working paper). Vancouver's vacancy rate under its empty-homes tax fell to 0.46% in 2025, the lowest since the tax began, though the City says the tax's own effect is hard to isolate. Sources: 133, 134, 1216, 1215, 1217, 1218.
 
-**US Transition.** The 21st Century ROAD to Housing Act (law July 11, 2026) bars investors holding 350+ single-family homes from further purchases, effective ~Jan 2027. Structured as 'enforce and tighten': close affiliate-splitting via the tiered designation architecture, add vacancy rules and a beneficial-ownership registry, and phase the threshold down after an evaluation. Includes international property ownership framework, as a second title. Sources: 474, 831.
+**Path from here.** The 21st Century ROAD to Housing Act (law July 11, 2026) bars investors holding 350+ single-family homes from further purchases, effective ~Jan 2027. Structured as 'enforce and tighten': close affiliate-splitting via the tiered designation architecture, add vacancy rules and a beneficial-ownership registry, and phase the threshold down after an evaluation. Includes international property ownership framework, as a second title. Sources: 474, 831.
 
-**Societal Benefit.** Harvard JCHS (2024): 12.1 million renter households severely cost-burdened; institutional investors own about 3% of single-family rental homes nationally but about 25% in the Atlanta metro (GAO, 2024); NLIHC: 7.3M affordable home shortage; corporate ownership displaces first-time buyers from primary wealth-building mechanism. Sources: 133, 134, 960.
+**Reach and who gains.** Harvard JCHS (2024): 12.1 million renter households severely cost-burdened; institutional investors own about 3% of single-family rental homes nationally but about 25% in the Atlanta metro (GAO, 2024); NLIHC: 7.3M affordable home shortage; corporate ownership displaces first-time buyers from primary wealth-building mechanism. Sources: 133, 134, 960.
 
 ### P42 · Stricter Advertising Laws
 *Truth-in-advertising standards modeled on Japanese law; strict limits on advertising targeting children under 16.*
 
-**Vehicle:** Bill 7 DRDO Act, Title I–IV · **Phase I** · **Score 7.3** (GP 5 / UT 3 / B 3) · ● **Build**
+**Vehicle:** Bill 7 DRDO Act, Title I–IV · **Phase I** · **Case strength 7.0 · Solid** (E 4 / T 3 / L 3) · **Agenda fit 6 · Mixed** (R 3 / W 3) · ● **Build**
 
-**Global Precedent.** Japan JFTC truth-in-advertising enforcement with documented compliance effects is direct model; UK HFSS ad ban (9pm watershed + 24hr online: enforcement January 2026, estimated 20,000 fewer childhood obesity cases); EU Unfair Commercial Practices Directive; Quebec consumer protection advertising ban (1978, 45+ years of evidence). Sources: 143, 144, 145.
+**Evidence.** Japan JFTC truth-in-advertising enforcement with documented compliance effects is direct model; UK HFSS ad ban (9pm watershed + 24hr online: enforcement January 2026, estimated 20,000 fewer childhood obesity cases); EU Unfair Commercial Practices Directive; Quebec consumer protection advertising ban (1978, 45+ years of evidence). Sources: 143, 144, 145.
 
-**US Transition.** FTC rulemaking is slow and fragile: the click-to-cancel rule took five years from advance notice (Oct. 2019) to final rule (Oct. 2024), was vacated by the Eighth Circuit (July 8, 2025), and was reopened with a new advance notice in March 2026; statutory authority via Bill 7/DRDO is the more durable path; 60-vote threshold; Central Hudson framework permits reasonable restrictions on false/misleading commercial speech. Sources: 293, 1179.
+**Path from here.** FTC rulemaking is slow and fragile: the click-to-cancel rule took five years from advance notice (Oct. 2019) to final rule (Oct. 2024), was vacated by the Eighth Circuit (July 8, 2025), and was reopened with a new advance notice in March 2026; statutory authority via Bill 7/DRDO is the more durable path; 60-vote threshold. The drafted text limits behavioral advertising (ads targeted from collected data) to minors and bars sensitive data from advertising (DRDO Secs. 204, 503–505); truth-in-advertising standards and limits on what may be advertised to children are not yet drafted. Those would face the First Amendment test for commercial speech: misleading ads can be banned, but a limit on truthful ads must directly advance a substantial interest and go no further than needed (Central Hudson, 1980), the test on which Lorillard (2001) struck Massachusetts's ban on smokeless tobacco and cigar ads within 1,000 feet of schools and playgrounds. Sources: 293, 1179, 1211, 1212.
 
-**Societal Benefit.** Children's advertising restrictions have documented welfare effects (Quebec ban: Dhar-Baylis reduced fast-food purchase propensity 13%/week; Boyland meta-analysis: 96 studies confirm food marketing increases caloric intake); adult truth-in-advertising provides real but diffuse consumer welfare protection; below Moderate because primary mechanism affects a subset of advertising. Sources: 143, 144.
+**Reach and who gains.** Children's advertising restrictions have documented welfare effects (Quebec ban: Dhar-Baylis reduced fast-food purchase propensity 13%/week; Boyland meta-analysis: 96 studies confirm food marketing increases caloric intake); adult truth-in-advertising provides real but diffuse consumer welfare protection; below Moderate because primary mechanism affects a subset of advertising. Sources: 143, 144.
 
 **Design note.** Governs what may be advertised to children; how platforms serve minors (access, feeds, and defaults) is P55.
 
 ### P43 · Age & Term Limits for Officials
 *Maximum age caps for officials in all three branches, and 18-year active terms for lower federal judges; Supreme Court terms are set in P47.*
 
-**Vehicle:** Bill 3B ACFM Act Part B, Title VII — statutory part → Bill 11 DIR Act, Sec. 4 — Supreme Court part · **Phase II → III** · **Score 7.3** (GP 4 / UT 3 / B 4) · ● **Build**
+**Vehicle:** Bill 3B ACFM Act Part B, Title VII — statutory part → Bill 11 DIR Act, Sec. 4 — Supreme Court part · **Phase II → III** · **Case strength 5.5 · Mixed** (E 3 / T 2 / L 3) · **Agenda fit 5 · Weak** (R 2 / W 3) · ● **Build**
 
-**Global Precedent.** Germany Constitutional Court: single 12-year terms; Spain Constitutional Court: single 9-year terms; France Constitutional Council: single 9-year terms; no Tier 1 comparator with similar constitutional review function uses life tenure. Sources: 672.
+**Evidence.** Germany Constitutional Court: single 12-year terms; Spain Constitutional Court: single 9-year terms; France Constitutional Council: single 9-year terms; no other major constitutional democracy gives its high court justices life tenure without an age limit. Sources: 672.
 
-**US Transition.** Term limits for Article III judges face 'good behaviour' clause challenge; senior status model (active→senior after 18 years) is most constitutionally defensible statutory path; age caps for legislators require constitutional amendment for Congress but are achievable via party rule for caucus membership; litigation will follow any statutory implementation. Sources: 261, 672.
+**Path from here.** Term limits for Article III judges face 'good behaviour' clause challenge; senior status model (active→senior after 18 years) is most constitutionally defensible statutory path; age caps for legislators require constitutional amendment for Congress but are achievable via party rule for caucus membership; litigation will follow any statutory implementation. Sources: 261, 672.
 
-**Societal Benefit.** Life tenure creates judicial accountability deficit; no other Tier 1 comparator with judicial review uses life tenure; a 2023 Pew survey found 79% support for maximum age limits for elected officials in Washington and 74% for Supreme Court justices; senior status model maintains expertise while introducing democratic renewal. Sources: 672, 1010.
+**Reach and who gains.** Life tenure creates judicial accountability deficit; no other major constitutional democracy gives its high court life tenure; a 2023 Pew survey found 79% support for maximum age limits for elected officials in Washington and 74% for Supreme Court justices; senior status model maintains expertise while introducing democratic renewal. Sources: 672, 1010.
 
 **Design note.** Supreme Court terms belong to P47 and its single senior-status section (DIR Act, Sec. 4); this proposal covers age limits and lower-court terms.
 
 ### P44 · AI Safety & Rights Framework
 *Laws governing AI safety standards, liability, and the legal status of AI systems and the companies that build and operate them. Includes human rights to AI access as a corollary commitment.*
 
-**Vehicle:** Standalone S-4 · **Phase II** · **Score 6.0** (GP 2 / UT 3 / B 4) · ● **Build**
+**Vehicle:** Standalone S-4 · **Phase II** · **Not scored** (reserved for human drafting; scored once its text exists) · ● **Build**
 
 > **Reserved for human drafting.** This proposal is held as a policy commitment without accompanying bill text. The reservation is deliberate: AI safety, AI liability, AI legal status, and human rights to AI access warrant direct human authorship rather than AI-assisted drafting. Legislation governing the relationship between AI systems and the people they affect should be developed by human policymakers — drawing on public consultation, lived-experience perspectives, AI-skeptical and AI-critical voices, and licensed legislative counsel — without an AI system shaping its premises during drafting. The proposal therefore appears as a reserved commitment: visible in the platform, with bill text to be built by human policymakers. This is a structural decision, not a lower priority; AI safety and rights legislation remains a primary commitment of the platform. Its score and phase position it for sequencing. The related disclosure on AI-assisted drafting of the AIPE Act (Bill 10, Part IX) addresses an adjacent but distinct question.
 
 ### P45 · Patent Law Reform
 *Reduce effective patent exclusivity periods; clearer compulsory licensing pathways; address evergreening practices.*
 
-**Vehicle:** Executive (Commerce/USPTO rulemaking) · **Phase II** · **Score 6.7** (GP 4 / UT 2 / B 4) · ● **Build**
+**Vehicle:** Executive (Commerce/USPTO rulemaking) · **Phase II** · **Case strength 5.5 · Mixed** (E 3 / T 3 / L 2) · **Agenda fit 8 · Strong** (R 4 / W 4) · ● **Build**
 
-**Global Precedent.** TRIPS Article 31 allows compulsory licensing and government use of a patent without the owner's authorization; Australia's Pharmaceutical Benefits Scheme subsidizes a medicine only where its health gains justify its extra cost over the main alternative therapy; Canada's Patented Medicine Prices Review Board monitors patented-medicine prices to keep them from being excessive; UK NICE applies cost-effectiveness thresholds (£25,000–£35,000 per QALY from April 2026) — each limits the pricing power that patents confer. Sources: 1108, 1109, 1110, 1111.
+**Evidence.** TRIPS Article 31 allows compulsory licensing and government use of a patent without the owner's authorization; Australia's Pharmaceutical Benefits Scheme subsidizes a medicine only where its health gains justify its extra cost over the main alternative therapy; Canada's Patented Medicine Prices Review Board monitors patented-medicine prices to keep them from being excessive; UK NICE applies cost-effectiveness thresholds (£25,000–£35,000 per QALY from April 2026) — each limits the pricing power that patents confer; at home, FDA's 2019 analysis links more generic competitors to lower generic prices, the channel through which earlier generic entry cuts costs. How much evergreening delays generics is disputed: 78% of the drugs associated with new patents in FDA's records for 2005–2015 were existing drugs rather than new ones (Feldman, 2018), but effective market life has hardly changed, as generic firms challenge weak secondary patents (Hemphill and Sampat, 2012). Sources: 1108, 1109, 1110, 1111, 1201, 1234, 1235.
 
-**US Transition.** USPTO's authority to reform continuation practice by rule is contested: its 2007 continuation rules were enjoined, a Federal Circuit panel found the continuing-application limits inconsistent with 35 U.S.C. 120 (a ruling later vacated for rehearing en banc), and the USPTO rescinded the rules in 2009, so durable reform likely needs legislation; compulsory licensing pathway expansion requires legislation; evergreening restrictions face TRIPS compliance requirements; pharmaceutical industry opposition significant. Sources: 1112.
+**Path from here.** USPTO's authority to reform continuation practice by rule is contested: its 2007 continuation rules were enjoined, a Federal Circuit panel found the continuing-application limits inconsistent with 35 U.S.C. 120 (a ruling later vacated for rehearing en banc), and the USPTO rescinded the rules in 2009, so durable reform likely needs legislation; a narrower piece, the Affordable Prescriptions for Patients Act, which limits the patents a biologic maker may assert against a biosimilar, has passed the Senate twice by unanimous consent (2024; S. 1041, July 2026) but is not law; the Federal Circuit has held that patents claiming only device parts, not the active ingredient, must come off FDA's Orange Book list (Teva v. Amneal, 2024); compulsory licensing pathway expansion requires legislation; evergreening restrictions face TRIPS compliance requirements; pharmaceutical industry opposition significant. Sources: 1112, 1237, 1236.
 
-**Societal Benefit.** I-MAK (2022): extended patent protection on four of the ten top-selling drugs is worth about $158B to their makers; shorter effective patent periods reduce drug costs for consumers and government programs; compulsory licensing for high-public-value patents directly reduces cost of medications bearing the highest burden on lower-income patients. Sources: 179.
+**Reach and who gains.** I-MAK (2022): extended patent protection on four of the ten top-selling drugs is worth about $158B to their makers; shorter effective patent periods reduce drug costs for consumers and government programs; compulsory licensing for high-public-value patents directly reduces cost of medications bearing the highest burden on lower-income patients. Sources: 179.
 
 ### P46 · Repeal / Reform Citizens United
 *Limit corporate money in politics via legislation or constitutional amendment; regulate lobbying.*
 
-**Vehicle:** Bill 11 DIR Act, Secs. 5–6 (statutory and amendment tracks) · **Phase III** · **Score 6.7** (GP 4 / UT 1 / B 5) · ○ **Long horizon**
+**Vehicle:** Bill 11 DIR Act, Secs. 5–6 (statutory and amendment tracks) · **Phase III** · **Case strength 5.5 · Mixed** (E 3 / T 1 / L 4) · **Agenda fit 7 · Solid** (R 3 / W 4) · ○ **Long horizon**
 
-**Global Precedent.** UK Electoral Commission: strict third-party spending limits; Germany's Political Parties Act: no cap on donations, but larger donations must be published; Canada Elections Act: strict third-party advertising expenditure limits; France: corporate campaign contributions prohibited entirely; US is structural outlier after Citizens United + McCutcheon. Sources: 1011, 262, 263.
+**Evidence.** UK Electoral Commission: strict third-party spending limits; Germany's Political Parties Act: no cap on donations, but larger donations must be published; Canada Elections Act: strict third-party advertising expenditure limits; France: corporate campaign contributions prohibited entirely; US is structural outlier after Citizens United + McCutcheon. Sources: 1011, 262, 263.
 
-**US Transition.** Citizens United is a First Amendment constitutional decision; overturning via legislation requires Supreme Court reversal or constitutional amendment (two-thirds of Congress + 38 states); current Court composition shows no appetite for reconsideration; Track A (enhanced disclosure, foreign corporation prohibitions) is achievable by statute but does not fully address Citizens United holding. Sources: 262.
+**Path from here.** Citizens United is a First Amendment constitutional decision; overturning via legislation requires Supreme Court reversal or constitutional amendment (two-thirds of Congress + 38 states); current Court composition shows no appetite for reconsideration; Track A (enhanced disclosure, foreign corporation prohibitions) is achievable by statute but does not fully address Citizens United holding. Sources: 262.
 
-**Societal Benefit.** Corporate campaign money is a major channel by which private economic power reaches legislators: when meeting requesters were identified as donors, senior congressional officials made themselves available three to four times as often, and policy tracks the preferences of economic elites and business groups far more than those of average citizens, though studies find little direct link between contributions and roll-call votes; unlimited expenditure concentrates political influence in proportion to wealth, cutting against the principle of democratic equality. Sources: 118, 1113, 1114.
+**Reach and who gains.** Corporate campaign money is a major channel by which private economic power reaches legislators: when meeting requesters were identified as donors, senior congressional officials made themselves available three to four times as often, and policy tracks the preferences of economic elites and business groups far more than those of average citizens, though studies find little direct link between contributions and roll-call votes; unlimited expenditure concentrates political influence in proportion to wealth, cutting against the principle of democratic equality. Sources: 118, 1113, 1114.
 
 **Current status.** NRSC v. FEC (June 30, 2026) struck party coordinated-expenditure limits, further narrowing statutory routes. Track A is disclosure (upheld 8–1 in Citizens United), foreign-money prohibitions and lobbying regulation; Track B is the constitutional amendment; small-donor financing is cross-referenced to P34. Sources: 668, 669.
 
 ### P47 · Supreme Court Reform
 *Eighteen-year active terms for future Justices through the senior-status model, so that every President makes appointments on the same regular schedule; sitting Justices unaffected.*
 
-**Vehicle:** Bill 11 DIR Act, Sec. 4 · **Phase III** · **Score 6.7** (GP 3 / UT 2 / B 5) · ○ **Long horizon**
+**Vehicle:** Bill 11 DIR Act, Sec. 4 · **Phase III** · **Case strength 6.5 · Mixed** (E 4 / T 2 / L 3) · **Agenda fit 5 · Weak** (R 2 / W 3) · ○ **Long horizon**
 
-**Global Precedent.** Germany Constitutional Court: single 12-year terms mandatory retirement at 68; Spain Constitutional Court: single 9-year terms; France Constitutional Council: single 9-year terms; no Tier 1 comparator with constitutional review function uses life tenure — US is a structural outlier. Sources: 672.
+**Evidence.** Germany Constitutional Court: single 12-year terms mandatory retirement at 68; Spain Constitutional Court: single 9-year terms; France Constitutional Council: single 9-year terms; no other major constitutional democracy gives its high court justices life tenure without an age limit — the US is an outlier. Sources: 672.
 
-**US Transition.** 'Good behaviour' clause (Art. III §1) creates constitutional challenge for statutory term limits; senior status model (active→senior at 18 years) is most constitutionally defensible path and may be achievable by statute; court expansion requires only legislation but faces strong political norm against 'court-packing'; UT=2 because senior status model may be achievable in favorable conditions. Sources: 672.
+**Path from here.** 'Good behaviour' clause (Art. III §1) creates constitutional challenge for statutory term limits; senior status model (active→senior at 18 years) is most constitutionally defensible path and may be achievable by statute; court expansion requires only legislation but faces strong political norm against 'court-packing'; the senior-status model may be achievable in favorable conditions. Sources: 672.
 
-**Societal Benefit.** Justices now serve far longer than in earlier eras, so the Court's composition turns on the timing of deaths and retirements rather than on elections; no comparable democracy gives its constitutional court life tenure; regular 18-year terms give every President the same number of appointments and let the Court change gradually with the country, whichever party holds power; and the Court's composition shapes the legal space for every other proposal in this agenda. Sources: 672.
+**Reach and who gains.** Justices now serve far longer than in earlier eras, so the Court's composition turns on the timing of deaths and retirements rather than on elections; no comparable democracy gives its constitutional court life tenure; regular 18-year terms give every President the same number of appointments and let the Court change gradually with the country, whichever party holds power; and the Court's composition shapes the legal space for every other proposal in this agenda. Sources: 672.
 
 ### P48 · Emergency Powers, Power of the Purse & Rescission Reform Act
 *National Emergencies Act reform + strengthened Impoundment Control Act enforcement.*
 
-**Vehicle:** Bill 3B ACFM Act Part B, Title IV · **Phase I** · **Score 8.0** (GP 4 / UT 4 / B 4) · ◆ **Core**
+**Vehicle:** Bill 3B ACFM Act Part B, Title IV · **Phase I** · **Case strength 6.5 · Mixed** (E 3 / T 3 / L 4) · **Agenda fit 6 · Mixed** (R 3 / W 3) · ◆ **Core**
 
-**Assessment.** Flips the National Emergencies Act's default. Today a declared emergency continues until Congress votes to end it — effectively requiring a veto-proof majority against a sitting president. Under this proposal declarations expire after 30 days unless Congress extends them, alongside stronger Impoundment Control Act enforcement and a congressionally controlled rescission procedure. Germany's Basic Law (Articles 115a–115l) and France's Article 16 both build time limits and legislative involvement into emergency powers. Sources: 462, 463, 468.
+**Assessment.** Flips the National Emergencies Act's default. Today a declared emergency continues until Congress votes to end it — effectively requiring a veto-proof majority against a sitting president. Under this proposal declarations expire after 30 days unless Congress extends them, alongside stronger Impoundment Control Act enforcement and a congressionally controlled rescission procedure. Germany's Basic Law (Articles 115a–115l) and France's Article 16 both build time limits and legislative involvement into emergency powers. In practice, legislatures and courts did constrain executives during the pandemic: a survey of more than 100 countries found that courts, legislatures and subnational governments played important roles in checking national executives (Ginsburg and Versteeg, 2021). Sources: 462, 463, 468, 1219.
 
-**Current status.** Learning Resources v. Trump (Feb. 20, 2026) held IEEPA does not authorize tariffs; GAO concluded that the Impoundment Control Act does not permit the 2026 pocket rescission (Sept. 29, 2026). Congress gains a statutory expedited-rescission procedure it controls, and pocket rescissions are prohibited. Sources: 1053, 948.
+**Current status.** Learning Resources v. Trump (Feb. 20, 2026) held IEEPA does not authorize tariffs; GAO concluded that the Impoundment Control Act does not permit the 2026 pocket rescission (Sept. 29, 2026), and from June 2025 to October 2026 it found the Act violated, in whole or in part, in eight decisions, among them the withholding of Head Start and NIH funds. Congress gains a statutory expedited-rescission procedure it controls, and pocket rescissions are prohibited. The 30-day expiry has sponsors from both parties (the ARTICLE ONE Act, introduced in 2023 by Sen. Lee with Democratic and Republican cosponsors), and in February 2026 the House voted 219–211, with six Republicans, to end the Canada tariff emergency — short of a veto-proof margin. Sources: 1053, 948, 1222, 1220, 1221.
 
 ### P49 · Inspector General Independence & Whistleblower Protection Act
 *Thirty days' notice with case-specific reasons before an inspector general is removed, career acting succession, and stronger protection for whistleblowers.*
 
-**Vehicle:** Bill 3B ACFM Act Part B, Title V · **Phase I** · **Score 7.3** (GP 4 / UT 3 / B 4) · ● **Build**
+**Vehicle:** Bill 3B ACFM Act Part B, Title V · **Phase I** · **Case strength 7.0 · Solid** (E 3 / T 4 / L 4) · **Agenda fit 5 · Weak** (R 2 / W 3) · ● **Build**
 
-**Assessment.** Protects inspectors general through 30 days' advance notice with case-specific reasons before removal or reassignment, career acting succession, and continued pay status during the notice period. The UK's National Audit Office and Germany's Bundesrechnungshof are statutorily insulated from executive interference. Sources: 462.
+**Assessment.** Much of this is already law, and the bill restates it: since 2022 the President must give Congress 30 days' notice, with a substantive rationale including detailed and case-specific reasons, before removing or transferring an inspector general, and an acting inspector general must be a senior official of the office or another inspector general (Securing Inspector General Independence Act of 2022). The bill goes further by keeping an inspector general in pay status, and off leave, during the notice period absent documented misconduct (Sec. 504), by giving whistleblowers a right of action in federal court after agency inaction (Sec. 505), and by funding inspector general capacity (Sec. 501). The evidence on oversight is favorable: Brazil's random federal audits cut corruption in audited municipalities by about 8% (Avis, Ferraz and Finan, 2018), and employees detected 19% of frauds at large US companies, more than auditors or the SEC (Dyck, Morse and Zingales, 2010). Sources: 1262, 1260, 1261.
 
-**Current status.** Trump v. Slaughter (June 29, 2026) leaves for-cause removal protection constitutionally exposed, so the design relies on protections that do not depend on removal limits: mandatory back pay and reinstatement-eligibility, statutory acting-IG succession, appropriations-rider protections, and an option to house IG functions in the legislative branch. Sources: 604, 645.
+**Current status.** Trump v. Slaughter (June 29, 2026) leaves for-cause removal protection constitutionally exposed, so the bill relies on protections that do not limit removal: notice with reasons, career acting succession, pay status during the notice period, and a bar on conditioning inspector general funding on prior executive review of findings. The notice rule has been tested once: when inspectors general were removed in January 2025 without it, a federal court held that the law was violated — "That much is obvious" — but would not reinstate them (Storch v. Hegseth, 2025). The bill restates the rule and adds no remedy for a violation. Sources: 604, 645, 1263.
 
 ### P50 · DOJ Prosecutorial Integrity & Transparency Act
 *Codify White House–DOJ contact restrictions into statute.*
 
-**Vehicle:** Bill 3B ACFM Act Part B, Title VII · **Phase II** · **Score 6.7** (GP 4 / UT 2 / B 4) · ● **Build**
+**Vehicle:** Bill 3B ACFM Act Part B, Title VII · **Phase II** · **Case strength 4.0 · Weak** (E 2 / T 2 / L 2) · **Agenda fit 5 · Weak** (R 2 / W 3) · ● **Build**
 
 **Assessment.** Writes limits on White House–Justice Department contacts about specific cases — currently an internal policy memo any Attorney General can rescind — into statute, with logging and Inspector General review. It constrains presidential control of the Department regardless of who holds either office, which is why it is sequenced for Phase II; the UK's Crown Prosecution Service operates with comparable structural independence. Sources: 462.
 
@@ -1302,23 +1301,23 @@ A plan that asks to be held accountable should say in advance what success looks
 ### P51 · Insurrection Act Reform Act
 *Narrow deployment criteria, bar habeas suspension/martial law/private militia deputization, require Congressional consultation.*
 
-**Vehicle:** Bill 3B ACFM Act Part B, Title VI · **Phase I** · **Score 8.0** (GP 4 / UT 4 / B 4) · ◆ **Core**
+**Vehicle:** Bill 3B ACFM Act Part B, Title VI · **Phase I** · **Case strength 5.0 · Weak** (E 2 / T 3 / L 3) · **Agenda fit 6 · Mixed** (R 3 / W 3) · ◆ **Core**
 
 **Assessment.** Narrows the conditions for domestic military deployment, bars suspension of habeas corpus, martial law, and the deputizing of private militias, and requires consultation with congressional leadership and a short expiry absent congressional approval. Like its companion reforms, it binds whichever party holds the presidency — the feature that makes a structural check durable. Sources: 464, 465, 466.
 
-**Current status.** Trump v. Illinois (Dec. 23, 2025) rejected the claimed authority under 10 U.S.C. § 12406(3), making the Insurrection Act the remaining statutory route and sharpening the case for defining its triggers. Sources: 1054.
+**Current status.** Trump v. Illinois (Dec. 23, 2025) rejected the claimed authority under 10 U.S.C. § 12406(3), making the Insurrection Act the remaining statutory route and sharpening the case for defining its triggers. On Oct. 23, 2026, the Ninth Circuit held, 2–1, that the June 2025 federalization of California's Guard exceeded the President's authority under § 12406, rejecting the claim that protests there amounted to a rebellion, and encroached on Congress's power to call forth the militia (Newsom v. Trump). Sources: 1054, 1223.
 
 ### P52 · Judicial Nominating Commission & Supreme Court Ethics Enforcement Act
 *A merit-based commission to recommend federal judicial nominees, and an enforceable ethics code for the Supreme Court.*
 
-**Vehicle:** Bill 3B ACFM Act Part B, Title VII · **Phase II** · **Score 6.7** (GP 4 / UT 2 / B 4) · ● **Build**
+**Vehicle:** Bill 3B ACFM Act Part B, Title VII · **Phase II** · **Case strength 5.5 · Mixed** (E 3 / T 2 / L 3) · **Agenda fit 5 · Weak** (R 2 / W 3) · ● **Build**
 
 **Assessment.** Bundles two related but distinct fixes: a merit-based judicial nominating commission (modeled on the UK's Judicial Appointments Commission, created by the Constitutional Reform Act 2005, and the "Missouri Plan," which 21 states and the District of Columbia use for their supreme courts) to reduce partisan capture of the nomination pipeline, plus a binding, independently-enforced ethics code specifically for the Supreme Court — which currently polices its own ethics with no external enforcement mechanism, unlike every other federal court. Sources: 467, 986.
 
 ### P53 · Federal Right to Repair Act
 *Extend the auto-industry model to electronics, medical devices, agricultural equipment.*
 
-**Vehicle:** Bill 3A ACFM Act Part A, Title VIII · **Phase I** · **Score 7.3** (GP 4 / UT 3 / B 4) · ● **Build**
+**Vehicle:** Bill 3A ACFM Act Part A, Title VIII · **Phase I** · **Case strength 7.5 · Solid** (E 4 / T 3 / L 4) · **Agenda fit 6 · Mixed** (R 3 / W 3) · ● **Build**
 
 **Assessment.** The auto industry already operates under a national right-to-repair framework (a 2012 Massachusetts law plus the industry-wide agreement that followed in 2014). Consumer electronics, medical devices, and farm equipment (the John Deere fight specifically) have no federal equivalent, only a patchwork of state laws (13 states as of July 2026, mostly for consumer electronics; only Colorado covers farm equipment). Cars solved this over a decade ago; nothing else has caught up. Sources: 480, 990, 991.
 
@@ -1329,73 +1328,73 @@ A plan that asks to be held accountable should say in advance what success looks
 ### P54 · Reduce Tuition & Expand Adult Education
 *Cap and reduce college tuition; tie unemployment benefits to free vocational or behavioral health enrollment.*
 
-**Vehicle:** Bill 4 FSW Act, Title II · **Phase I** · **Score 7.3** (GP 4 / UT 3 / B 4) · ● **Build**
+**Vehicle:** Bill 4 FSW Act, Title II · **Phase II** · **Case strength 7.0 · Solid** (E 4 / T 3 / L 3) · **Agenda fit 8 · Strong** (R 4 / W 4) · ● **Build**
 
-**Global Precedent.** Germany's dual apprenticeship system takes in more than half of each age cohort (52.4% in 2015); Nordic adult-learning systems reach participation rates above 50%, and Denmark's is well financed, inclusive, and aligned with labour-market needs; Germany eliminated university tuition nationally (2014); OECD Education at a Glance documents per-student outcomes. Sources: 135, 1115, 1116.
+**Evidence.** Germany's dual apprenticeship system takes in more than half of each age cohort (52.4% in 2015); Nordic adult-learning systems reach participation rates above 50%, and Denmark's is well financed, inclusive, and aligned with labour-market needs; Germany eliminated university tuition nationally (2014); OECD Education at a Glance documents per-student outcomes. Sources: 135, 1115, 1116.
 
-**US Transition.** Title IV funding conditions (South Dakota v. Dole constitutional authority) allow federal tuition cap leverage; Tennessee Promise (150,000+ enrolled, $4,537/student/yr community college, an all-time high 83.8% first-to-second semester success rate for the 2022–23 cohort) is strongest US analog; similar programs followed in more than 20 states, which supports a scaling model; 5–10 year federal scaling timeline. Sources: 290, 1036, 1037, 1117.
+**Path from here.** The FSW Act's Title II drafts the training-linked benefits, funded through existing workforce programs from FY2032 in the Phase II reconciliation window; the tuition cap is not yet drafted and would work through Title IV funding conditions (South Dakota v. Dole); Tennessee Promise (150,000+ enrolled, $4,537/student/yr community college, an all-time high 83.8% first-to-second semester success rate for the 2022–23 cohort) is strongest US analog; similar programs followed in more than 20 states, which supports a scaling model; 5–10 year federal scaling timeline. Sources: 290, 1036, 1037, 1117.
 
-**Societal Benefit.** $1.7T outstanding student debt; average $37,000 per graduate; adult vocational retraining directly addresses workforce displacement; Tennessee Promise data: community college tuition and fees average ~$4,500/student/yr; burden relief most progressive for graduates from lower-income families with highest debt-to-income ratios. Sources: 290.
+**Reach and who gains.** $1.7T outstanding student debt; average $37,000 per graduate; adult vocational retraining directly addresses workforce displacement; Tennessee Promise data: community college tuition and fees average ~$4,500/student/yr; burden relief most progressive for graduates from lower-income families with highest debt-to-income ratios. Sources: 290.
 
 **Current status.** Grad PLUS ended for new borrowers and RAP began July 1, 2026. Keep tuition-cap leverage through Title IV conditions; add earnings-based institutional accountability; build on Workforce Pell and state promise programs. Sources: 673, 674.
 
 ### P55 · Digital Minor Protection Standards (Three-Tier)
 *Platform-level accountability: no access under 13 without verified parental consent; chronological feeds only for ages 13–15; protective defaults, changeable by the user, for ages 16–17.*
 
-**Vehicle:** Bill 7 DRDO Act, Title V · **Phase II** · **Score 8.0** (GP 4 / UT 3 / B 5) · ● **Build**
+**Vehicle:** Bill 7 DRDO Act, Title V · **Phase II** · **Case strength 5.5 · Mixed** (E 2 / T 4 / L 3) · **Agenda fit 7 · Solid** (R 4 / W 3) · ● **Build**
 
-**Global Precedent.** UK Children's Code (2021) restricts behavioral profiling, targeted advertising, and nudge techniques for users under 18; EU Digital Services Act (2022) minor protection provisions; three-tier structure in DRDO Act Title V modeled directly on UK Children's Code with demonstrated architecture. Sources: 138.
+**Evidence.** UK Children's Code (2021) restricts behavioral profiling, targeted advertising, and nudge techniques for users under 18; EU Digital Services Act (2022) minor protection provisions; three-tier structure in DRDO Act Title V modeled directly on UK Children's Code with demonstrated architecture. Causal studies find harm, while the proposal's own levers have early, mixed results. Deactivating Facebook for four weeks raised adult users' well-being in a randomized trial (Allcott et al., 2020), and Facebook's arrival at US colleges worsened students' mental health (Braghieri, Levy and Makarin, 2022). A chronological feed, this proposal's default for ages 13–15, cut adults' time on the platforms in a 2020 experiment but did not change their attitudes (Guess et al., 2023). Australia's minimum age of 16 cut account ownership among 10- to 15-year-olds from about 52% to 42% at three months, though most who had accounts kept them or opened new ones (eSafety Commissioner, 2026). Sources: 138, 1238, 1239, 1240, 1241.
 
-**US Transition.** FTC enforcement authority via Bill 7/DRDO provides the statutory vehicle; COPPA (1998) already regulates the collection of personal information from children online, and the Supreme Court upheld age verification for material obscene as to minors in 2025; platform technical compliance (age verification, algorithmic feed architecture) is the main implementation challenge; 60-vote threshold applies. Sources: 1181, 232.
+**Path from here.** FTC enforcement authority via Bill 7/DRDO provides the statutory vehicle; COPPA (1998) already regulates the collection of personal information from children online, and the Supreme Court upheld age verification for material obscene as to minors in 2025; platform technical compliance (age verification, algorithmic feed architecture) is the main implementation challenge; 60-vote threshold applies, and the record now has floor votes from both parties in both chambers: the Senate passed the Kids Online Safety Act 91–3 in July 2024, and the House passed the KIDS Act 267–117 in June 2026, though neither is law. Sources: 1181, 232, 1242, 1243.
 
-**Societal Benefit.** Haidt (The Anxious Generation, 2024) documents causal link between social media use and adolescent mental health decline; Boyland meta-analysis: 96 studies confirm food marketing increases caloric intake for minors; algorithmic exploitation of developmental vulnerability is documented at scale; three-tier architecture protects under-13 absolutely while preserving older teen agency with defaults. Sources: 143, 144.
+**Reach and who gains.** Reaches every minor on the covered platforms. Whether social media causes the decline in adolescent mental health is contested: the Surgeon General's 2023 advisory warned of a profound risk of harm and said the evidence is not yet enough to judge the platforms safe for young people, while a 2023 National Academies review found that the research does not support the conclusion that social media causes changes in adolescent health at the population level. The three tiers bar under-13 accounts without parental consent and give older teens protective defaults they can change. Sources: 1213, 1214.
 
 **Design note.** Governs how platforms serve minors; what may be advertised to children is P42.
 
 ### P56 · Shift Corporate Role from Healthcare to Training
 *A tax credit for employer-funded worker training, earned for each worker covered by the Federal Healthcare Fund, so that employers' role shifts from health benefits to skills as coverage arrives.*
 
-**Vehicle:** Bill 4 FSW Act, Title IV · **Phase II** · **Score 6.0** (GP 2 / UT 3 / B 4) · ● **Build**
+**Vehicle:** Bill 4 FSW Act, Title IV · **Phase II** · **Case strength 5.5 · Mixed** (E 2 / T 2 / L 5) · **Agenda fit 6 · Mixed** (R 3 / W 3) · ● **Build**
 
-**Global Precedent.** German employers invest heavily in apprentices: in 2017/18 training one cost an average of €20,855 a year gross and about €6,478 net of the apprentice's productive work; but specific policy mechanism (removing healthcare obligation to reallocate to training) has no direct Tier 1 analog — most comparators operate both systems simultaneously. Sources: 1118.
+**Evidence.** German employers invest heavily in apprentices: in 2017/18 training one cost an average of €20,855 a year gross and about €6,478 net of the apprentice's productive work; but specific policy mechanism (removing healthcare obligation to reallocate to training) has no direct analog among comparable democracies, most of which run both systems side by side. Sources: 1118.
 
-**US Transition.** The employer health insurance exclusion is the third-largest federal tax expenditure on JCT's list ($190.3B); Treasury estimates $252.4B for FY2024; WOTC authorization expired Dec 31, 2025, pending reauthorization; Registered Apprenticeship +114% in 10 years is realistic US workforce scaling benchmark; 60-vote threshold; healthcare industry resistance significant; 5–10 year transition. Sources: 21, 80, 291, 1038.
+**Path from here.** The employer health insurance exclusion is the third-largest federal tax expenditure on JCT's list ($190.3B); Treasury estimates $252.4B for FY2024; WOTC authorization expired Dec 31, 2025, pending reauthorization; Registered Apprenticeship +114% in 10 years is realistic US workforce scaling benchmark; 60-vote threshold; healthcare industry resistance significant; 5–10 year transition. Sources: 21, 80, 291, 1038.
 
-**Societal Benefit.** US employers spend avg $20,143/worker on family health insurance vs. about $1,254/worker on training — about a 16× disparity; Registered Apprenticeship: average entry wage $18/hr, exit $32/hr (+77%), lifetime earnings premium >$240K; workforce retraining reduces displacement harm for workers in declining industries. Sources: 80, 81, 291, 1039.
+**Reach and who gains.** US employers spend avg $20,143/worker on family health insurance vs. about $1,254/worker on training — about a 16× disparity; Registered Apprenticeship: average entry wage $18/hr, exit $32/hr (+77%), lifetime earnings premium >$240K; workforce retraining reduces displacement harm for workers in declining industries. Sources: 80, 81, 291, 1039.
 
 ### P57 · Adopt High-Performing Education Systems Model
 *A voluntary State incentive program built on high-performing school systems: hands-on learning, less screen time under 16, and teacher professionalization.*
 
-**Vehicle:** Executive (voluntary State incentive program: Title I flexibility and competitive grants) · **Phase III** · **Score 8.0** (GP 5 / UT 2 / B 5) · ○ **Long horizon**
+**Vehicle:** Executive (voluntary State incentive program: Title I flexibility and competitive grants) · **Phase III** · **Case strength 6.0 · Mixed** (E 3 / T 1 / L 5) · **Agenda fit 8 · Strong** (R 4 / W 4) · ○ **Long horizon**
 
-**Global Precedent.** Finland, long a top PISA performer, still scored above the OECD average in mathematics in 2022 (484 vs. 472) but 64 points below its 2006 score, and the link between family background and performance there is now at the OECD average; PISA 2022: US students score above the OECD average in reading (504 vs. 476) and below it in mathematics (465 vs. 472); McKinsey (2009): the international achievement gap cost the US 9–16% of GDP in 2008. Sources: 136, 137, 1121.
+**Evidence.** Finland, long a top PISA performer, still scored above the OECD average in mathematics in 2022 (484 vs. 472) but 64 points below its 2006 score, and the link between family background and performance there is now at the OECD average; PISA 2022: US students score above the OECD average in reading (504 vs. 476) and below it in mathematics (465 vs. 472); McKinsey (2009): the international achievement gap cost the US 9–16% of GDP in 2008. Sources: 136, 137, 1121.
 
-**US Transition.** K–12 is constitutionally state function; federal lever (Title I, IDEA, ESSA) is incentive-based and constitutionally constrained post-NFIB v. Sebelius; teacher professionalization to Scandinavian level (graduate-degree entry, high salary, high social status) needs an estimated 15–20 year pipeline; at least 425,000 teaching positions, about 1 in 8, are unfilled or held by teachers not fully certified, the starting-point deficit; 50-state adoption required. Sources: 1079.
+**Path from here.** K–12 is constitutionally state function; federal lever (Title I, IDEA, ESSA) is incentive-based and constitutionally constrained post-NFIB v. Sebelius; teacher professionalization to Scandinavian level (graduate-degree entry, high salary, high social status) needs an estimated 15–20 year pipeline; at least 425,000 teaching positions, about 1 in 8, are unfilled or held by teachers not fully certified, the starting-point deficit; 50-state adoption required. Sources: 1079.
 
-**Societal Benefit.** Educational outcomes are among the highest-leverage determinants of lifetime welfare: replacing a teacher in the bottom 5% with an average teacher raises a classroom's lifetime earnings by about $250,000, and education gains account for between one-fifth and one-third of US economic growth; the cost of the international achievement gap is the welfare case, and closing it at US scale would be generational. Sources: 137, 1119, 1120.
+**Reach and who gains.** Educational outcomes are among the highest-leverage determinants of lifetime welfare: replacing a teacher in the bottom 5% with an average teacher raises a classroom's lifetime earnings by about $250,000, and education gains account for between one-fifth and one-third of US economic growth; the cost of the international achievement gap is the welfare case, and closing it at US scale would be generational. Sources: 137, 1119, 1120.
 
-**Current status.** Finland's PISA results have declined since 2012, so the proposal draws on an evidence-based 'high-performing systems' model that includes Estonia and domestic results such as Mississippi's literacy gains. GP held because the multi-country evidence base remains strong. Sources: 677.
+**Current status.** Finland's PISA results have declined since 2012, so the proposal draws on an evidence-based 'high-performing systems' model that includes Estonia and domestic results such as Mississippi's literacy gains. Sources: 677.
 
 ### P58 · Federal Teacher Minimum Salary & Protection Act
 *$60K floor w/ COLA indexing, high-need district matching funds, classroom-management liability protection, violence-reporting standards, due-process protection against politically motivated termination.*
 
-**Vehicle:** Bill 1 COLT Act, Title V · **Phase I** · **Score 7.3** (GP 4 / UT 3 / B 4) · ● **Build**
+**Vehicle:** Bill 1 COLT Act, Title V · **Phase I** · **Case strength 7.0 · Solid** (E 4 / T 3 / L 3) · **Agenda fit 8 · Strong** (R 4 / W 4) · ● **Build**
 
-**Assessment.** US teachers earn less than 60% of what similarly educated workers make, the lowest relative teacher pay in the OECD (Education at a Glance 2025). The proposal uses federal incentives for a state salary floor with cost-of-living indexing, matching funds for high-need districts, classroom-management liability protection, violence-reporting standards, and due-process protection against politically motivated termination. Curriculum and licensing remain with the states. Sources: 493, 494, 496.
+**Assessment.** US teachers earn less than 60% of what similarly educated workers make, the lowest relative teacher pay in the OECD (Education at a Glance 2025). The proposal uses federal incentives for a state salary floor with cost-of-living indexing, matching funds for high-need districts, classroom-management liability protection, violence-reporting standards, and due-process protection against politically motivated termination. Curriculum and licensing remain with the states. Higher base pay causally reduced teacher turnover in Texas, most among less experienced teachers, and raised student achievement through retention (Hendricks, Journal of Public Economics, 2014). Sources: 493, 494, 496, 1202.
 
-**Current status.** Evidence rated Tier C at the federal level (no federal vehicle or momentum), though Republican-led state precedents exist (Arkansas $50K floor). Structured as a Spending Clause incentive rather than a federal mandate. Sources: 1055.
+**Current status.** No federal vehicle or momentum yet, though Republican-led state precedents exist (Arkansas $50K floor). Structured as a Spending Clause incentive rather than a federal mandate. Sources: 1055.
 
 ### P59 · Modernized CIPA & Education Network Security Act
 *Extends filtering law to explicitly cover social media/AI services, joint FCC-primary/DoE-coordinating technical standard-setting body, extends consistent protection to public libraries.*
 
-**Vehicle:** Bill 7 DRDO Act, Title VI · **Phase II** · **Score 6.7** (GP 4 / UT 2 / B 4) · ● **Build**
+**Vehicle:** Bill 7 DRDO Act, Title VI · **Phase II** · **Case strength 5.5 · Mixed** (E 2 / T 3 / L 4) · **Agenda fit 5 · Weak** (R 2 / W 3) · ● **Build**
 
 **Assessment.** CIPA, the existing federal school/library internet filtering law, was written in 2000 — before smartphones, social media, or AI chatbots existed — and the FCC itself opened a 2026 public comment docket asking whether it's still adequate. P55 (Digital Minor Protection Standards, Three-Tier, DRDO Act) covers platform-side obligations; P59 is distinct in targeting school and library network infrastructure, and the two are drafted with explicit cross-references to each other. Sources: 499, 500.
 
 ### P60 · Education Functions Restoration & Oversight Act
 *Restore the Department of Education's statutory functions and congressional oversight of the programs moved to other agencies.*
 
-**Vehicle:** Standalone S-5 · **Phase II** · **Score 7.3** (GP 4 / UT 2 / B 5) · ● **Build**
+**Vehicle:** Standalone S-5 · **Phase II** · **Case strength 6.5 · Mixed** (E 3 / T 2 / L 5) · **Agenda fit 7 · Solid** (R 3 / W 4) · ● **Build**
 
 **Assessment.** Restores the Department of Education's statutory functions and congressional oversight after its programs were distributed to other agencies — at least 148 programs through 14 interagency agreements as of June 2026. It complements P57: P57 addresses how high-performing school systems teach; this proposal addresses the institutional capacity to deliver. Sources: 508, 509, 510, 1043.
 
@@ -1408,48 +1407,48 @@ A plan that asks to be held accountable should say in advance what success looks
 ### P61 · Clean Firm Power, Grid & Energy Investment
 *Major public investment in solar, wind, hydroelectric, and advanced nuclear, including thorium; infrastructure standards resilient to extreme weather.*
 
-**Vehicle:** Bill 2 IIC Act, Title I · **Phase I** · **Score 8.7** (GP 5 / UT 3 / B 5) · ◆ **Core**
+**Vehicle:** Bill 2 IIC Act, Title I · **Phase I** · **Case strength 8.0 · Strong** (E 4 / T 4 / L 4) · **Agenda fit 7 · Solid** (R 4 / W 3) · ◆ **Core**
 
-**Global Precedent.** EU Green Deal (€600B, 2021–2030), Germany Energiewende (80% renewable target by 2030), France nuclear fleet (70%+ of electricity), Denmark (50%+ wind generation), Japan Green Transformation; IRENA: renewables were 86% of new global electricity capacity in 2023 and 92.5% in 2024; solar LCOE declined 90% (2010–2023). Sources: 34, 952.
+**Evidence.** EU Green Deal (€600B, 2021–2030), Germany Energiewende (80% renewable target by 2030), France nuclear fleet (70%+ of electricity), Denmark (50%+ wind generation), Japan Green Transformation; IRENA: renewables were 86% of new global electricity capacity in 2023 and 92.5% in 2024; solar LCOE declined 90% (2010–2023). Sources: 34, 952.
 
-**US Transition.** Reconciliation vehicle (no 60-vote threshold); IRA (2022) established investment framework — this proposal extends and scales; physical grid constraint: US permitting for major transmission projects averages 7+ years; thorium nuclear carries additional technical uncertainty (no commercial scale deployment in Tier 1 comparators). Sources: 34.
+**Path from here.** Reconciliation vehicle (no 60-vote threshold); IRA (2022) established investment framework — this proposal extends and scales; physical grid constraint: US permitting for major transmission projects averages 7+ years; thorium nuclear carries additional technical uncertainty (no commercial-scale deployment in any comparable democracy). Sources: 34.
 
-**Societal Benefit.** Lawrence Berkeley National Laboratory (2024): IRA-driven solar/wind now lowest-cost new electricity in most US regions; DOE (2024): 80% clean electricity by 2035 reduces consumer costs up to $500/household/yr; IRA manufacturing credits support 279,000 jobs by 2030; IPCC AR6: clean energy transition is the single highest-impact climate mitigation pathway. Sources: 34.
+**Reach and who gains.** Lawrence Berkeley National Laboratory (2024): IRA-driven solar/wind now lowest-cost new electricity in most US regions; DOE (2024): 80% clean electricity by 2035 reduces consumer costs up to $500/household/yr; IRA manufacturing credits support 279,000 jobs by 2030; IPCC AR6: clean energy transition is the single highest-impact climate mitigation pathway. Sources: 34.
 
-**Current status.** P.L. 119-21 phases out wind and solar credits (begin construction by July 4, 2026 or placed in service by end-2027), which would drop the original design's UT to 2. Designed to lead with technologies that kept bipartisan support and credits (nuclear, geothermal, storage), transmission and permitting reform, and federal loan authority; restoring wind/solar credits moves to Phase II. Sources: 678, 679, 680.
+**Current status.** P.L. 119-21 phases out wind and solar credits (begin construction by July 4, 2026 or placed in service by end-2027), which would have made the original design much harder to enact. Designed to lead with technologies that kept bipartisan support and credits (nuclear, geothermal, storage), transmission and permitting reform, and federal loan authority; restoring wind/solar credits moves to Phase II. Sources: 678, 679, 680.
 
 ### P62 · Restore & Expand Federal Inspectors
 *Dramatically increase federal auditors and inspectors to restore corporate and governmental accountability.*
 
-**Vehicle:** Bill 2 IIC Act, Title IV · **Phase I** · **Score 8.0** (GP 4 / UT 4 / B 4) · ● **Build**
+**Vehicle:** Bill 2 IIC Act, Title IV · **Phase I** · **Case strength 9.0 · Strong** (E 5 / T 3 / L 5) · **Agenda fit 8 · Strong** (R 4 / W 4) · ● **Build**
 
-**Global Precedent.** OSHA and its state partners field about one compliance officer for every 70,000 workers, well below the ILO's benchmark of one labour inspector per 10,000 workers in industrial market economies. Sources: 1122, 1123.
+**Evidence.** OSHA and its state partners field about one compliance officer for every 70,000 workers, well below the ILO's benchmark of one labour inspector per 10,000 workers in industrial market economies. Sources: 1122, 1123.
 
-**US Transition.** Within executive authority and Bill 2/IIC appropriations authorization; OPM's government-wide time-to-hire averaged 101 days in FY2024; fully training an OSHA inspector can take up to 5 years; pipeline can be launched immediately but operational capacity builds over 3–5 years; Yale Budget Lab: reducing IRS staffing 28,000 increases deficit ~$600B/10yr — same root cause for inspection capacity erosion. Sources: 5, 276, 311, 1013.
+**Path from here.** Within executive authority and Bill 2/IIC appropriations authorization; OPM's government-wide time-to-hire averaged 101 days in FY2024; fully training an OSHA inspector can take up to 5 years; pipeline can be launched immediately but operational capacity builds over 3–5 years; Yale Budget Lab: reducing IRS staffing 28,000 increases deficit ~$600B/10yr — same root cause for inspection capacity erosion. Sources: 5, 276, 311, 1013.
 
-**Societal Benefit.** Levine, Toffel and Johnson (Science, 2012): randomized Cal/OSHA inspections cut injury rates 9.4% and injury costs 26%, with no detectable job loss; GAO's 2025 High-Risk List includes federal food-safety oversight, EPA's chemical-risk process and strategic human capital management; distributional impact progressive — lower-wage workers in agriculture/construction/food processing bear highest enforcement gap burden. Sources: 1012, 195.
+**Reach and who gains.** Levine, Toffel and Johnson (Science, 2012): randomized Cal/OSHA inspections cut injury rates 9.4% and injury costs 26%, with no detectable job loss; GAO's 2025 High-Risk List includes federal food-safety oversight, EPA's chemical-risk process and strategic human capital management; distributional impact progressive — lower-wage workers in agriculture/construction/food processing bear highest enforcement gap burden. Sources: 1012, 195.
 
 ### P64 · Strategic Domestic Technology Investment
 *Substantially expand federal investment in domestic semiconductor fabrication and next-generation battery technology.*
 
-**Vehicle:** Bill 2 IIC Act, Title II · **Phase I** · **Score 8.7** (GP 5 / UT 3 / B 5) · ◆ **Core**
+**Vehicle:** Bill 2 IIC Act, Title II · **Phase I** · **Case strength 8.0 · Strong** (E 4 / T 4 / L 4) · **Agenda fit 6 · Mixed** (R 3 / W 3) · ◆ **Core**
 
-**Global Precedent.** Taiwan TSMC (government-linked public-private semiconductor dominance); South Korea Samsung/SK Hynix state-directed investment; EU Chips Act (2023, €43B); Japan semiconductor reinvestment program; SIA (2021): concentration of advanced semiconductor production in Taiwan is documented supply chain vulnerability. Sources: 1031, 1032.
+**Evidence.** Taiwan TSMC (government-linked public-private semiconductor dominance); South Korea Samsung/SK Hynix state-directed investment; EU Chips Act (2023, €43B); Japan semiconductor reinvestment program; SIA (2021): concentration of advanced semiconductor production in Taiwan is documented supply chain vulnerability. Sources: 1031, 1032.
 
-**US Transition.** Reconciliation vehicle (extends CHIPS Act framework); primary constraint is physical — US fabs took an average of 918 days (about 2.5 years) from construction start to production in the 2010s, up from 665 days in the 1990s and longer than in Japan, Korea, or Taiwan; CHIPS R&D; workforce development requires specialized training pipelines; timeline to meaningful domestic production capacity is at outer edge of Phase I window. Sources: 1128.
+**Path from here.** Reconciliation vehicle (extends CHIPS Act framework); primary constraint is physical — US fabs took an average of 918 days (about 2.5 years) from construction start to production in the 2010s, up from 665 days in the 1990s and longer than in Japan, Korea, or Taiwan; CHIPS R&D; workforce development requires specialized training pipelines; timeline to meaningful domestic production capacity is at outer edge of Phase I window. Sources: 1128.
 
-**Societal Benefit.** The chip shortage cut an estimated $240B from US GDP in 2021 (Commerce Department) and contributed to inflation across multiple consumer sectors; battery technology cost reduction accelerates clean energy deployment (P61 compounding effect); domestic capacity reduces adversarial supply chain leverage over defense and consumer technology systems. Sources: 1033.
+**Reach and who gains.** The chip shortage cut an estimated $240B from US GDP in 2021 (Commerce Department) and contributed to inflation across multiple consumer sectors; battery technology cost reduction accelerates clean energy deployment (P61 compounding effect); domestic capacity reduces adversarial supply chain leverage over defense and consumer technology systems. Sources: 1033.
 
 ### P65 · Cooperative Mining with Allied Nations
 *Joint mineral extraction agreements with allies to reduce adversary supply chain dependence.*
 
-**Vehicle:** Executive (State Department) · **Phase I** · **Score 7.3** (GP 4 / UT 3 / B 4) · ● **Build**
+**Vehicle:** Executive (State Department) · **Phase I** · **Case strength 6.5 · Mixed** (E 3 / T 2 / L 5) · **Agenda fit 6 · Mixed** (R 3 / W 3) · ● **Build**
 
-**Global Precedent.** US-Australia Critical Minerals Partnership, EU Critical Raw Materials Act (2024), Japan-Australia critical minerals cooperation, G7 Partnership for Global Infrastructure and Investment all represent documented allied-nation supply chain collaboration frameworks with active implementation. Sources: 1015.
+**Evidence.** US-Australia Critical Minerals Partnership, EU Critical Raw Materials Act (2024), Japan-Australia critical minerals cooperation, G7 Partnership for Global Infrastructure and Investment all represent documented allied-nation supply chain collaboration frameworks with active implementation. Sources: 1015.
 
-**US Transition.** Bilateral cooperation agreements within State Department executive authority; major extraction treaty frameworks require Senate two-thirds ratification; partner-nation extraction capacity expansion requires private investment alongside government frameworks; mines that came online in 2010–2019 took on average more than 16 years from discovery to production, so meaningful supply chain diversification is a long-horizon effort. Sources: 1129.
+**Path from here.** Bilateral cooperation agreements within State Department executive authority; major extraction treaty frameworks require Senate two-thirds ratification; partner-nation extraction capacity expansion requires private investment alongside government frameworks; mines that came online in 2010–2019 took on average more than 16 years from discovery to production, so meaningful supply chain diversification is a long-horizon effort. Sources: 1129.
 
-**Societal Benefit.** China dominates processing of cobalt, lithium, and rare earths — strategic leverage over electric vehicles, clean energy systems, and defense electronics; supply chain diversification reduces cost volatility and adversarial leverage; secondary benefit: environmental and labor standard conditions in allied-nation agreements. Sources: 1014.
+**Reach and who gains.** China dominates processing of cobalt, lithium, and rare earths — strategic leverage over electric vehicles, clean energy systems, and defense electronics; supply chain diversification reduces cost volatility and adversarial leverage; secondary benefit: environmental and labor standard conditions in allied-nation agreements. Sources: 1014.
 
 **Recent sources.** 681.
 
@@ -1458,37 +1457,37 @@ A plan that asks to be held accountable should say in advance what success looks
 ### P66 · Modernize Airports & Air Traffic Control
 *Capital investment in airports; hire and train more air traffic controllers; restructure TSA.*
 
-**Vehicle:** Bill 2 IIC Act, Title III · **Phase I** · **Score 7.3** (GP 4 / UT 4 / B 3) · ● **Build**
+**Vehicle:** Bill 2 IIC Act, Title III · **Phase I** · **Case strength 7.0 · Solid** (E 3 / T 3 / L 5) · **Agenda fit 5 · Weak** (R 3 / W 2) · ● **Build**
 
-**Global Precedent.** Major peer airports are publicly owned or controlled — Frankfurt (State of Hesse 31.3%, City of Frankfurt 20.9%), Paris (French state 50.6% of ADP), and Narita (wholly government-owned); the EU's Common Project One mandates deployment of SESAR air-traffic modernization; performance comparisons are mixed: in 2022 US flights were more punctual than Europe's (78.5% vs. 70.9%) with less flow-management delay, while European taxi-out times were shorter. Sources: 1130, 1131, 1132, 1133, 1134.
+**Evidence.** Major peer airports are publicly owned or controlled — Frankfurt (State of Hesse 31.3%, City of Frankfurt 20.9%), Paris (French state 50.6% of ADP), and Narita (wholly government-owned); the EU's Common Project One mandates deployment of SESAR air-traffic modernization; performance comparisons are mixed: in 2022 US flights were more punctual than Europe's (78.5% vs. 70.9%) with less flow-management delay, while European taxi-out times were shorter. Sources: 1130, 1131, 1132, 1133, 1134.
 
-**US Transition.** Bill 2/IIC appropriations authorization; FAA statutory authority established; but FAA NextGen program: $15B+ spent, ~16% of expected benefits achieved through 2024, completion projected 2030+; UT=4 maintained because legislative/funding mechanism is achievable — implementation constraint is managerial not structural. Sources: 272.
+**Path from here.** Bill 2/IIC appropriations authorization; FAA statutory authority established; but FAA NextGen program: $15B+ spent, ~16% of expected benefits achieved through 2024, completion projected 2030+; the legislative and funding mechanism is achievable — the constraint is managerial, not structural. Sources: 272.
 
-**Societal Benefit.** Primary beneficiaries are frequent air travelers (disproportionately higher-income) and cargo efficiency; an implementation problem documented by the DOT Inspector General (about 16% of NextGen's expected benefits achieved through 2024) moderates near-term benefit confidence; infrastructure maintenance value is real but welfare distribution is less progressive than most Phase I proposals. Sources: 272.
+**Reach and who gains.** Primary beneficiaries are frequent air travelers (disproportionately higher-income) and cargo efficiency; an implementation problem documented by the DOT Inspector General (about 16% of NextGen's expected benefits achieved through 2024) moderates near-term benefit confidence; infrastructure maintenance value is real but welfare distribution is less progressive than most Phase I proposals. Sources: 272.
 
 **Recent sources.** 683, 684.
 
 ### P67 · Electrify & Modernize USPS
 *Convert USPS fleet to electric; prepare for next-generation delivery; restore operating budget.*
 
-**Vehicle:** Bill 2 IIC Act, Title III · **Phase I** · **Score 7.3** (GP 4 / UT 4 / B 3) · ● **Build**
+**Vehicle:** Bill 2 IIC Act, Title III · **Phase I** · **Case strength 8.5 · Strong** (E 4 / T 4 / L 5) · **Agenda fit 7 · Solid** (R 3 / W 4) · ● **Build**
 
-**Global Precedent.** Peer postal operators are electrifying: Deutsche Post runs 40,000 electric vehicles in Germany, La Poste nearly 39,000 (58% of its fleet), and Royal Mail almost 9,000 electric vans; Executive Order 14057 (2021) set a goal of 100% zero-emission federal vehicle purchases by 2035 (revoked in January 2025); USPS NGDV contract with Oshkosh Defense provides implementation framework. Sources: 273, 1026, 1027, 1135, 1136, 1137.
+**Evidence.** Peer postal operators are electrifying: Deutsche Post runs 40,000 electric vehicles in Germany, La Poste nearly 39,000 (58% of its fleet), and Royal Mail almost 9,000 electric vans; Executive Order 14057 (2021) set a goal of 100% zero-emission federal vehicle purchases by 2035 (revoked in January 2025); USPS NGDV contract with Oshkosh Defense provides implementation framework. Sources: 273, 1026, 1027, 1135, 1136, 1137.
 
-**US Transition.** Bill 2/IIC provides appropriations authorization; USPS has statutory authority and began NGDV execution; but the NGDV contract was signed in 2021, and by November 2025 USPS had only 612 battery-electric and about 2,600 gasoline NGDVs, against about 60,000 planned by FY2028; UT=4 maintained because legislative mechanism is clear — pace requires acceleration to achieve meaningful fleet transition within term. Sources: 273, 1025.
+**Path from here.** Bill 2/IIC provides appropriations authorization; USPS has statutory authority and began NGDV execution; but the NGDV contract was signed in 2021, and by November 2025 USPS had only 612 battery-electric and about 2,600 gasoline NGDVs, against about 60,000 planned by FY2028; the legislative mechanism is clear — the pace must speed up for a meaningful fleet transition within the term. Sources: 273, 1025.
 
-**Societal Benefit.** USPS fleet electrification reduces long-term operating costs contributing to USPS financial instability; service reliability improvement for rural/elderly/lower-income populations most dependent on USPS for medication, financial correspondence, and package services; emissions reduction and domestic manufacturing employment (NGDV production) are secondary benefits. Sources: 273.
+**Reach and who gains.** USPS fleet electrification reduces long-term operating costs contributing to USPS financial instability; service reliability improvement for rural/elderly/lower-income populations most dependent on USPS for medication, financial correspondence, and package services; emissions reduction and domestic manufacturing employment (NGDV production) are secondary benefits. Sources: 273.
 
 ### P68 · National High-Speed Rail Network
 *Cross-continental HSR serving as backbone for new power grid and internet infrastructure corridors.*
 
-**Vehicle:** Executive (Phase III major authorization) · **Phase III** · **Score 7.3** (GP 5 / UT 2 / B 4) · ○ **Long horizon**
+**Vehicle:** Executive (Phase III major authorization) · **Phase III** · **Case strength 6.5 · Mixed** (E 4 / T 1 / L 4) · **Agenda fit 5 · Weak** (R 3 / W 2) · ○ **Long horizon**
 
-**Global Precedent.** Japan's Shinkansen (since 1964), France's TGV (since 1981), Germany's ICE, Spain's AVE, and South Korea's KTX run national high-speed networks, and China leads with more than 47,800 km, over two-thirds of the world total; the IEA finds rail carries 8% of the world's passenger movement on 2% of transport energy demand, and that high-speed rail can substitute for short-distance flights. Sources: 1138, 1139.
+**Evidence.** Japan's Shinkansen (since 1964), France's TGV (since 1981), Germany's ICE, Spain's AVE, and South Korea's KTX run national high-speed networks, and China leads with more than 47,800 km, over two-thirds of the world total; the IEA finds rail carries 8% of the world's passenger movement on 2% of transport energy demand, and that high-speed rail can substitute for short-distance flights. Sources: 1138, 1139.
 
-**US Transition.** California HSR: 3–4× cost escalation (CHSRA draft 2026 Business Plan: about $126B, versus $33B in the 2008 plan, in 2008 dollars); FRA withdrew $4B grant (2025); right-of-way is a binding constraint — California began construction in 2013 before securing the land it needed, which the State Auditor found contributed to billions in cost overruns and delays; no dedicated HSR corridor outside Northeast; interstate commerce framework requires federal authorization; aviation and auto industries benefit from passenger rail underdevelopment. Sources: 275, 1028, 1029, 1140.
+**Path from here.** California HSR: 3–4× cost escalation (CHSRA draft 2026 Business Plan: about $126B, versus $33B in the 2008 plan, in 2008 dollars); FRA withdrew $4B grant (2025); right-of-way is a binding constraint — California began construction in 2013 before securing the land it needed, which the State Auditor found contributed to billions in cost overruns and delays; no dedicated HSR corridor outside Northeast; interstate commerce framework requires federal authorization; aviation and auto industries benefit from passenger rail underdevelopment. Sources: 275, 1028, 1029, 1140.
 
-**Societal Benefit.** Mode shift from aviation on 200–500 mile corridors where high-speed rail competes on total travel time and price, the factors the European Court of Auditors found decisive; HSR rights-of-way provide infrastructure corridors for new power grid and internet infrastructure; reduced highway congestion costs; access to intercity transportation for populations currently served only by private automobile; primary early beneficiaries are higher-income travelers (limits B=5). Sources: 1139, 1141.
+**Reach and who gains.** Mode shift from aviation on 200–500 mile corridors where high-speed rail competes on total travel time and price, the factors the European Court of Auditors found decisive; HSR rights-of-way provide infrastructure corridors for new power grid and internet infrastructure; reduced highway congestion costs; access to intercity transportation for populations currently served only by private automobile; primary early beneficiaries are higher-income travelers. Sources: 1139, 1141.
 
 **Design note.** No corridor is authorized before a review of land, habitat, and water effects along the route.
 
@@ -1499,81 +1498,81 @@ A plan that asks to be held accountable should say in advance what success looks
 ### P69 · Expand Cyberwarfare Defenses
 *Invest heavily in domestic cyber defense; treat foreign cyberattacks on critical infrastructure as hostile acts; respond with graduated options below the use of force (sanctions, cyber countermeasures, prosecution); any use of military force requires congressional approval under P71.*
 
-**Vehicle:** Executive (DoD/NSA directive) · **Phase I** · **Score 8.0** (GP 4 / UT 3 / B 5) · ● **Build**
+**Vehicle:** Executive (DoD/NSA directive) · **Phase I** · **Case strength 7.5 · Solid** (E 3 / T 4 / L 5) · **Agenda fit 7 · Solid** (R 4 / W 3) · ● **Build**
 
-**Global Precedent.** UK NCSC (est. 2016), France ANSSI, Germany BSI, Israel Unit 8200 ecosystem, NATO CCDCOE all represent institutional models with documented offensive and defensive capacity; US CYBERCOM elevated to Unified Combatant Command (2018) provides organizational framework. Sources: 282.
+**Evidence.** UK NCSC (est. 2016), France ANSSI, Germany BSI, Israel Unit 8200 ecosystem, NATO CCDCOE all represent institutional models with documented offensive and defensive capacity; US CYBERCOM elevated to Unified Combatant Command (2018) provides organizational framework. Sources: 282.
 
-**US Transition.** Expanding CYBERCOM within executive authority; bipartisan NDAA support for cyber provisions; DoD Cyberspace Workforce Strategy 2023–2027: original CMF reached FOC at 133 teams (2018), NDAA FY2022 approved expansion to 147 teams — 12 of 14 new teams established by May 2025; cybersecurity talent gap 750,000+ unfilled positions is the binding UT constraint. Sources: 282.
+**Path from here.** Expanding CYBERCOM within executive authority; bipartisan NDAA support for cyber provisions; DoD Cyberspace Workforce Strategy 2023–2027: original CMF reached FOC at 133 teams (2018), NDAA FY2022 approved expansion to 147 teams — 12 of 14 new teams established by May 2025; the cybersecurity talent gap, 750,000+ unfilled positions, is the binding constraint on the path. Sources: 282.
 
-**Societal Benefit.** SolarWinds (2020), Colonial Pipeline (2021), multiple healthcare ransomware events demonstrate cyber vulnerability translates directly to population welfare harm: fuel shortages, medication delivery failures, financial disruptions; all Americans depend on resilient power, water, financial, and healthcare systems; marginal resilience improvement at scale is uniquely high-value. Sources: 282.
+**Reach and who gains.** SolarWinds (2020), Colonial Pipeline (2021), multiple healthcare ransomware events demonstrate cyber vulnerability translates directly to population welfare harm: fuel shortages, medication delivery failures, financial disruptions; all Americans depend on resilient power, water, financial, and healthcare systems; marginal resilience improvement at scale is uniquely high-value. Sources: 282.
 
 ### P70 · Expand NASA & Space Force
 *Increase funding for space exploration and defensive space capabilities.*
 
-**Vehicle:** Executive (NDAA authorization) · **Phase II** · **Score 7.3** (GP 4 / UT 4 / B 3) · ● **Build**
+**Vehicle:** Executive (NDAA authorization) · **Phase II** · **Case strength 7.5 · Solid** (E 3 / T 4 / L 5) · **Agenda fit 6 · Mixed** (R 3 / W 3) · ● **Build**
 
-**Global Precedent.** All major peer nations have active space programs with increasing national security components; ESA, JAXA, CSA, UK Space Agency all represent documented investment; Space Force mission has no direct international analog but space-based military capability development is universal among peer powers. Sources: 277.
+**Evidence.** All major peer nations have active space programs with increasing national security components; ESA, JAXA, CSA, UK Space Agency all represent documented investment; Space Force mission has no direct international analog but space-based military capability development is universal among peer powers. Sources: 277.
 
-**US Transition.** NDAA authorization provides legislative vehicle; NASA authorization-to-output timeline: 9–16 years for crewed vehicles; JWST: about 26 years from concept (1996) to first images (2022); UT=4 maintained because legislative authority is clear — timeline to meaningful output is long but Phase II (5–15 year) is the appropriate window. Sources: 277, 1030.
+**Path from here.** NDAA authorization provides legislative vehicle; NASA authorization-to-output timeline: 9–16 years for crewed vehicles; JWST: about 26 years from concept (1996) to first images (2022); legislative authority is clear — the timeline to meaningful output is long, but Phase II (5–15 years) is the right window. Sources: 277, 1030.
 
-**Societal Benefit.** Space exploration generates technology spillovers — NASA counts more than 2,000 spinoffs since 1976; defensive space capabilities protect GPS, communications, and satellite infrastructure on which US economic and military activity depends, and GPS alone has generated about $1.4 trillion in US economic benefits since civilian use began in the 1980s; primary beneficiaries (technology spillovers, national security) are diffuse; B=3 appropriate given indirect welfare mechanism. Sources: 1142, 1143.
+**Reach and who gains.** Space exploration generates technology spillovers — NASA counts more than 2,000 spinoffs since 1976; defensive space capabilities protect GPS, communications, and satellite infrastructure on which US economic and military activity depends, and GPS alone has generated about $1.4 trillion in US economic benefits since civilian use began in the 1980s; primary beneficiaries (technology spillovers, national security) are diffuse; the welfare effect is indirect. Sources: 1142, 1143.
 
 ### P71 · Reinforce War Powers Act
 *Require full congressional approval for any military conflict; annual re-authorization of active conflicts.*
 
-**Vehicle:** Executive (Congressional resolution) · **Phase I** · **Score 7.3** (GP 4 / UT 3 / B 4) · ● **Build**
+**Vehicle:** Executive (Congressional resolution) · **Phase I** · **Case strength 5.5 · Mixed** (E 3 / T 2 / L 3) · **Agenda fit 7 · Solid** (R 3 / W 4) · ● **Build**
 
-**Global Precedent.** UK Parliament Vote on Iraq (2003); Germany Bundeswehr Parlamentsbeteiligungsgesetz (2005) requires Bundestag approval for foreign deployments; Netherlands, Denmark, Finland have comparable parliamentary authorization requirements; Watson Institute: $8T+ post-9/11 operations, none with formal declarations of war. Sources: 156.
+**Evidence.** UK Parliament Vote on Iraq (2003); Germany Bundeswehr Parlamentsbeteiligungsgesetz (2005) requires Bundestag approval for foreign deployments; Netherlands, Denmark, Finland have comparable parliamentary authorization requirements; Watson Institute: $8T+ post-9/11 operations, none with formal declarations of war. Sources: 156.
 
-**US Transition.** Congressional resolution within Article I authority; Chadha (1983) invalidated legislative veto mechanism; appropriations-conditional authorization is most constitutionally durable path; bipartisan executive resistance consistent across administrations since 1973 is the primary UT barrier. Sources: 157.
+**Path from here.** Congressional resolution within Article I authority; Chadha (1983) invalidated legislative veto mechanism; appropriations-conditional authorization is most constitutionally durable path; bipartisan executive resistance consistent across administrations since 1973 is the primary barrier on the path. Sources: 157.
 
-**Societal Benefit.** $8T+ spent on unauthorized military engagements with documented humanitarian consequences; military service falls disproportionately on lower-income Americans — accountability for deployment is a distributionally progressive reform; WPR 48-year non-enforcement track record is itself the evidence for legislative reform. Sources: 156, 157.
+**Reach and who gains.** $8T+ spent on unauthorized military engagements with documented humanitarian consequences; military service falls disproportionately on lower-income Americans — accountability for deployment is a distributionally progressive reform; WPR 48-year non-enforcement track record is itself the evidence for legislative reform. Sources: 156, 157.
 
 **Recent sources.** 685.
 
 ### P72 · Pentagon Budget Audit Accountability
 *Consequences for repeated failed audits that discourage waste without gutting military readiness.*
 
-**Vehicle:** Executive (NDAA + IG directive) · **Phase I** · **Score 6.7** (GP 3 / UT 3 / B 4) · ● **Build**
+**Vehicle:** Executive (NDAA + IG directive) · **Phase I** · **Case strength 6.5 · Mixed** (E 2 / T 4 / L 5) · **Agenda fit 5 · Weak** (R 2 / W 3) · ● **Build**
 
-**Global Precedent.** UK MOD, German Bundeswehr, French DGA complete annual audits; US DoD is the only major agency of any Tier 1 government to fail annual audits for seven consecutive years (FY2018–FY2024 all disclaimers of opinion, per GAO-25-107427); no direct model for consequences-for-failure because no peer faces this situation. Sources: 158, 283.
+**Evidence.** UK MOD, German Bundeswehr, French DGA complete annual audits; US DoD is the only major defense agency among these peers to fail annual audits for seven consecutive years (FY2018–FY2024 all disclaimers of opinion, per GAO-25-107427); no direct model for consequences-for-failure because no peer faces this situation. Sources: 158, 283.
 
-**US Transition.** NDAA provisions establishing IG directives and audit performance requirements achievable through regular authorization; GAO-25-107427 (Sept 2025): 28 material weaknesses persist DoD-wide; Financial Management Systems Modernization remediation slipped from FY2028 to FY2031; statutory mandate: clean audit by December 31, 2028 — trajectory not currently on track. Sources: 158, 283.
+**Path from here.** NDAA provisions establishing IG directives and audit performance requirements achievable through regular authorization; GAO-25-107427 (Sept 2025): 28 material weaknesses persist DoD-wide; Financial Management Systems Modernization remediation slipped from FY2028 to FY2031; statutory mandate: clean audit by December 31, 2028 — trajectory not currently on track. Sources: 158, 283.
 
-**Societal Benefit.** DoD IG (2023): the Department received a disclaimer of opinion on its FY2023 financial statements, with 28 material weaknesses; consequences-for-failure framework creates incentives for system modernization; fiscal waste captured is directly available for either enhanced defense capacity or domestic investment. Sources: 158, 283.
+**Reach and who gains.** DoD IG (2023): the Department received a disclaimer of opinion on its FY2023 financial statements, with 28 material weaknesses; consequences-for-failure framework creates incentives for system modernization; fiscal waste captured is directly available for either enhanced defense capacity or domestic investment. Sources: 158, 283.
 
 ### P73 · Reduce Military Contractor Dependence
 *Directly hire civilians into non-combat roles; eliminate contractor middlemen inflating defense costs.*
 
-**Vehicle:** Executive (DoD procurement reform) · **Phase I** · **Score 7.3** (GP 4 / UT 3 / B 4) · ● **Build**
+**Vehicle:** Executive (DoD procurement reform) · **Phase I** · **Case strength 7.0 · Solid** (E 3 / T 3 / L 5) · **Agenda fit 5 · Weak** (R 2 / W 3) · ● **Build**
 
-**Global Precedent.** UK MOD, German Bundeswehr, French Armée all maintain significantly higher ratios of direct government employment to contractors for non-combat functions; POGO (2011) found that contractors billed about 1.83 times the cost of federal employees doing comparable work; Quincy/Brown: contractors received 54% of $4.4T Pentagon budget 2020–2024. Sources: 148, 149, 961.
+**Evidence.** UK MOD, German Bundeswehr, French Armée all maintain significantly higher ratios of direct government employment to contractors for non-combat functions; POGO (2011) found that contractors billed about 1.83 times the cost of federal employees doing comparable work; Quincy/Brown: contractors received 54% of $4.4T Pentagon budget 2020–2024. Sources: 148, 149, 961.
 
-**US Transition.** DoD procurement reform within executive authority for most contracting and employment decisions; major LOGCAP framework changes require NDAA action; defense contractor industry lobby (Lockheed, Raytheon, General Dynamics, KBR) significant; 3–5 year transition timeline for structured conversion programs. Sources: 148, 149.
+**Path from here.** DoD procurement reform within executive authority for most contracting and employment decisions; major LOGCAP framework changes require NDAA action; defense contractor industry lobby (Lockheed, Raytheon, General Dynamics, KBR) significant; 3–5 year transition timeline for structured conversion programs. Sources: 148, 149.
 
-**Societal Benefit.** Commission on Wartime Contracting (2011): $31–60B lost to contractor fraud and waste in Iraq and Afghanistan alone; a contractor premium of that size (POGO, 2011) represents recoverable fiscal waste; direct government employment provides better benefits and career paths for equivalent roles. Sources: 148, 149, 961.
+**Reach and who gains.** Commission on Wartime Contracting (2011): $31–60B lost to contractor fraud and waste in Iraq and Afghanistan alone; a contractor premium of that size (POGO, 2011) represents recoverable fiscal waste; direct government employment provides better benefits and career paths for equivalent roles. Sources: 148, 149, 961.
 
 ### P74 · Strategic Military Workforce Pivot to Infrastructure
 *National Infrastructure Corps offering voluntary transition pathways for separating military personnel into energy-grid, transportation, and water-infrastructure work.*
 
-**Vehicle:** Bill 4 FSW Act, Title VI · **Phase II** · **Score 6.7** (GP 3 / UT 3 / B 4) · ● **Build**
+**Vehicle:** Bill 4 FSW Act, Title VI · **Phase II** · **Case strength 5.0 · Weak** (E 2 / T 3 / L 3) · **Agenda fit 7 · Solid** (R 3 / W 4) · ● **Build**
 
-**Global Precedent.** ASCE Infrastructure Report Card (2025): C grade, $3.7T investment gap; AmeriCorps (from 20,000 members in 1994 to about 200,000 participants by 2023) demonstrates federal corps scaling; ACC (launched Sept 2023): claimed 15,000 members by Sept 2024 but mostly relabeled existing positions; Associated Builders and Contractors: the industry needed more than 500,000 additional workers in 2024. Sources: 146, 147, 285, 954, 1034.
+**Evidence.** ASCE Infrastructure Report Card (2025): C grade, $3.7T investment gap; AmeriCorps (from 20,000 members in 1994 to about 200,000 participants by 2023) demonstrates federal corps scaling; ACC (launched Sept 2023): claimed 15,000 members by Sept 2024 but mostly relabeled existing positions; Associated Builders and Contractors: the industry needed more than 500,000 additional workers in 2024. Registered apprenticeship, the training model a corps would use, raised participants' earnings in a ten-State evaluation (about $6,600 a year by the sixth year; Mathematica for the Labor Department, 2012), but GAO found that the services do not consistently collect or analyze data on SkillBridge, the military's existing transition program (2024). Sources: 146, 147, 285, 954, 1034, 1039, 1244.
 
-**US Transition.** Bill 4/FSW provides National Infrastructure Corps provisions; ASCE's 2025 Report Card puts the infrastructure investment gap at $3.7T over 2024–2033; the ACC's wind-down in January 2025 and the revocation of its underlying executive order (EO 14008) on January 20, 2025 demonstrate rapid reversal risk for executive-only programs — statutory protection through Bill 4/FSW is essential; veteran transition pipeline requires 3–5 year ramp. Sources: 147, 285, 954, 1027, 1034.
+**Path from here.** Bill 4/FSW provides National Infrastructure Corps provisions; ASCE's 2025 Report Card puts the infrastructure investment gap at $3.7T over 2024–2033; the ACC's wind-down in January 2025 and the revocation of its underlying executive order (EO 14008) on January 20, 2025 demonstrate rapid reversal risk for executive-only programs — statutory protection through Bill 4/FSW is essential; veteran transition pipeline requires 3–5 year ramp. Sources: 147, 285, 954, 1027, 1034.
 
-**Societal Benefit.** ASCE: inadequate infrastructure costs each household about $2,700 a year, and keeping current federal investment levels would cut that to about $2,000; veteran employment in infrastructure trades addresses both workforce gap (more than 500,000) and veteran underemployment; distributional impact progressive — infrastructure jobs concentrated in areas with displaced industrial workforces. Sources: 146, 147.
+**Reach and who gains.** ASCE: inadequate infrastructure costs each household about $2,700 a year, and keeping current federal investment levels would cut that to about $2,000; veteran employment in infrastructure trades addresses both workforce gap (more than 500,000) and veteran underemployment; distributional impact progressive — infrastructure jobs concentrated in areas with displaced industrial workforces. Sources: 146, 147.
 
 ### P75 · Multilateral Peacekeeping Coalition
 *Work with allied nations to form a standing peacekeeping force; reduce burden of unilateral US military deployments.*
 
-**Vehicle:** Executive (State Department) · **Phase II** · **Score 7.3** (GP 4 / UT 3 / B 4) · ● **Build**
+**Vehicle:** Executive (State Department) · **Phase II** · **Case strength 7.0 · Solid** (E 3 / T 3 / L 5) · **Agenda fit 5 · Weak** (R 2 / W 3) · ● **Build**
 
-**Global Precedent.** NATO collective defense framework, UN peacekeeping system, EU Common Security and Defence Policy (CSDP) all represent documented allied peacekeeping burden-sharing models; US participation in UN peacekeeping under assessed rate frameworks is established practice. Sources: 284.
+**Evidence.** NATO collective defense framework, UN peacekeeping system, EU Common Security and Defence Policy (CSDP) all represent documented allied peacekeeping burden-sharing models; US participation in UN peacekeeping under assessed rate frameworks is established practice. Sources: 284.
 
-**US Transition.** State Department executive authority for bilateral/multilateral coalition-building; UN peacekeeping budget declining ($6.1B FY2023–24 → $5.4B FY2025–26); US peacekeeping arrears reached $2.95B by Sept. 30, 2026, because of the statutory 25% cap, the mismatch between US and UN fiscal years, and other funding decisions; multilateral coalition building is a 5–10 year diplomatic effort; China now second largest assessed contributor at 23.785%. Sources: 284, 1047.
+**Path from here.** State Department executive authority for bilateral/multilateral coalition-building; UN peacekeeping budget declining ($6.1B FY2023–24 → $5.4B FY2025–26); US peacekeeping arrears reached $2.95B by Sept. 30, 2026, because of the statutory 25% cap, the mismatch between US and UN fiscal years, and other funding decisions; multilateral coalition building is a 5–10 year diplomatic effort; China now second largest assessed contributor at 23.785%. Sources: 284, 1047.
 
-**Societal Benefit.** Multilateral peacekeeping reduces unilateral US burden for global stability operations; documented reduction in US casualties and equipment wear in shared deployments vs. unilateral; allied cooperation builds interoperability that increases collective security value; US peacekeeping arrears ($2.95B in September 2026) are a documented constraint on influence in peacekeeping governance. Sources: 284, 1047.
+**Reach and who gains.** Multilateral peacekeeping reduces unilateral US burden for global stability operations; documented reduction in US casualties and equipment wear in shared deployments vs. unilateral; allied cooperation builds interoperability that increases collective security value; US peacekeeping arrears ($2.95B in September 2026) are a documented constraint on influence in peacekeeping governance. Sources: 284, 1047.
 
 -----
 
@@ -1582,135 +1581,135 @@ A plan that asks to be held accountable should say in advance what success looks
 ### P63 · Shoreline & Fishery Protection
 *Protected shorelines and sustainable fisheries management; marine protection, aquaculture, and the seafloor-mining moratorium are set in P78.*
 
-**Vehicle:** Executive (NOAA/EPA rulemaking) · **Phase I** · **Score 7.3** (GP 4 / UT 3 / B 4) · ● **Build**
+**Vehicle:** Executive (NOAA/EPA rulemaking) · **Phase I** · **Case strength 9.0 · Strong** (E 5 / T 4 / L 4) · **Agenda fit 6 · Mixed** (R 3 / W 3) · ● **Build**
 
-**Global Precedent.** New Zealand adopted individual transferable quotas in 1986, more comprehensively than any other country; under the EU Common Fisheries Policy the share of overexploited North-East Atlantic stocks fell from about 67% (2003–2008) to 20% in 2023, though biomass has not recovered as expected; Australia's Great Barrier Reef zoning protects about one third of the Reef from fishing; no-take marine reserves show higher biomass, density, species richness, and organism size within their boundaries. Sources: 1124, 1125, 1126, 1127.
+**Evidence.** New Zealand adopted individual transferable quotas in 1986, more comprehensively than any other country; under the EU Common Fisheries Policy the share of overexploited North-East Atlantic stocks fell from about 67% (2003–2008) to 20% in 2023, though biomass has not recovered as expected; Australia's Great Barrier Reef zoning protects about one third of the Reef from fishing; no-take marine reserves show higher biomass, density, species richness, and organism size within their boundaries. Sources: 1124, 1125, 1126, 1127.
 
-**US Transition.** NOAA Status of Stocks (2023): ~2 stock rebuilds/yr since 2000; rebuilding plans typically exceed 10 years for depleted stocks; no NOAA implementation trajectory evidence for reaching 60–90% population within 10 years; ecological recovery timeline is the binding UT constraint. Sources: 163.
+**Path from here.** NOAA Status of Stocks (2023): ~2 stock rebuilds/yr since 2000; rebuilding plans typically exceed 10 years for depleted stocks; no NOAA implementation trajectory evidence for reaching 60–90% population within 10 years; the ecological recovery timeline is the binding constraint. Sources: 163.
 
-**Societal Benefit.** BEA: the marine economy added $511B to US GDP in 2023; NOAA (2024): 23 stocks subject to overfishing and 42 overfished; shoreline ecosystem services (storm surge mitigation, carbon sequestration, wildlife habitat) have documented monetized value; coastal fishing communities bear concentrated economic harm from stock depletion. Sources: 163, 953.
+**Reach and who gains.** BEA: the marine economy added $511B to US GDP in 2023; NOAA (2024): 23 stocks subject to overfishing and 42 overfished; shoreline ecosystem services (storm surge mitigation, carbon sequestration, wildlife habitat) have documented monetized value; coastal fishing communities bear concentrated economic harm from stock depletion. Sources: 163, 953.
 
 **Design note.** Owns shorelines and fisheries management; P78 owns marine protection, aquaculture, and the seafloor-mining moratorium.
 
 ### P76 · Water Rights & Foreign Ownership Ban
 *National water ownership laws; prohibit foreign investment in domestic water and groundwater rights.*
 
-**Vehicle:** Bill 8 HCI Act, Title I · **Phase I** · **Score 8.0** (GP 4 / UT 3 / B 5) · ● **Build**
+**Vehicle:** Bill 8 HCI Act, Title I · **Phase I** · **Case strength 5.0 · Weak** (E 2 / T 3 / L 3) · **Agenda fit 5 · Weak** (R 2 / W 3) · ● **Build**
 
-**Global Precedent.** Australia FIRB evaluates all significant foreign water rights acquisitions; EU Water Framework Directive establishes water as public good; Chile Constitutional debate (2022) centered on water rights reallocation; USDA: nearly 46 million acres of US agricultural land under foreign ownership in 2024, up from about 40 million in 2021 (GAO, 2024). Sources: 160.
+**Evidence.** Australia FIRB evaluates all significant foreign water rights acquisitions; EU Water Framework Directive establishes water as public good; Chile Constitutional debate (2022) centered on water rights reallocation; USDA: nearly 46 million acres of US agricultural land under foreign ownership in 2024, up from about 40 million in 2021 (GAO, 2024). Sources: 160.
 
-**US Transition.** CFIUS authority exists for national security review of water-adjacent agricultural land; primary gap is state-level framework consistency and national ownership registry; Bill 8/HCI provides federal model legislation; 60-vote threshold for statutory registry; water rights law is primarily state-administered requiring model legislation adoption pathway. Sources: 160.
+**Path from here.** CFIUS authority exists for national security review of water-adjacent agricultural land; primary gap is state-level framework consistency and national ownership registry; Bill 8/HCI provides federal model legislation; 60-vote threshold for statutory registry; water rights law is primarily state-administered requiring model legislation adoption pathway. A narrower measure has a bipartisan record: the Senate voted 91–7 in 2023 to bar China, Russia, North Korea and Iran from buying U.S. farmland (an amendment by Sens. Rounds and Tester to the 2024 defense bill), and the Eleventh Circuit let Florida's 2023 law restricting land purchases by people domiciled in such countries be enforced (Shen v. Commissioner, 2025). Sources: 160, 1247, 1248.
 
-**Societal Benefit.** Water access is foundational to agricultural production, municipal supply, and regional economic viability; water is a non-reproducible resource in water-scarce regions; foreign acquisition permanently reduces US strategic flexibility; GAO: foreign ownership of agricultural land up 66% in a decade; distributional impact universal — water security is foundational physical welfare. Sources: 160.
+**Reach and who gains.** Water access is foundational to agricultural production, municipal supply, and regional economic viability; water is a non-reproducible resource in water-scarce regions; foreign acquisition permanently reduces US strategic flexibility; GAO: foreign ownership of agricultural land up 66% in a decade; distributional impact universal — water security is foundational physical welfare. Sources: 160.
 
 ### P77 · Domestic Food Security Reserve
 *A national reserve of staple foods and public procurement that steadies domestic supply in shortages, in place of export minimums.*
 
-**Vehicle:** Executive (USDA, Commodity Credit Corporation) · **Phase I** · **Score 7.3** (GP 4 / UT 3 / B 4) · ● **Build**
+**Vehicle:** Executive (USDA, Commodity Credit Corporation) · **Phase I** · **Case strength 7.5 · Solid** (E 3 / T 4 / L 5) · **Agenda fit 7 · Solid** (R 3 / W 4) · ● **Build**
 
-**Global Precedent.** Public food stockholding is common among comparable economies: Japan treats 1 million tons as the appropriate level for its rice reserve, and Switzerland requires compulsory stocks of staples such as rice, sugar, edible oils, and bread cereals; the WTO Agreement on Agriculture exempts food-security stockholding from support limits when stocks are bought and sold at market prices, unlike standing export minimums; Global Precedent is scored 4 on that basis. Sources: 1144, 1145, 1146.
+**Evidence.** Public food stockholding is common among comparable economies: Japan treats 1 million tons as the appropriate level for its rice reserve, and Switzerland requires compulsory stocks of staples such as rice, sugar, edible oils, and bread cereals; the WTO Agreement on Agriculture exempts food-security stockholding from support limits when stocks are bought and sold at market prices, unlike standing export minimums. After Japan released stockpiled rice in 2025, the average supermarket price of a 5 kg bag fell from ¥4,285 in mid-May to ¥3,672 by late June, about 14%, though prices rose again to a peak of ¥4,416 in January 2026; the data show timing, not cause. Sources: 1144, 1145, 1146, 1269.
 
-**US Transition.** The Commodity Credit Corporation already buys, owns, sells, and donates commodities, with $30 billion in borrowing authority, and Section 32, funded by 30% of the prior year's customs receipts, supports purchases; USDA programs remain exposed to executive reversal, as the 2025 REAP freeze showed; size and cost depend on the reserve's target and are not yet scored. Sources: 279, 1147, 1148.
+**Path from here.** The Commodity Credit Corporation already buys, owns, sells, and donates commodities, with $30 billion in borrowing authority, and Section 32, funded by 30% of the prior year's customs receipts, supports purchases; USDA programs remain exposed to executive reversal, as the 2025 REAP freeze showed; size and cost depend on the reserve's target and are not yet scored. Sources: 279, 1147, 1148.
 
-**Societal Benefit.** USDA ERS (2024): 13.5% of US households (18M) experienced food insecurity in 2023, though the US is the world's largest agricultural trading nation after the EU taken as a bloc; food price stabilization is strongly progressive, since the lowest-income fifth of households spends 33% of before-tax income on food against 6.4% for the highest. Sources: 63, 1149, 1150.
+**Reach and who gains.** USDA ERS (2024): 13.5% of US households (18M) experienced food insecurity in 2023, though the US is the world's largest agricultural trading nation after the EU taken as a bloc; food price stabilization is strongly progressive, since the lowest-income fifth of households spends 33% of before-tax income on food against 6.4% for the highest. Sources: 63, 1149, 1150.
 
 ### P78 · Protect Marine Life & Expand Aquaculture
 *Invest in sustainable aquaculture and marine protection; ban seafloor mining until environmental studies complete.*
 
-**Vehicle:** Executive (NOAA rulemaking) · **Phase I** · **Score 7.3** (GP 4 / UT 2 / B 5) · ● **Build**
+**Vehicle:** Executive (NOAA rulemaking) · **Phase I** · **Case strength 6.5 · Mixed** (E 3 / T 3 / L 4) · **Agenda fit 6 · Mixed** (R 3 / W 3) · ● **Build**
 
-**Global Precedent.** Norway is global leader in sustainable salmon aquaculture (government investment, research partnerships, regulatory frameworks); Australia GBRMPA integrated marine protection model; Japan and South Korea government-supported aquaculture scaling; BEA: the marine economy added $511B to US GDP in 2023. Sources: 162, 953.
+**Evidence.** Norway is global leader in sustainable salmon aquaculture (government investment, research partnerships, regulatory frameworks); Australia GBRMPA integrated marine protection model; Japan and South Korea government-supported aquaculture scaling; BEA: the marine economy added $511B to US GDP in 2023. Sources: 162, 953.
 
-**US Transition.** NOAA rulemaking under Magnuson-Stevens is not a secure vehicle: the Fifth Circuit held in 2020 that the Act "neither says nor suggests" that the agency may regulate aquaculture, so a production mandate needs statutory authority; NOAA Aquaculture Strategic Plan 2023–2028 contains NO quantitative production target, and the 50% growth target of its 2016–2020 predecessor was not carried forward; the US ranks 17th–18th globally in aquaculture production; seafloor mining moratorium is reversible without statutory protection. Sources: 278, 1151, 1152.
+**Path from here.** NOAA rulemaking under Magnuson-Stevens is not a secure vehicle: the Fifth Circuit held in 2020 that the Act "neither says nor suggests" that the agency may regulate aquaculture, so a production mandate needs statutory authority; NOAA Aquaculture Strategic Plan 2023–2028 contains NO quantitative production target, and the 50% growth target of its 2016–2020 predecessor was not carried forward; the US ranks 17th–18th globally in aquaculture production; seafloor mining moratorium is reversible without statutory protection. Sources: 278, 1151, 1152.
 
-**Societal Benefit.** Aquaculture now accounts for 57% of seafood for human consumption globally (FAO); marine protection provides ecosystem services (storm surge mitigation, carbon sequestration); coastal fishing communities bear concentrated economic harm from stock depletion; benefit is high, though NOAA's demonstrated implementation gap adds uncertainty to the trajectory. Sources: 162, 163.
+**Reach and who gains.** Aquaculture now accounts for 57% of seafood for human consumption globally (FAO); marine protection provides ecosystem services (storm surge mitigation, carbon sequestration); coastal fishing communities bear concentrated economic harm from stock depletion; benefit is high, though NOAA's demonstrated implementation gap adds uncertainty to the trajectory. Sources: 162, 163.
 
 **Design note.** Owns marine protection, aquaculture, and the seafloor-mining moratorium; shorelines and fisheries management sit in P63.
 
 ### P79 · Subsidize Agricultural Electrification
 *Federal subsidies for farm electrification; tax incentives for transitioning agricultural equipment and processing away from fossil fuels.*
 
-**Vehicle:** Executive (USDA/DOE grants) · **Phase I** · **Score 7.3** (GP 4 / UT 3 / B 4) · ● **Build**
+**Vehicle:** Executive (USDA/DOE grants) · **Phase I** · **Case strength 6.0 · Mixed** (E 2 / T 3 / L 5) · **Agenda fit 5 · Weak** (R 2 / W 3) · ● **Build**
 
-**Global Precedent.** The EU Common Agricultural Policy requires 40% of its budget to be climate-relevant and at least 25% of direct payments to go to eco-schemes; Germany funds investments that raise energy efficiency or cut CO2 emissions in farming; USDA REAP (a Farm Bill program expanded by the 2022 IRA) provides the US framework. Sources: 279, 1153, 1154.
+**Evidence.** The EU Common Agricultural Policy requires 40% of its budget to be climate-relevant and at least 25% of direct payments to go to eco-schemes; Germany funds investments that raise energy efficiency or cut CO2 emissions in farming; USDA REAP (a Farm Bill program expanded by the 2022 IRA) provides the US framework. Sources: 279, 1153, 1154.
 
-**US Transition.** USDA/DOE grant authority provides implementation vehicle; REAP freeze (2025) demonstrates statutory protection needed for durability; farm equipment replacement cycle (10–15 years per machine) limits electrification pace regardless of subsidy availability; rural EV charging infrastructure is nascent; 5–10 year meaningful fleet transition. Sources: 279.
+**Path from here.** USDA/DOE grant authority provides implementation vehicle; REAP freeze (2025) demonstrates statutory protection needed for durability; farm equipment replacement cycle (10–15 years per machine) limits electrification pace regardless of subsidy availability; rural EV charging infrastructure is nascent; 5–10 year meaningful fleet transition. Sources: 279.
 
-**Societal Benefit.** Diesel exhaust from farm and construction equipment carries real health costs: EPA projected its 2004 nonroad diesel standards would prevent 12,000 premature deaths and more than 8,900 hospitalizations a year once fully in effect; distributional benefit most progressive for family farms (less access to capital for equipment transitions). Sources: 1155.
+**Reach and who gains.** Diesel exhaust from farm and construction equipment carries real health costs: EPA projected its 2004 nonroad diesel standards would prevent 12,000 premature deaths and more than 8,900 hospitalizations a year once fully in effect; distributional benefit most progressive for family farms (less access to capital for equipment transitions). Sources: 1155.
 
 ### P80 · Address Farm Labor Abuses
 *Enforce laws against underage and undocumented labor on farms; strengthen worker protections.*
 
-**Vehicle:** Executive (DOL enforcement) · **Phase I** · **Score 7.3** (GP 4 / UT 3 / B 4) · ● **Build**
+**Vehicle:** Executive (DOL enforcement) · **Phase I** · **Case strength 7.5 · Solid** (E 3 / T 4 / L 5) · **Agenda fit 8 · Strong** (R 3 / W 5) · ● **Build**
 
-**Global Precedent.** EU Seasonal Workers Directive (2014) and member-state enforcement; Canada SAWP with federal oversight; Australia Fair Work Act agricultural coverage — all provide documented frameworks with enforcement outcomes; US FLSA and MSPA (1983) provide statutory authority — gap is enforcement capacity. Sources: 169.
+**Evidence.** EU Seasonal Workers Directive (2014) and member-state enforcement; Canada SAWP with federal oversight; Australia Fair Work Act agricultural coverage — all provide documented frameworks with enforcement outcomes; US FLSA and MSPA (1983) provide statutory authority — gap is enforcement capacity; and enforcement deters: when OSHA publicized a facility's violations, other facilities substantially improved their compliance and had fewer injuries (Johnson, American Economic Review, 2020). Sources: 169, 1206.
 
-**US Transition.** DOL Wage and Hour Division (WHD) enforcement capacity expansion within executive authority; WHD inspector staffing at historically low levels relative to regulated workforce; H-2A agricultural guest worker program creates parallel channel complicating enforcement; 1–3 year timeline for meaningfully expanded agricultural enforcement presence. Sources: 169.
+**Path from here.** DOL Wage and Hour Division (WHD) enforcement capacity expansion within executive authority; WHD inspector staffing at historically low levels relative to regulated workforce; H-2A agricultural guest worker program creates parallel channel complicating enforcement; 1–3 year timeline for meaningfully expanded agricultural enforcement presence. Sources: 169.
 
-**Societal Benefit.** ~2.4M agricultural workers including ~70% undocumented status (least able to report violations); EPI (2022): federal wage-and-hour investigations of farms fell to a record low; documented physical risks (heat illness, pesticide exposure, housing deficiency); enforcement directly transfers income from violating employers to workers — strongly progressive distributional impact. Sources: 169.
+**Reach and who gains.** ~2.4M agricultural workers including ~70% undocumented status (least able to report violations); EPI (2022): federal wage-and-hour investigations of farms fell to a record low; documented physical risks (heat illness, pesticide exposure, housing deficiency); enforcement directly transfers income from violating employers to workers — strongly progressive distributional impact. Sources: 169.
 
 ### P81 · Break Up Agricultural Monopolies
 *Apply antitrust law to equipment monopolies; prevent market capture in agriculture.*
 
-**Vehicle:** Bill 3A ACFM Act Part A, Title V · **Phase I** · **Score 7.3** (GP 4 / UT 3 / B 4) · ● **Build**
+**Vehicle:** Bill 3A ACFM Act Part A, Title V · **Phase I** · **Case strength 5.5 · Mixed** (E 2 / T 3 / L 4) · **Agenda fit 7 · Solid** (R 3 / W 4) · ● **Build**
 
-**Global Precedent.** EU approval of Bayer-Monsanto (2018) came only after divestitures to BASF; Packers and Stockyards Act authority for DOJ/USDA enforcement; DOJ sued Agri Stats in 2023 over information exchanges among meat processors, and USDA finalized a Packers and Stockyards Act rule on inclusive competition and market integrity in 2024 (still in effect, with rescission under consideration in 2026); USDA's Economic Research Service finds concentration rose sharply over four decades in many seed, livestock, and food retail markets. Sources: 66, 1021, 1156, 1157, 1158.
+**Evidence.** EU approval of Bayer-Monsanto (2018) came only after divestitures to BASF; Packers and Stockyards Act authority for DOJ/USDA enforcement; DOJ sued Agri Stats in 2023 over information exchanges among meat processors, and USDA finalized a Packers and Stockyards Act rule on inclusive competition and market integrity in 2024 (still in effect, with rescission under consideration in 2026); USDA's Economic Research Service finds concentration rose sharply over four decades in many seed, livestock, and food retail markets. Sources: 66, 1021, 1156, 1157, 1158.
 
-**US Transition.** Bill 3/ACFM applies repeat-violator criminal liability to agricultural sector; Packers and Stockyards Act enforcement within executive priority directive; agribusiness spent $177 million on federal lobbying in 2023, more than the oil and gas or defense sectors; multi-year enforcement timeline for structural market change. Sources: 66, 1159.
+**Path from here.** Bill 3/ACFM applies repeat-violator criminal liability to agricultural sector; Packers and Stockyards Act enforcement within executive priority directive; agribusiness spent $177 million on federal lobbying in 2023, more than the oil and gas or defense sectors; multi-year enforcement timeline for structural market change. In July 2026 the FTC and its co-plaintiff States settled their repair case against Deere: for ten years it must give farmers and independent repair shops the same repair tools and software as its dealers. Sources: 66, 1159, 1272.
 
-**Societal Benefit.** Agricultural consolidation imposes welfare costs on both sides: farmers face monopsony (fewer buyers, lower prices), consumers face oligopoly (fewer sellers, higher food costs); AAI documents that a few multinational meatpackers dominate livestock buying and that their own purchases set the base price for contract sales; distributional impact progressive — family farmers and lower-income food consumers bear highest burden. Sources: 66.
+**Reach and who gains.** Agricultural consolidation imposes welfare costs on both sides: farmers face monopsony (fewer buyers, lower prices), consumers face oligopoly (fewer sellers, higher food costs); AAI documents that a few multinational meatpackers dominate livestock buying and that their own purchases set the base price for contract sales; distributional impact progressive — family farmers and lower-income food consumers bear highest burden. Sources: 66.
 
 ### P82 · National Climate Preparedness Corps
 *Consolidate FEMA and EPA preparedness functions under a unified climate-response mandate — environmental monitoring, disaster mitigation, and response.*
 
-**Vehicle:** Bill 2 IIC Act, Title VI · **Phase I** · **Score 7.3** (GP 3 / UT 3 / B 5) · ● **Build**
+**Vehicle:** Bill 2 IIC Act, Title VI · **Phase I** · **Case strength 7.0 · Solid** (E 3 / T 3 / L 5) · **Agenda fit 8 · Strong** (R 4 / W 4) · ● **Build**
 
-**Global Precedent.** Germany's Federal Agency for Technical Relief (THW, about 80,000 volunteers), Japan's National Disaster Management Agency (launched November 2026 and headed by the Prime Minister), the Netherlands' Delta Programme for proactive climate infrastructure hardening, required annually by law since 2012, and the EU Civil Protection Mechanism (2001) each cover part of the mandate; but integrated proactive-reactive climate response under unified mandate is novel design. Sources: 1160, 1161, 1162, 1163.
+**Evidence.** Germany's Federal Agency for Technical Relief (THW, about 80,000 volunteers), Japan's National Disaster Management Agency (launched November 2026 and headed by the Prime Minister), the Netherlands' Delta Programme for proactive climate infrastructure hardening, required annually by law since 2012, and the EU Civil Protection Mechanism (2001) each cover part of the mandate; but integrated proactive-reactive climate response under unified mandate is novel design. Sources: 1160, 1161, 1162, 1163.
 
-**US Transition.** A statutory preparedness mandate aligned with the FEMA Review Council's May 2026 direction, a statutory pre-disaster mitigation fund (FEMA cancelled its BRIC program in April 2025 and reopened it in March 2026 under a court order), and a preparedness corps component built on AmeriCorps and state corps. Sources: 1057, 1067.
+**Path from here.** A statutory preparedness mandate aligned with the FEMA Review Council's May 2026 direction, a statutory pre-disaster mitigation fund (FEMA cancelled its BRIC program in April 2025 and reopened it in March 2026 under a court order), and a preparedness corps component built on AmeriCorps and state corps. Sources: 1057, 1067.
 
-**Societal Benefit.** NOAA documents weather/climate disasters ($1B+ damage) increased from 7.9/yr (1980–2022 avg) to 17.8/yr (2018–2022); climate welfare burden falls disproportionately on lower-income communities with less adaptive capacity; proactive preparedness (environmental monitoring, infrastructure hardening, coordinated response) reduces both frequency and severity of welfare harm; population affected is universal. Sources: 1035.
+**Reach and who gains.** NOAA documents weather/climate disasters ($1B+ damage) increased from 7.9/yr (1980–2022 avg) to 17.8/yr (2018–2022); climate welfare burden falls disproportionately on lower-income communities with less adaptive capacity; proactive preparedness (environmental monitoring, infrastructure hardening, coordinated response) reduces both frequency and severity of welfare harm; population affected is universal. Sources: 1035.
 
 **Design note.** One accountable official, the FEMA Administrator, runs the mitigation fund and the preparedness standards and reports to Congress each year (IIC Act, Sec. 601).
 
 ### P84 · FDA Split & Reform
 *Give food safety and drug regulation the separate focus each needs — through separate leadership and budgets, separate agencies within HHS, or full statutory separation, chosen on the findings of an independent study; benchmark food-additive and contaminant review to EU standards.*
 
-**Vehicle:** Executive study (E-9), then legislation — the Task Force compares the three options and reviews legal authority; separate agencies or full separation require a statute · **Phase II** · **Score 8.0** (GP 5 / UT 3 / B 4) · ● **Build**
+**Vehicle:** Executive study (E-9), then legislation — the Task Force compares the three options and reviews legal authority; separate agencies or full separation require a statute · **Phase II** · **Case strength 6.5 · Mixed** (E 3 / T 3 / L 4) · **Agenda fit 6 · Mixed** (R 3 / W 3) · ● **Build**
 
-**Global Precedent.** EFSA (EU Food Safety Authority) separated from EMA (European Medicines Agency) since 2002; Health Canada operates separate Drug and Food Directorates; UK MHRA/FSA separation; separation of food safety from drug regulation is the international standard — US FDA's combined structure is the outlier. Sources: 292.
+**Evidence.** EFSA (EU Food Safety Authority) separated from EMA (European Medicines Agency) since 2002; Health Canada operates separate Drug and Food Directorates; UK MHRA/FSA separation; separation of food safety from drug regulation is the international standard — US FDA's combined structure is the outlier. Sources: 292.
 
-**US Transition.** HHS can realign leadership and budgets within existing authority, but separate agencies require legislation because executive reorganization authority lapsed in 1984; KFF historical analysis: major HHS sub-agency restructurings require 18–36 month minimum; HHS 2025 restructuring (partially enjoined in D. Rhode Island and N.D. California) demonstrates judicial challenge risk; FDA center-level changes typically take 2–3 years to operationalize. Sources: 292.
+**Path from here.** HHS can realign leadership and budgets within existing authority, but separate agencies require legislation because executive reorganization authority lapsed in 1984; KFF historical analysis: major HHS sub-agency restructurings require 18–36 month minimum; HHS 2025 restructuring (partially enjoined in D. Rhode Island and N.D. California) demonstrates judicial challenge risk; FDA center-level changes typically take 2–3 years to operationalize. Sources: 292.
 
-**Societal Benefit.** FDA food safety oversight covers 77%+ of the food supply; supplement oversight failures documented; drug approval timelines are the primary PDUFA metric — separating into dedicated agencies allows each to optimize independently; EU food and agricultural safety standards provide the baseline for the new food agency. Sources: 292.
+**Reach and who gains.** FDA food safety oversight covers 77%+ of the food supply; supplement oversight failures documented; drug approval timelines are the primary PDUFA metric — separating into dedicated agencies allows each to optimize independently; EU food and agricultural safety standards provide the baseline for the new food agency. Sources: 292.
 
 ### P85 · Data Center Water & Energy Transparency Standard
 *Mandatory disclosure, consumption caps in stressed watersheds, closed-loop requirements for new builds.*
 
-**Vehicle:** Bill 8 HCI Act, Title V · **Phase I** · **Score 6.7** (GP 3 / UT 4 / B 3) · ● **Build**
+**Vehicle:** Bill 8 HCI Act, Title V · **Phase I** · **Case strength 6.0 · Mixed** (E 2 / T 4 / L 4) · **Agenda fit 5 · Weak** (R 2 / W 3) · ● **Build**
 
-**Assessment.** UT=4 despite low GP because more than 20 states are already legislating and — per ITIF's July 2026 policy brief — industry itself increasingly wants a federal floor to escape a fragmenting 50-state patchwork. Sources: 455.
+**Assessment.** The path is easier than the evidence is strong: more than 20 states are already legislating, and — per ITIF's July 2026 policy brief — industry itself increasingly wants a federal floor to escape a fragmenting 50-state patchwork. Sources: 455.
 
 **Current status.** Designed to begin as a water-and-energy reporting standard, which has direct EU precedent (Energy Efficiency Directive reporting), rather than a usage cap. Sources: 1056.
 
 ### P86 · Water Utility Anti-Monopoly & Ratepayer Protection Act
 *Ban acquisition-cost pass-through, cap rate-of-return, mandatory public-benefit test before private acquisition, recurring municipal buy-back right.*
 
-**Vehicle:** Bill 3A ACFM Act Part A, Title XI–XII · **Phase II** · **Score 6.0** (GP 4 / UT 2 / B 3) · ● **Build**
+**Vehicle:** Bill 3A ACFM Act Part A, Title XI–XII · **Phase II** · **Case strength 5.5 · Mixed** (E 3 / T 2 / L 3) · **Agenda fit 6 · Mixed** (R 2 / W 4) · ● **Build**
 
-**Assessment.** GP=4 from the fact that most Tier 1 comparators keep water utilities public specifically to avoid this failure mode, with England's fully privatized system as a widely-cited cautionary counterexample of high bills and chronic underinvestment. UT=2 reflects real entrenched opposition — American Water alone posted $1.1B net income in 2024. Sources: 981, 982.
+**Assessment.** Most comparable democracies keep water utilities public to avoid this failure, and England's fully privatized system is a widely cited cautionary example of high bills and chronic underinvestment. Opposition is entrenched — American Water alone posted $1.1B net income in 2024. Sources: 981, 982.
 
 ### P87 · Water Infrastructure Modernization Fund
 *Accelerated lead pipe replacement + PFAS remediation, expanding existing EPA/BIL funding.*
 
-**Vehicle:** Bill 2 IIC Act, Title V · **Phase I** · **Score 8.0** (GP 3 / UT 4 / B 5) · ● **Build**
+**Vehicle:** Bill 2 IIC Act, Title V · **Phase I** · **Case strength 9.0 · Strong** (E 4 / T 5 / L 5) · **Agenda fit 8 · Strong** (R 4 / W 4) · ● **Build**
 
-**Assessment.** P87 and P86 address the same root cause from opposite ends: P87 closes the infrastructure funding gap that utilities cite to justify privatization deals, while P86 caps the profiteering mechanism directly. P87 is the stronger scorer and the more achievable of the two — it expands existing EPA and Bipartisan Infrastructure Law funding streams rather than building new authority, and B=5 reflects that it reaches the roughly 90% of Americans served by public water systems. Sources: 983.
+**Assessment.** P87 and P86 address the same root cause from opposite ends: P87 closes the infrastructure funding gap that utilities cite to justify privatization deals, while P86 caps the profiteering mechanism directly. P87 scores higher on both scores and is the more achievable of the two — it expands existing EPA and Bipartisan Infrastructure Law funding streams rather than building new authority, and it reaches the roughly 90% of Americans served by public water systems. Replacing public lead service lines in Rhode Island cut children's blood lead levels by about 13% and raised home sale prices 7–8% (Marcus, 2023). For PFAS, blood levels in Ronneby, Sweden, fell 13% to 26% a year once residents' water was cleaned, with half-lives of 2.7 to 5.3 years (Li et al., 2018). In May 2026 EPA proposed rescinding the 2024 limits for four PFAS and letting systems seek until 2031 to meet those for PFOA and PFOS; the 2024 limits stay in force unless a final rule changes them. Sources: 983, 1203, 1270, 1271.
 
 ### P88 · State Disaster Relief Trust Accounts (Pre-Allocated, Formula-Based Drawdown Act)
 *Pre-allocated state trust accounts with formula-based drawdown, removing political discretion from disaster aid.*
 
-**Vehicle:** Bill 2 IIC Act, Title VI · **Phase II** · **Score 8.0** (GP 4 / UT 3 / B 5) · ● **Build**
+**Vehicle:** Bill 2 IIC Act, Title VI · **Phase II** · **Case strength 7.5 · Solid** (E 3 / T 4 / L 5) · **Agenda fit 6 · Mixed** (R 3 / W 3) · ● **Build**
 
 **Assessment.** Disaster aid should not depend on how a state voted, and current data shows that it increasingly does. As of mid-2026, the sitting administration has approved 80% of disaster requests from Republican-led states but only about 60% from Democratic-led states; measured by 2024 electoral vote, over three-fourths of requests from states that voted for the President were approved, against less than half from states that did not. An Associated Press analysis of FEMA data back to 1989 found no other president with such a disparity. Four Northeastern states (Massachusetts, New Jersey, New York, and Rhode Island) were denied aid for a February 2026 winter storm although FEMA's own damage assessments showed all four exceeded the qualifying threshold — New Jersey's documented damage was more than four times the required minimum. Pre-allocated, formula-based trust accounts remove that discretion. Sources: 487, 488, 490, 491, 492, 1041, 1042.
 
@@ -1723,39 +1722,39 @@ A plan that asks to be held accountable should say in advance what success looks
 ### P89 · Diplomatic Restoration & Strategic Investment
 *Systematic effort to repair damaged alliances; restore US credibility; continue support for nations under active external aggression.*
 
-**Vehicle:** Executive (State) + statute (MCC/DFC/development charter) · **Phase I** · **Score 8.0** (GP 4 / UT 3 / B 5) · ● **Build**
+**Vehicle:** Executive (State) + statute (MCC/DFC/development charter) · **Phase I** · **Case strength 6.5 · Mixed** (E 2 / T 4 / L 5) · **Agenda fit 6 · Mixed** (R 3 / W 3) · ● **Build**
 
-**Global Precedent.** The United States proposed the Two Plus Four talks that settled the external terms of German unification in 1990; after U.S.–Vietnam normalization in 1995, goods trade grew from $451 million that year to $150 billion in 2024, and the two countries became comprehensive strategic partners in 2023; the JCPOA took effect in January 2016 once the IAEA confirmed Iran had completed its required steps — each a structured diplomatic restoration with measurable results; the G7 Partnership for Global Infrastructure and Investment (2022), which aims to mobilize $600 billion by 2027, offers an allied development partnership model. Sources: 1164, 1165, 1166, 1167, 1168.
+**Evidence.** The United States proposed the Two Plus Four talks that settled the external terms of German unification in 1990; after U.S.–Vietnam normalization in 1995, goods trade grew from $451 million that year to $150 billion in 2024, and the two countries became comprehensive strategic partners in 2023; the JCPOA took effect in January 2016 once the IAEA confirmed Iran had completed its required steps — each a structured diplomatic restoration with measurable results; the G7 Partnership for Global Infrastructure and Investment (2022), which aims to mobilize $600 billion by 2027, offers an allied development partnership model. Sources: 1164, 1165, 1166, 1167, 1168.
 
-**US Transition.** Alliance re-engagement within executive authority — Day 1 executable; rejoining multilateral frameworks (Paris Agreement re-accession procedurally available) is near-immediate; but substantive relationships require sustained institutional behavior over multiple years; adversarial normalization (China, Russia) requires sustained engagement not reducible to Day 1 action; 1–3 year timeline for allied repair, longer for adversarial normalization.
+**Path from here.** Alliance re-engagement within executive authority — Day 1 executable; rejoining multilateral frameworks (Paris Agreement re-accession procedurally available) is near-immediate; but substantive relationships require sustained institutional behavior over multiple years; adversarial normalization (China, Russia) requires sustained engagement not reducible to Day 1 action; 1–3 year timeline for allied repair, longer for adversarial normalization.
 
-**Societal Benefit.** US diplomatic relationships underpin multilateral frameworks governing trade, security, technology, and climate; trade conflict carries measurable costs — retaliatory tariffs cut U.S. agricultural exports by more than $27 billion in 2018–2019, about 95% of it in China; effective diplomacy is the infrastructure for the international conditions that affect American living standards and security. Sources: 1169.
+**Reach and who gains.** US diplomatic relationships underpin multilateral frameworks governing trade, security, technology, and climate; trade conflict carries measurable costs — retaliatory tariffs cut U.S. agricultural exports by more than $27 billion in 2018–2019, about 95% of it in China; effective diplomacy is the infrastructure for the international conditions that affect American living standards and security. Sources: 1169.
 
 **Current status.** USAID was absorbed into State (2025) and the Rescissions Act cut ~$7.9B in foreign aid. Rebuild development capacity through Millennium Challenge Corporation expansion and DFC reauthorization (both with conservative support), and charter a statutory development agency so restoration cannot be reversed by executive action alone. Sources: 644, 1059.
 
 ### P90 · Selective & Streamlined Immigration Policy
 *Tighter admissions criteria paired with cleaner, faster citizenship pathway. Asylum and refugee protections maintained.*
 
-**Vehicle:** Executive (DHS/DOS rulemaking) · **Phase I** · **Score 7.3** (GP 4 / UT 3 / B 4) · ● **Build**
+**Vehicle:** Executive (DHS/DOS rulemaking) · **Phase I** · **Case strength 7.5 · Solid** (E 4 / T 3 / L 4) · **Agenda fit 6 · Mixed** (R 3 / W 3) · ● **Build**
 
-**Global Precedent.** Canada's points-based Express Entry, Australia's points-tested skilled visas, and Germany's Skilled Immigration Act (in force since 2020 and expanded through 2024 with a points-based Opportunity Card) all select economic migrants on skills; in Canada and Australia, which the OECD classes as settlement countries with skills-based selection, immigrants are more likely than the native-born to hold a degree (66% vs. 50% and 60% vs. 39%), while in the US they are less likely (43% vs. 47%). Sources: 687, 1170, 1171, 1172, 1173.
+**Evidence.** Canada's points-based Express Entry, Australia's points-tested skilled visas, and Germany's Skilled Immigration Act (in force since 2020 and expanded through 2024 with a points-based Opportunity Card) all select economic migrants on skills; in Canada and Australia, which the OECD classes as settlement countries with skills-based selection, immigrants are more likely than the native-born to hold a degree (66% vs. 50% and 60% vs. 39%), while in the US they are less likely (43% vs. 47%). Sources: 687, 1170, 1171, 1172, 1173.
 
-**US Transition.** DHS and DOS have significant regulatory authority within INA statutory framework; processing efficiency improvements (digitization, adjudicator staffing, asylum court capacity) within executive authority; structural visa system reform requires 60-vote threshold; USCIS's pending caseload reached a record 12.8 million cases at the end of June 2026; 3–5 year administrative modernization timeline. Sources: 1016.
+**Path from here.** DHS and DOS have significant regulatory authority within INA statutory framework; processing efficiency improvements (digitization, adjudicator staffing, asylum court capacity) within executive authority; structural visa system reform requires 60-vote threshold; USCIS's pending caseload reached a record 12.8 million cases at the end of June 2026; 3–5 year administrative modernization timeline. Sources: 1016.
 
-**Societal Benefit.** A pending caseload above 12 million cases creates legal limbo harm for immigrants and employer productivity loss; cleaner citizenship pathways reduce social exclusion and improve long-term integration outcomes; skills-based selection gives Canada and Australia immigrant populations more educated than their native-born, though employment rates are similar across the three countries (Canada 73%, Australia 71%, US 70%). Sources: 1016, 1173.
+**Reach and who gains.** A pending caseload above 12 million cases creates legal limbo harm for immigrants and employer productivity loss; cleaner citizenship pathways reduce social exclusion and improve long-term integration outcomes; skills-based selection gives Canada and Australia immigrant populations more educated than their native-born, though employment rates are similar across the three countries (Canada 73%, Australia 71%, US 70%). Sources: 1016, 1173.
 
 **Recent sources.** 686, 687.
 
 ### P91 · Nuclear Diplomacy via Allied Mediation
 *Broker nuclear non-proliferation agreements through allied nations whose diplomatic standing exceeds current US leverage with the parties involved.*
 
-**Vehicle:** Executive (State Department) · **Phase II** · **Score 8.0** (GP 4 / UT 3 / B 5) · ● **Build**
+**Vehicle:** Executive (State Department) · **Phase II** · **Case strength 6.0 · Mixed** (E 2 / T 3 / L 5) · **Agenda fit 7 · Solid** (R 4 / W 3) · ● **Build**
 
-**Global Precedent.** Norway, Finland, Switzerland: documented successful mediation traditions; Oslo Accords (Norway), Iran nuclear deal (Switzerland/EU); Bulletin of Atomic Scientists Doomsday Clock (2026): 85 seconds to midnight, the closest ever; Arms Control Association: US and Russia account for ~90% of global warheads. Sources: 154, 155.
+**Evidence.** Norway, Finland, Switzerland: documented successful mediation traditions; Oslo Accords (Norway), Iran nuclear deal (Switzerland/EU); Bulletin of Atomic Scientists Doomsday Clock (2026): 85 seconds to midnight, the closest ever; Arms Control Association: US and Russia account for ~90% of global warheads. Sources: 154, 155.
 
-**US Transition.** State Department executive authority for multilateral mediation engagement; US direct leverage with adversarial nuclear powers is currently limited — allied-mediation model specifically addresses this gap; sustained diplomatic engagement is multi-year; Russia-Ukraine conflict and US-China tensions create challenging entry conditions. Sources: 154.
+**Path from here.** State Department executive authority for multilateral mediation engagement; US direct leverage with adversarial nuclear powers is currently limited — allied-mediation model specifically addresses this gap; sustained diplomatic engagement is multi-year; Russia-Ukraine conflict and US-China tensions create challenging entry conditions. Sources: 154.
 
-**Societal Benefit.** The welfare benefit of reducing existential nuclear risk is maximal; Doomsday Clock at closest ever position; US-Russia strategic stability dialogue suspended; allied mediators (Norway, Finland, Switzerland) have documented credibility that US currently lacks in key bilateral relationships; B=5 reflects the magnitude of existential risk being addressed. Sources: 154, 155.
+**Reach and who gains.** The welfare benefit of reducing existential nuclear risk is maximal; Doomsday Clock at closest ever position; US-Russia strategic stability dialogue suspended; allied mediators (Norway, Finland, Switzerland) have documented credibility that US currently lacks in key bilateral relationships; the risk it addresses is existential in scale. Sources: 154, 155.
 
 **Recent sources.** 688, 690.
 
@@ -1766,34 +1765,34 @@ A plan that asks to be held accountable should say in advance what success looks
 ### P92 · Workplace Representation Fairness Act
 *Card check, first-contract arbitration, ban on captive-audience meetings.*
 
-**Vehicle:** Bill 13 WFA, Title I · **Phase II** · **Score 8.0** (GP 5 / UT 3 / B 4) · ◆ **Core**
+**Vehicle:** Bill 13 WFA, Title I · **Phase II** · **Case strength 7.5 · Solid** (E 4 / T 4 / L 3) · **Agenda fit 7 · Solid** (R 3 / W 4) · ◆ **Core**
 
-**Assessment.** GP=5 reflects that a legal right to organize is an ILO core-convention norm (Conventions 87/98) and near-universal among Tier 1 comparators. Sources: 400.
+**Assessment.** A legal right to organize is an ILO core-convention norm (Conventions 87/98) and near-universal among comparable democracies. Across Canadian jurisdictions, first-contract arbitration laws cut first-agreement work stoppages by at least half, while arbitration itself was rarely used (Johnson, ILR Review, 2010). Sources: 400, 1204.
 
 **Current status.** First-contract mediation/arbitration (Faster Labor Contracts Act, H.R. 5408) passed the House 230–193 on June 9, 2026 with 20 Republican votes; Senate companion S. 844 led by Sen. Hawley (R). First-contract arbitration is the lead title; card-check recognition and the captive-audience ban are held for a later title, since Brown-Forman (6th Cir., Mar. 2026), the new NLRB majority, and Cal. Chamber v. Bonta make the administrative and state routes for those components weaker. Sources: 947, 1184, 1060, 1061, 1062.
 
 ### P93 · National Paid Family & Medical Leave Standard
 *Paid family and medical leave through a self-financing social insurance program, funded by a small contribution split equally between workers and employers.*
 
-**Vehicle:** Bill 13 WFA, Title II · **Phase II** · **Score 8.0** (GP 5 / UT 3 / B 4) · ● **Build**
+**Vehicle:** Bill 13 WFA, Title II · **Phase II** · **Case strength 7.0 · Solid** (E 4 / T 3 / L 3) · **Agenda fit 8 · Strong** (R 4 / W 4) · ● **Build**
 
-**Assessment.** The US is the only Tier 1 comparator without a national paid leave system (GP=5), and unlike organizing rights, this is a budget-authority program plausibly routable through reconciliation (UT=3) — the same vehicle logic as the FSW Act. Sources: 402.
+**Assessment.** The US is the only comparable democracy without a national paid leave system, and unlike organizing rights, this is a budget-authority program plausibly routable through reconciliation — the same vehicle logic as the FSW Act. Its effects are measured. California's program roughly doubled mothers' leave, from about three weeks to six, and raised the weekly hours of employed mothers of one- to three-year-olds by 10–17% (Rossin-Slater, Ruhm and Waldfogel, 2013); Germany's 2007 parental benefit kept mothers home more in the first year and brought more back to work after it ended (Kluve and Tamm, 2013). But California's program reduced first-time mothers' employment and earnings roughly a decade after birth (Bailey et al., 2025). Fifteen jurisdictions, counting D.C., have enacted paid leave insurance, and 13 pay benefits (CRS, 2026). Sources: 402, 1249, 1251, 1250, 1252.
 
 **Financing.** The program pays for itself: WFA Sec. 203 sets the dedicated contribution each year at the rate the Social Security Chief Actuary certifies will cover benefits; CBO found that a fixed 0.4% rate, as in the FAMILY Act, would not have covered full benefits. Sources: 815.
 
 ### P94 · Federal Paid Sick Leave Standard
 *Workers earn paid sick time as they work, phased in for small employers, without overriding stronger State laws.*
 
-**Vehicle:** Bill 13 WFA, Title III · **Phase I** · **Score 7.3** (GP 5 / UT 3 / B 3) · ● **Build**
+**Vehicle:** Bill 13 WFA, Title III · **Phase I** · **Case strength 8.0 · Strong** (E 4 / T 3 / L 5) · **Agenda fit 9 · Strong** (R 4 / W 5) · ● **Build**
 
-**Assessment.** Most Tier 1 comparators mandate paid sick leave, and 17 states + DC already run versions, giving real US transition precedent (UT=3). B was kept at 3 rather than higher because the *direct* beneficiary population is workers currently lacking coverage — about a fifth of the private-sector workforce (BLS, March 2025) — not the whole workforce. Sources: 401, 969, 970.
+**Assessment.** Most comparable democracies mandate paid sick leave, and 17 states + DC already run versions, a real US precedent for the transition. The *direct* beneficiaries are workers now lacking coverage — about a fifth of the private-sector workforce (BLS, March 2025) — not the whole workforce. Sources: 401, 969, 970.
 
 ### P95 · Worker Mobility & Fair Competition Act
 *Limits on non-compete agreements for workers below the executive tier.*
 
-**Vehicle:** Bill 13 WFA, Title IV · **Phase I** · **Score 6.0** (GP 3 / UT 3 / B 3) · ● **Build**
+**Vehicle:** Bill 13 WFA, Title IV · **Phase I** · **Case strength 8.0 · Strong** (E 4 / T 3 / L 5) · **Agenda fit 8 · Strong** (R 4 / W 4) · ● **Build**
 
-**Assessment.** The FTC already built a rulemaking record in 2024 (set aside by a federal court in Texas in 2024; the FTC dropped its appeal in 2025), so a drafted playbook and litigation history exist to route around. GP capped at moderate since full bans aren't the global norm — most comparators restrict rather than outright ban. Sources: 403.
+**Assessment.** The FTC already built a rulemaking record in 2024 (set aside by a federal court in Texas in 2024; the FTC dropped its appeal in 2025), so a drafted playbook and litigation history exist to route around. Full bans are not the international norm — most comparable democracies restrict non-competes rather than ban them. Sources: 403.
 
 **Current status.** Statutory route: the FTC acceded to vacatur of its non-compete rule (Sept. 5, 2025), so a statutory ban (Workforce Mobility Act model) is the only remaining federal route. Sources: 403.
 
@@ -1804,37 +1803,37 @@ A plan that asks to be held accountable should say in advance what success looks
 ### P96 · Fresh Start & Workforce Reentry Act
 *Automatic record sealing + job training/housing grants.*
 
-**Vehicle:** Bill 14 SCPS Act, Title I · **Phase I** · **Score 8.0** (GP 4 / UT 4 / B 4) · ◆ **Core**
+**Vehicle:** Bill 14 SCPS Act, Title I · **Phase I** · **Case strength 7.5 · Solid** (E 3 / T 4 / L 5) · **Agenda fit 8 · Strong** (R 3 / W 5) · ◆ **Core**
 
-**Assessment.** Automatic sealing of eligible federal records, paired with job-training and housing grants for people leaving incarceration — with P97, the most achievable of the second-chance reforms. Norway, which rebuilt its prisons around rehabilitation in the 1990s, reports about 20% of released prisoners reconvicted within two years; Germany's comparable model reports 35% reimprisoned within three years (48% reconvicted). Critics note that US and Norwegian figures are not measured identically (different follow-up windows and definitions of reoffending), so the true gap is real but smaller than the headline, which is why GP is held at 4. Sources: 407, 408, 984.
+**Assessment.** Automatic sealing of eligible federal records, paired with job-training and housing grants for people leaving incarceration — with P97, the most achievable of the second-chance reforms. The evidence on sealing is mixed. Few people use petition-based relief: in Michigan just 6.5% of those eligible obtained expungement within five years, and those who did saw wages rise more than 22% within a year, though they chose to apply (Prescott and Starr, 2020); that gap in uptake is the case for making sealing automatic. But the strongest causal study of record clearance, covering Pennsylvania's automatic Clean Slate law among others, finds that removing a record does not raise employment on average, except in platform gig work (Agan et al., 2026). For the reentry grants, a randomized evaluation of a New York transitional jobs program found recidivism 16–22% lower, while its employment gains faded after the first year (MDRC, 2012). Sources: 1225, 1224, 1226.
 
 ### P97 · Expand First Step Act Nationwide
 *Earned-time credit + PATTERN-style risk assessment for state systems, via DOJ grant conditions.*
 
-**Vehicle:** Bill 14 SCPS Act, Title II · **Phase I** · **Score 8.0** (GP 4 / UT 4 / B 4) · ◆ **Core**
+**Vehicle:** Bill 14 SCPS Act, Title II · **Phase I** · **Case strength 8.5 · Strong** (E 4 / T 4 / L 5) · **Agenda fit 8 · Strong** (R 3 / W 5) · ◆ **Core**
 
-**Assessment.** Extends the First Step Act's earned-time credits and risk-and-needs assessment to state systems through Justice Department grant conditions, building on a bipartisan federal law already in operation. With P96, it is the most achievable of the second-chance reforms. The international evidence (Norway, Germany) supports programming-centered corrections, though cross-national recidivism figures are not measured identically, so GP is held at 4. Sources: 406, 407, 408, 984.
+**Assessment.** Extends the First Step Act's earned-time credits and risk-and-needs assessment to state systems through Justice Department grant conditions, building on a bipartisan federal law already in operation. With P96, it is the most achievable of the second-chance reforms. The international evidence (Norway, Germany) supports programming-centered corrections, though cross-national recidivism figures are not measured identically. Sources: 406, 407, 408, 984.
 
 ### P98 · Recidivism Reduction & Correctional Standards Act
 *Small community-based facilities, vocational/education mandate, "normality principle".*
 
-**Vehicle:** Bill 14 SCPS Act, Title III · **Phase II** · **Score 6.7** (GP 4 / UT 2 / B 4) · ● **Build**
+**Vehicle:** Bill 14 SCPS Act, Title III · **Phase II** · **Case strength 7.0 · Solid** (E 4 / T 1 / L 5) · **Agenda fit 9 · Strong** (R 4 / W 5) · ● **Build**
 
-**Assessment.** The direct import of the Norwegian and German model: small community-based facilities, education and vocational mandates, and the "principle of normality," which treats incarceration as the loss of liberty rather than of normal life. UT is capped at 2 because rebuilding correctional infrastructure for more than 1.2 million incarcerated people is a generational undertaking, not a first-term one. Sources: 407, 408, 985.
+**Assessment.** The direct import of the Norwegian and German model: small community-based facilities, education and vocational mandates, and the "principle of normality," which treats incarceration as the loss of liberty rather than of normal life. Rebuilding correctional infrastructure for more than 1.2 million incarcerated people is a generational undertaking, not a first-term one. Sources: 407, 408, 985.
 
 ### P99 · Pretrial Risk-Based Release Act
 *Risk-based pretrial release, end wealth-based detention.*
 
-**Vehicle:** Bill 14 SCPS Act, Title IV · **Phase II** · **Score 6.7** (GP 5 / UT 2 / B 3) · ● **Build**
+**Vehicle:** Bill 14 SCPS Act, Title IV · **Phase II** · **Case strength 7.0 · Solid** (E 4 / T 2 / L 4) · **Agenda fit 8 · Strong** (R 3 / W 5) · ● **Build**
 
-**Assessment.** GP=5 because most Tier 1 comparators simply don't use wealth-based pretrial detention. UT capped at 2 because bail is primarily a *state* matter (federal leverage limited to funding conditions), and state-level reform attempts (New Jersey, Illinois) have drawn real political backlash after high-profile cases. Sources: 410.
+**Assessment.** Most comparable democracies do not use wealth-based pretrial detention. Bail is primarily a *state* matter (federal leverage is limited to funding conditions), and state-level reform attempts (New Jersey, Illinois) have drawn real political backlash after high-profile cases. Detention itself does harm: in Philadelphia and Miami, detained defendants were more likely to be convicted, mainly through guilty pleas, with no net effect on future crime and lower later formal employment (Dobbie, Goldin and Yang, 2018). New Jersey's reform held about 6,000 fewer people in jail in October 2018 than on the same day in 2012; court appearance fell from 92.7% to 89.4% and re-arrest rose from 12.7% to 13.7% (2014 against 2017), and re-arrest climbed to about 20% during the pandemic's court backlogs before easing to 17.6% in 2023. Sources: 410, 1253, 1254, 1255.
 
 ### P100 · National Public Safety & Officer Standards Act
 *Federal decertification registry, use-of-force reporting mandate, qualified immunity reform.*
 
-**Vehicle:** Bill 14 SCPS Act, Title V · **Phase III** · **Score 6.7** (GP 4 / UT 2 / B 4) · ○ **Long horizon**
+**Vehicle:** Bill 14 SCPS Act, Title V · **Phase III** · **Case strength 5.0 · Weak** (E 2 / T 2 / L 4) · **Agenda fit 7 · Solid** (R 3 / W 4) · ○ **Long horizon**
 
-**Assessment.** UT=2 reflects genuine structural friction (qualified immunity is judicially constructed doctrine; policing is a local/state function), not just political difficulty. B=4 uses the same "foundational infrastructure" logic the rubric applies to P14 (public health). Sources: 409.
+**Assessment.** The friction is structural, not just political: qualified immunity is judge-made doctrine, and policing is a local and State function. In Florida, officers fired by one agency and hired by another were more likely than other hires to be fired again or to draw a moral-character complaint, the risk a decertification registry targets (Grunwald and Rappaport, Yale Law Journal, 2020). Officers almost never pay civil-rights judgments themselves: in 44 large jurisdictions in 2006–2011 they paid about 0.02% of more than $735 million awarded (Schwartz, 2014). A national database of officer misconduct created by executive order in 2022 was revoked in January 2025, the reversal risk a statute avoids. Sources: 409, 1207, 1245, 1246.
 
 -----
 
@@ -1843,9 +1842,9 @@ A plan that asks to be held accountable should say in advance what success looks
 ### P101 · National Baseline Zoning Standard
 *As-of-right multifamily in all residential zones, cap on local zoning-category proliferation, tied to transportation/CDBG funding.*
 
-**Vehicle:** Bill 8 HCI Act, Title II · **Phase II** · **Score 8.7** (GP 4 / UT 4 / B 5) · ● **Build**
+**Vehicle:** Bill 8 HCI Act, Title II · **Phase II** · **Case strength 7.5 · Solid** (E 4 / T 3 / L 4) · **Agenda fit 9 · Strong** (R 5 / W 4) · ● **Build**
 
-**Assessment.** The foundational housing reform: B=5 applies the same infrastructure-enabling logic as P14 and P64, because most other housing policy works better once supply constraints ease. The key comparator is Japan, which zones nationally through 13 broad as-of-right categories — a code-compliant project is approved with no discretionary hearing and no neighbor veto. Tokyo has avoided the housing crisis of supply-constrained peers: a typical downtown one-bedroom rents for about ¥80,000 a month (roughly $500), against about $4,000 in Manhattan. Sources: 411, 977, 978.
+**Assessment.** The foundational housing reform: most other housing policy works better once supply constraints ease. The key example abroad is Japan, which zones nationally through 13 broad as-of-right categories — a code-compliant project is approved with no discretionary hearing and no neighbor veto. Tokyo has avoided the housing crisis of supply-constrained peers: a typical downtown one-bedroom rents for about ¥80,000 a month (roughly $500), against about $4,000 in Manhattan. Sources: 411, 977, 978.
 
 **Current status.** The 21st Century ROAD to Housing Act became law July 11, 2026 (final votes Senate 85–5, House 358–32), establishing an incentive-based federal housing-supply framework. Designed to build on that law as an incentive/grant-condition standard rather than a federal mandate (anti-commandeering). Sources: 831, 1063.
 
@@ -1854,16 +1853,16 @@ A plan that asks to be held accountable should say in advance what success looks
 ### P102 · Federal Permitting Shot Clock
 *A completeness check, then category-based review deadlines; deemed approval only for by-right, code-compliant projects, with health, safety, environmental, and utility-capacity exceptions.*
 
-**Vehicle:** Bill 8 HCI Act, Title II · **Phase I** · **Score 7.3** (GP 3 / UT 4 / B 4) · ◆ **Core**
+**Vehicle:** Bill 8 HCI Act, Title II · **Phase I** · **Case strength 7.0 · Solid** (E 3 / T 4 / L 4) · **Agenda fit 7 · Solid** (R 3 / W 4) · ◆ **Core**
 
-**Assessment.** Targets the procedural veto points rather than zoning categories: a completeness check, then a review deadline by project category, with deemed approval only for by-right, code-compliant projects and exceptions for health, safety, environmental review, and utility capacity. This is the "how" behind Japan's as-of-right system, complementing the "what" of zoning categories in P101. Sources: 411, 977.
+**Assessment.** Targets the procedural veto points rather than zoning categories: a completeness check, then a review deadline by project category, with deemed approval only for by-right, code-compliant projects and exceptions for health, safety, environmental review, and utility capacity. This is the "how" behind Japan's as-of-right system, complementing the "what" of zoning categories in P101. The evidence bears on speed more than supply: metro areas with more extensive regulation, measured partly by longer development delays, had up to 45% fewer housing starts (Mayer and Somerville, 2000), and California's ministerial approval with deadlines (SB 35) cut the median approval in Los Angeles to about 2.7 months from about 7, and sped approvals in San Francisco, but not clearly in Oakland; its evaluators could not test whether it changed the quantity or type of projects proposed (O'Neill and Wang, 2023). Sources: 411, 977, 1227, 1228.
 
 **Current status.** ROAD to Housing Act enacted; permitting-timeline criteria have a federal vehicle to attach to. Sources: 831.
 
 ### P103 · End Single-Family-Only Zoning Nationwide
 *Legalize duplex/triplex/ADU as-of-right.*
 
-**Vehicle:** Bill 8 HCI Act, Title II · **Phase I** · **Score 8.0** (GP 4 / UT 4 / B 4) · ◆ **Core**
+**Vehicle:** Bill 8 HCI Act, Title II · **Phase I** · **Case strength 8.0 · Strong** (E 4 / T 4 / L 4) · **Agenda fit 8 · Strong** (R 4 / W 4) · ◆ **Core**
 
 **Assessment.** Legalizes duplexes, triplexes, and accessory dwelling units as of right — a narrower ask of localities than P101, resting on the same evidence. New Zealand's 2016 Auckland upzoning provides a peer-reviewed (Tier A) data point: construction rose sharply in the upzoned areas, and a follow-up working paper estimates Auckland rents about 28% below the no-reform counterfactual, among the strongest international precedents in the framework. Sources: 412, 976.
 
@@ -1874,20 +1873,20 @@ A plan that asks to be held accountable should say in advance what success looks
 ### P104 · NEPA Categorical Exclusion for Infill Housing
 *Streamlined federal environmental review below a size/impact threshold.*
 
-**Vehicle:** Bill 8 HCI Act, Title II · **Phase I** · **Score 6.7** (GP 3 / UT 5 / B 2) · ● **Build**
+**Vehicle:** Bill 8 HCI Act, Title II · **Phase I** · **Case strength 7.0 · Solid** (E 2 / T 5 / L 5) · **Agenda fit 6 · Mixed** (R 2 / W 4) · ● **Build**
 
-**Assessment.** Targets a procedural veto point: a NEPA categorical exclusion for federally assisted infill housing below a size and impact threshold. B is held at 2 because NEPA review applies to federally funded projects, while most studies find that local land-use regulation raises prices and reduces construction, so streamlining NEPA reaches only part of infill delay. Sources: 1174, 1175.
+**Assessment.** Targets a procedural veto point: a NEPA categorical exclusion for federally assisted infill housing below a size and impact threshold. Its reach is narrow because NEPA review applies only to federally funded projects, while most studies find that local land-use regulation raises prices and reduces construction, so streamlining NEPA reaches only part of infill delay. Sources: 1174, 1175.
 
-**Current status.** The 21st Century ROAD to Housing Act (P.L. 119-101, July 2026) reclassifies HUD-assisted infill housing as categorically excluded from full NEPA review, with other environmental laws still applying, once HUD amends its rules (the law sets no deadline), and exempts USDA-assisted housing on infill sites; with Seven County Infrastructure Coalition v. Eagle County (2025) and the Fiscal Responsibility Act's NEPA amendments, much of P104's aim is now law, so its added benefit is narrower than first scored. Sources: 831, 1064, 1065.
+**Current status.** The 21st Century ROAD to Housing Act (P.L. 119-101, July 2026) reclassifies HUD-assisted infill housing as categorically excluded from full NEPA review, with other environmental laws still applying, once HUD amends its rules (the law sets no deadline), and exempts USDA-assisted housing on infill sites; with Seven County Infrastructure Coalition v. Eagle County (2025) and the Fiscal Responsibility Act's NEPA amendments, much of P104's aim is now law, so its added benefit is narrower than first thought. Sources: 831, 1064, 1065.
 
 **Design note.** The size threshold carries an environmental floor: projects in floodplains or wetlands, or affecting listed species habitat, keep full review.
 
 ### P105 · Modular & Manufactured Housing Code Harmonization
 *Uniform national code recognition across state lines.*
 
-**Vehicle:** Bill 8 HCI Act, Title II · **Phase I** · **Score 8.0** (GP 4 / UT 5 / B 3) · ● **Build**
+**Vehicle:** Bill 8 HCI Act, Title II · **Phase I** · **Case strength 6.5 · Mixed** (E 2 / T 4 / L 5) · **Agenda fit 6 · Mixed** (R 2 / W 4) · ● **Build**
 
-**Assessment.** The lowest political-heat item among the housing reforms — technical rather than ideological — and modular builders already back federal action on it (the Modular Building Institute supported the ROAD to Housing Act's modular-housing section), which brings support from outside the usual coalition. Sources: 979.
+**Assessment.** The lowest political-heat item among the housing reforms — technical rather than ideological — and modular builders already back federal action on it (the Modular Building Institute supported the ROAD to Housing Act's modular-housing section), which brings support from outside the usual coalition. Factory building is cheaper: excluding land, a single-section HUD-code manufactured home cost about 35% as much as a comparable site-built home and a double-section about 60% (Harvard Joint Center for Housing Studies, 2023), though no study isolates what uniform code recognition adds. Sources: 979, 1268.
 
 **Current status.** The enacted ROAD to Housing Act includes manufactured-housing provisions. Sources: 1063.
 
@@ -1898,35 +1897,35 @@ A plan that asks to be held accountable should say in advance what success looks
 ### P106 · All-In Pricing & Fee Transparency Act
 *All-in pricing across banking, ticketing, hotels, telecom.*
 
-**Vehicle:** Bill 3A ACFM Act Part A, Title IX · **Phase I** · **Score 8.7** (GP 5 / UT 3 / B 5) · ◆ **Core**
+**Vehicle:** Bill 3A ACFM Act Part A, Title IX · **Phase I** · **Case strength 8.0 · Strong** (E 4 / T 3 / L 5) · **Agenda fit 8 · Strong** (R 4 / W 4) · ◆ **Core**
 
-**Assessment.** GP=5 from the EU's mandatory all-in price disclosure regime. UT is capped at 3 despite an existing FTC template (the December 2024 rule on hidden fees in ticketing and lodging) because consumer-fee rules adopted by regulation are exposed to repeal: in 2025 Congress used the Congressional Review Act to overturn the CFPB's overdraft-fee rule and its rule on large digital-payment providers; statute is the durable route. Sources: 428, 429, 956.
+**Assessment.** The EU requires all-in price disclosure. An FTC template exists (the December 2024 rule on hidden fees in ticketing and lodging), but consumer-fee rules adopted by regulation are exposed to repeal: in 2025 Congress used the Congressional Review Act to overturn the CFPB's overdraft-fee rule and its rule on large digital-payment providers; statute is the durable route. Sources: 428, 429, 956.
 
 ### P107 · Court Access Restoration Act
 *Restore class-action and court access for consumers and workers.*
 
-**Vehicle:** Bill 3A ACFM Act Part A, Title XI–XII · **Phase III** · **Score 5.3** (GP 2 / UT 2 / B 4) · ○ **Long horizon**
+**Vehicle:** Bill 3A ACFM Act Part A, Title XI–XII · **Phase III** · **Case strength 6.5 · Mixed** (E 3 / T 2 / L 5) · **Agenda fit 7 · Solid** (R 3 / W 4) · ○ **Long horizon**
 
-**Assessment.** The hardest, most US-specific problem. GP=2 because forced arbitration at this scale is largely an American phenomenon, rooted in *AT&T Mobility v. Concepcion* (2011). The fix (the FAIR Act) has passed the House twice (2019, 2022) and died in the Senate both times — real legislative history, consistently blocked. Sources: 432, 433.
+**Assessment.** The hardest, most US-specific problem: forced arbitration at this scale is largely an American phenomenon, rooted in *AT&T Mobility v. Concepcion* (2011). The fix (the FAIR Act) has passed the House twice (2019, 2022) and died in the Senate both times — real legislative history, consistently blocked. The CFPB's 2015 study found that very few consumers seek relief on their own through arbitration or the courts, while millions are eligible for relief each year through class settlements. Sources: 432, 433, 1205.
 
 ### P108 · Underbanked Access Pilot Program
 *Basic banking/check-cashing/small-dollar loans via USPS in underbanked ZIP codes.*
 
-**Vehicle:** Bill 7 DRDO Act, Title VII · **Phase II** · **Score 7.3** (GP 5 / UT 3 / B 3) · ● **Build**
+**Vehicle:** Bill 7 DRDO Act, Title VII · **Phase II** · **Case strength 6.5 · Mixed** (E 3 / T 3 / L 4) · **Agenda fit 8 · Strong** (R 3 / W 5) · ● **Build**
 
 **Assessment.** France, Japan, and Italy all run postal banks today; USPS itself piloted basic check-cashing in 2021–2022 but stalled amid banking-lobby opposition and its own financial distress. Sources: 434, 435.
 
 ### P109 · Medical Debt Fairness & Credit Accuracy Act
 *Remove medical debt from credit reports, cap collection practices.*
 
-**Vehicle:** Bill 3A ACFM Act Part A, Title X · **Phase I** · **Score 6.7** (GP 3 / UT 3 / B 4) · ◆ **Core**
+**Vehicle:** Bill 3A ACFM Act Part A, Title X · **Phase I** · **Case strength 7.0 · Solid** (E 3 / T 3 / L 5) · **Agenda fit 7 · Solid** (R 3 / W 4) · ◆ **Core**
 
-**Assessment.** Building on a CFPB rule that already existed and was vacated in court; the statutory route is the more durable fix. Sources: 430.
+**Assessment.** Building on a CFPB rule that already existed and was vacated in court; the statutory route is the more durable fix. Medical collections say little about whether people repay: the CFPB found in 2014 that scores understated the creditworthiness of consumers with medical collections by about 10 points, and those who paid them off repaid like consumers scoring 16 to 22 points higher. Relief itself does less than hoped: two randomized trials that erased $169 million of medical debt found a modest gain in credit access only where the debt would otherwise have been reported, fewer payments on existing medical bills, and no effect on mental or physical health (Kluender et al., 2025). The case rests on accurate credit reporting, not on wider gains. Sources: 430, 1229, 1230.
 
 ### P110 · Servicemember-Standard Lending Protection Act
 *36% APR, extending the Military Lending Act model to all consumers.*
 
-**Vehicle:** Bill 3A ACFM Act Part A, Title VI · **Phase I** · **Score 7.3** (GP 4 / UT 4 / B 3) · ◆ **Core**
+**Vehicle:** Bill 3A ACFM Act Part A, Title VI · **Phase I** · **Case strength 8.0 · Strong** (E 4 / T 3 / L 5) · **Agenda fit 8 · Strong** (R 3 / W 5) · ◆ **Core**
 
 **Assessment.** Cleanest existing US precedent: the Military Lending Act already caps rates at 36% for servicemembers nationally, and roughly 20 states cap payday rates in some form. Sources: 431, 980.
 
@@ -1937,14 +1936,14 @@ A plan that asks to be held accountable should say in advance what success looks
 ### P111 · IHS Mandatory Funding & Trust Fund Act
 *Shift IHS from discretionary to mandatory funding, following the VA/Medicare model.*
 
-**Vehicle:** Bill 15 TSTR Act, Title I · **Phase I** · **Score 7.3** (GP 3 / UT 4 / B 4) · ● **Build**
+**Vehicle:** Bill 15 TSTR Act, Title I · **Phase I** · **Case strength 6.0 · Mixed** (E 2 / T 3 / L 5) · **Agenda fit 9 · Strong** (R 4 / W 5) · ● **Build**
 
-**Assessment.** IHS per-person federal spending (about $4,100) is lower than federal prisoner health spending (about $8,300), Medicaid (about $8,900), the VA (about $12,200), and Medicare (about $15,100) — the government spends less per person on Native health than on incarcerated people, a comparison tribal officials have raised directly. American Indian and Alaska Native life expectancy was 70.1 years in 2023, about 8 years below the national average. GP=3 reflects limited but real international precedent (Canada's First Nations and Inuit health programs). IHS received its first advance appropriations in December 2022 (for FY2024), and the Supreme Court's 2024 decision in *Becerra v. San Carlos Apache Tribe* increases pressure for full contract-support-cost funding — real momentum, though conversion to mandatory funding remains a genuine appropriations fight. Sources: 443, 444, 971, 972.
+**Assessment.** IHS per-person federal spending (about $4,100) is lower than federal prisoner health spending (about $8,300), Medicaid (about $8,900), the VA (about $12,200), and Medicare (about $15,100) — the government spends less per person on Native health than on incarcerated people, a comparison tribal officials have raised directly. American Indian and Alaska Native life expectancy was 70.1 years in 2023, about 8 years below the national average. International precedent is limited but real (Canada's First Nations and Inuit health programs). IHS received its first advance appropriations in December 2022 (for FY2024), and the Supreme Court's 2024 decision in *Becerra v. San Carlos Apache Tribe* increases pressure for full contract-support-cost funding — real momentum, though conversion to mandatory funding remains a genuine appropriations fight. Sources: 443, 444, 971, 972.
 
 **Current status.** IHS advance appropriations enacted again for FY2027 ($5.31B) and kept IHS open during the Oct. 2025 shutdown. Sources: 1045.
 
 ### P112 · Truth and Healing Commission on Indian Boarding School Policies
-**Vehicle:** Bill 15 TSTR Act, Title II · **Phase I** · **Score 8.0** (GP 4 / UT 5 / B 3) · ● **Build**
+**Vehicle:** Bill 15 TSTR Act, Title II · **Phase I** · **Case strength 7.0 · Solid** (E 2 / T 5 / L 5) · **Agenda fit 7 · Solid** (R 2 / W 5) · ● **Build**
 
 **Assessment.** The most achievable item in the tribal set — close to adopting an existing bipartisan bill rather than drafting from scratch. Sources: 445, 446.
 
@@ -1953,9 +1952,9 @@ A plan that asks to be held accountable should say in advance what success looks
 ### P113 · MMIW Jurisdictional Restoration & Cold Case Office
 *Close the Oliphant jurisdictional gap; fund implementation of the Not Invisible Act and Savanna's Act.*
 
-**Vehicle:** Bill 15 TSTR Act, Title III · **Phase II** · **Score 6.7** (GP 3 / UT 3 / B 4) · ● **Build**
+**Vehicle:** Bill 15 TSTR Act, Title III · **Phase II** · **Case strength 6.5 · Mixed** (E 3 / T 4 / L 3) · **Agenda fit 8 · Strong** (R 3 / W 5) · ● **Build**
 
-**Assessment.** Targets the jurisdictional mechanism behind the crisis of missing and murdered Indigenous people rather than only its symptoms. *Oliphant v. Suquamish Indian Tribe* (1978) removed tribal criminal jurisdiction over non-Indians; the Violence Against Women Act reauthorizations of 2013 and 2022 restored partial jurisdiction for tribes that opt in. P113 closes the remaining gap and funds the cold-case backlog under Savanna's Act and the Not Invisible Act, both chronically underfunded since enactment in 2020. Sources: 447, 448, 449.
+**Assessment.** Targets the jurisdictional mechanism behind the crisis of missing and murdered Indigenous people rather than only its symptoms. *Oliphant v. Suquamish Indian Tribe* (1978) removed tribal criminal jurisdiction over non-Indians; the Violence Against Women Act reauthorizations of 2013 and 2022 restored partial jurisdiction for tribes that opt in. P113 closes the remaining gap and funds the cold-case backlog under Savanna's Act and the Not Invisible Act, both chronically underfunded since enactment in 2020. Indirect evidence supports the mechanism: where Public Law 280 moved criminal jurisdiction in Indian country from the federal government to States, crime rose and incomes fell (Dimitrova-Grajzl, Grajzl and Guse, 2014). Sources: 447, 448, 449, 1273.
 
 -----
 
@@ -1973,11 +1972,11 @@ A plan that asks to be held accountable should say in advance what success looks
 
 <!-- FISCAL_CHART -->
 
-- **The answer.** The agenda adds about $1.5 trillion to federal deficits over ten years, interest included (▲ $1.5T). Costs actually paid, after the pay-as-you-go limit, total $3.47 trillion; revenue and savings $2.21 trillion, leaving $1.26 trillion before interest; interest on the added debt adds $218 billion.
-- **How sure.** A simulation that varies every line at once puts the likely range at ▲ $1.1T to ▲ $1.9T (80 percent of outcomes). Adding together every line's worst case gives ▲ $3.5T; every line's best case gives ▼ $1.0T. Changing how the simulation links the lines moves the edges of the likely range, at most to ▲ $582B to ▲ $2.3T if everything goes wrong together, but not its center.
-- **Against recent choices.** The 2025 tax law (Public Law 119-21) adds $4.1 trillion with interest over FY2025–2034, by CBO's count; moved into this agenda's FY2030–2039 window by the same rules used here, it adds about $5.0 trillion. Every one of the 20,000 simulated outcomes for the scored lines falls below either figure, and even if every uncertain revenue line failed, those lines would add $1.7 trillion, because Phase II family spending slows when its revenue falls short. The proposals not yet scored, listed below, are outside these totals.
+- **The answer.** The agenda adds about $1.5 trillion to federal deficits over ten years, interest included (▲ $1.5T). Costs actually paid, after the pay-as-you-go limit, total $3.45 trillion; revenue and savings $2.21 trillion, leaving $1.24 trillion before interest; interest on the added debt adds $211 billion.
+- **How sure.** A simulation that varies every line at once puts the likely range at ▲ $1.1T to ▲ $1.8T (80 percent of outcomes). Adding together every line's worst case gives ▲ $3.5T; every line's best case gives ▼ $1.0T. Changing how the simulation links the lines moves the edges of the likely range, at most to ▲ $561B to ▲ $2.3T if everything goes wrong together, but not its center.
+- **Against recent choices.** The 2025 tax law (Public Law 119-21) adds $4.1 trillion with interest over FY2025–2034, by CBO's count; moved into this agenda's FY2030–2039 window by the same rules used here, it adds about $5.0 trillion. Even with every line at its worst at once, the scored lines would add $3.5 trillion, still below either figure; the simulation cannot go higher, because it draws each line between its own low and high values, which are this agenda's judgments. If every uncertain revenue line failed, those lines would add $1.7 trillion, because Phase II family spending slows when its revenue falls short. The proposals not yet scored, listed below, are outside these totals.
 - **How it is paid for without cutting benefits.** The paid-leave contribution is set each year to cover the program, as Social Security's is. Ending Medicare Advantage overbilling and paying the same price for the same outpatient service save $438 billion, with rural hospitals exempt. A corporate rate of 23%, still well below the 35% in force before 2018, raises $319 billion. And the Phase II childcare expansion and children's accounts may spend only what the billionaire tax, loophole closures, and digital levy bring in each year; in the central case that delays about $180 billion of their cost past 2039 rather than borrowing it.
-- **Not deficit-neutral, and said so.** The yearly effect grows to about $247 billion by 2039, about 0.5% of GDP, because family and health programs grow faster than the revenue that pays for them. Debt in 2039 would be about 2.9 points of GDP higher than under current law. The pay-as-you-go rule keeps the Phase II family programs from widening it; AIPE Fund returns and added Phase II revenue are the remaining levers.
+- **Not deficit-neutral, and said so.** The yearly effect grows to about $246 billion by 2039, about 0.5% of GDP, because family and health programs grow faster than the revenue that pays for them. Debt in 2039 would be about 2.9 points of GDP higher than under current law. The pay-as-you-go rule keeps the Phase II family programs from widening it; AIPE Fund returns and added Phase II revenue are the remaining levers; how the growth stops after 2039 is not yet written (Part VII).
 - **Social Security is separate.** The payroll tax on earnings above $250,000 raises about $1.8 trillion over the same years for the Social Security trust funds alone; it is not used to pay for anything in this ledger.
 
 
@@ -2052,14 +2051,14 @@ These proposals have no official score, so each is matched to the closest propos
 |What it costs ▲|Starts · type|Low|Central|High|How it is estimated|Sources|Uncertainty|
 |---|---|---|---|---|---|---|---|
 |**P58** · Teacher minimum salary grants (COLT Act Title V)|FY2030 · Appropriation|45|**135**|446|The amount is not yet set and no CBO score exists. Grants pay only the gap to the floor in districts that cannot meet it, so the central case assumes about $15B a year at full operation. High: about $50B a year, former Education Secretary Arne Duncan's estimate for a 2023 bill to fund a $60,000 minimum teacher salary [940].|940|Very high (Data H · Model H · Behavior M)|
-|**P54** · Tuition reduction and adult education (FSW Act Title II)|FY2030 · Appropriation|57|**86**|107|Analog: the 2023 federal free community college proposal, about $90B over ten years [939].|939|High (Data M · Model M · Behavior M)|
+|**P54** · Adult education and training for the unemployed (FSW Act Title II)|FY2032 · Appropriation|45|**68**|84|Analog: the 2023 federal free community college proposal, about $90B over ten years [939]. The bill funds training through existing workforce programs from FY2032 (FSW Act Sec. 201(c)); the line assumes the funding continues after FY2037.|939|High (Data M · Model M · Behavior M)|
 |**P13** · National dual apprenticeship pipeline (COLT Act Title V)|FY2030 · Appropriation|6|**9**|20|Analog: CBO's estimate for the National Apprenticeship Act of 2020, about $0.6–0.8B a year assuming appropriation [941], plus the apprentice wage credit. High allows a larger credit.|941|Medium (Data M · Model L · Behavior M)|
 |**P94** · Federal paid sick leave standard (WFA Title III)|FY2030 · Appropriation|0.5|**1**|3|CBO: the Healthy Families Act costs the federal budget about $0.1B a year (federal employees and enforcement) [928]. Its main cost falls on employers as a mandate, not on the budget.|928|Medium (Data L · Model L · Behavior M)|
 |**P64** · Strategic domestic technology investment (IIC Act Title II)|FY2030 · Appropriation|20|**50**|100|Analog: the CHIPS Act appropriated about $52.7B over five years [938]; the central case assumes half that pace, set by appropriation.|938|High (Data M · Model M · Behavior M)|
 |**P89** · Diplomatic restoration and development finance|FY2030 · Appropriation|5|**10**|20|Analog: restoring Millennium Challenge Corporation and development finance levels, about $1B a year.|—|Medium (Data M · Model L · Behavior L)|
 |**P24** · EMS stabilization grants (COLT Act Title IV)|FY2030 · Appropriation|2|**5**|15|The grant amount is not yet set; the central case assumes $0.5B a year. Ambulance billing protections mainly regulate private charges.|—|High (Data H · Model M · Behavior L)|
 |**Small items** · allowance (itemized below)|FY2030 · Appropriation|20|**40**|120|A placeholder of $4B a year for items each likely under $1B a year: voting holiday, free voter IDs and state grants, free firearm certificates, federal inspectors, USPS electrification, agricultural electrification, Pentagon audit, FDA reform, the MMIW office, and the S-1, S-2, S-3 and S-5 vehicles. High allows for a larger NASA and Space Force expansion.|—|High (Data H · Model M · Behavior L)|
-|**Total**||**155**|**336**|**830**||||
+|**Total**||**143**|**318**|**808**||||
 
 ### Revenue and Savings
 
@@ -2081,13 +2080,13 @@ These proposals have no official score, so each is matched to the closest propos
 
 |Ten-year effect, FY2030–2039|Favorable case|Central case|Conservative case|
 |---|---|---|---|
-|Costs|▲ $2.4T|▲ $3.7T|▲ $5.3T|
+|Costs|▲ $2.4T|▲ $3.6T|▲ $5.2T|
 |Revenue and savings|▼ $3.3T|▼ $2.2T|▼ $1.6T|
 |Pay-as-you-go limit on Phase II family programs|Not binding|▼ $180B|▼ $742B|
-|Effect before interest|▼ $890B|▲ $1.3T|▲ $3.0T|
-|Interest on the change in debt|▼ $120B|▲ $218B|▲ $566B|
+|Effect before interest|▼ $902B|▲ $1.2T|▲ $2.9T|
+|Interest on the change in debt|▼ $125B|▲ $211B|▲ $557B|
 |**Ten-year effect on the deficit**|**▼ $1.0T**|**▲ $1.5T**|**▲ $3.5T**|
-|Same, FY2027–2036 (CBO's current window)|▼ $504B|▲ $816B|▲ $2.1T|
+|Same, FY2027–2036 (CBO's current window)|▼ $519B|▲ $793B|▲ $2.1T|
 
 *The favorable case takes every cost at its low end and every revenue line at its high end; the conservative case does the reverse. Both are extremes: they require every line to land at the same edge at once. The likely range comes from the simulation below. Counting only the lines with an official or independent estimate, the central case is ▲ $1.1T.*
 
@@ -2095,17 +2094,17 @@ These proposals have no official score, so each is matched to the closest propos
 
 |Fiscal year|Costs|Revenue and savings|Before interest|Interest|Effect on the deficit|
 |---|---|---|---|---|---|
-|2030|▲ $91B|▼ $38B|▲ $54B|▲ $1B|**▲ $55B**|
-|2031|▲ $146B|▼ $71B|▲ $75B|▲ $4B|**▲ $79B**|
-|2032|▲ $167B|▼ $77B|▲ $90B|▲ $7B|**▲ $97B**|
-|2033|▲ $283B|▼ $173B|▲ $110B|▲ $11B|**▲ $121B**|
-|2034|▲ $400B|▼ $276B|▲ $124B|▲ $16B|**▲ $140B**|
-|2035|▲ $419B|▼ $289B|▲ $131B|▲ $22B|**▲ $152B**|
-|2036|▲ $446B|▼ $301B|▲ $145B|▲ $28B|**▲ $173B**|
-|2037|▲ $475B|▼ $315B|▲ $160B|▲ $35B|**▲ $195B**|
-|2038|▲ $505B|▼ $329B|▲ $177B|▲ $43B|**▲ $220B**|
-|2039|▲ $538B|▼ $343B|▲ $195B|▲ $52B|**▲ $247B**|
-|**Total**|**▲ $3.5T**|**▼ $2.2T**|**▲ $1.3T**|**▲ $218B**|**▲ $1.5T**|
+|2030|▲ $87B|▼ $38B|▲ $49B|▲ $1B|**▲ $50B**|
+|2031|▲ $137B|▼ $71B|▲ $66B|▲ $3B|**▲ $69B**|
+|2032|▲ $163B|▼ $77B|▲ $85B|▲ $6B|**▲ $91B**|
+|2033|▲ $283B|▼ $173B|▲ $110B|▲ $10B|**▲ $120B**|
+|2034|▲ $400B|▼ $276B|▲ $124B|▲ $15B|**▲ $139B**|
+|2035|▲ $419B|▼ $289B|▲ $131B|▲ $21B|**▲ $151B**|
+|2036|▲ $446B|▼ $301B|▲ $145B|▲ $27B|**▲ $172B**|
+|2037|▲ $475B|▼ $315B|▲ $160B|▲ $34B|**▲ $194B**|
+|2038|▲ $505B|▼ $329B|▲ $177B|▲ $42B|**▲ $219B**|
+|2039|▲ $538B|▼ $343B|▲ $195B|▲ $51B|**▲ $246B**|
+|**Total**|**▲ $3.5T**|**▼ $2.2T**|**▲ $1.2T**|**▲ $211B**|**▲ $1.5T**|
 
 Costs are shown after the pay-as-you-go limit. Phase II begins in FY2033, which is why costs and revenue both step up that year. Revenue grows more slowly than the family and health programs it pays for, so the yearly effect widens through the decade.
 
@@ -2117,12 +2116,12 @@ Each line has a low, central, and high value. The simulation draws every line at
 
 |Simulated ten-year effect, with interest|Amount|
 |---|---|
-|5th percentile — better than 95 of 100 simulated outcomes|▲ $991B|
+|5th percentile — better than 95 of 100 simulated outcomes|▲ $966B|
 |10th percentile|▲ $1.1T|
 |Median|▲ $1.5T|
 |Average|▲ $1.5T|
-|90th percentile|▲ $1.9T|
-|95th percentile — worse than 95 of 100 simulated outcomes|▲ $2.0T|
+|90th percentile|▲ $1.8T|
+|95th percentile — worse than 95 of 100 simulated outcomes|▲ $1.9T|
 
 The median (▲ $1.5T) sits slightly above the central case (▲ $1.5T) because several lines have more room to cost more than to cost less. Uncertainty ratings follow the UK Office for Budget Responsibility: *Low* means a recent official estimate of nearly the same policy; *Very high* means the design is still open or the line depends on a court or on behavior with little precedent.
 
@@ -2132,21 +2131,21 @@ Each row changes one thing and holds everything else at the central case of ▲ 
 
 |If…|Ten-year effect, with interest|Change|
 |---|---|---|
-|Interest rates 0.5 point higher than assumed|▲ $1.5T|▲ $31B|
-|Interest rates 0.5 point lower than assumed|▲ $1.4T|▼ $30B|
-|Interest at today's 10-year Treasury yield (4.9%) throughout|▲ $1.5T|▲ $63B|
+|Interest rates 0.5 point higher than assumed|▲ $1.5T|▲ $30B|
+|Interest rates 0.5 point lower than assumed|▲ $1.4T|▼ $29B|
+|Interest at today's 10-year Treasury yield (4.9%) throughout|▲ $1.5T|▲ $61B|
 |Billionaire tax: annual mark-to-market struck down, fallback applies|▲ $1.5T|About the same|
-|Billionaire tax: upheld in full at a higher rate|▲ $1.4T|▼ $121B|
+|Billionaire tax: upheld in full at a higher rate|▲ $1.3T|▼ $121B|
 |Every uncertain revenue line fails (IRS, loopholes, billionaire tax, digital levy, public option)|▲ $1.7T|▲ $230B|
 |Medicare offsets not enacted|▲ $2.0T|▲ $520B|
-|Corporate rate set at 22% instead of 23%|▲ $1.7T|▲ $190B|
-|Phase II takes effect two years later (FY2035)|▲ $1.4T|▼ $45B|
-|Phase II is never enacted|▲ $1.3T|▼ $168B|
-|Family-program take-up 25% higher|▲ $1.8T|▲ $274B|
-|Family-program take-up 25% lower|▲ $1.2T|▼ $310B|
+|Corporate rate set at 22% instead of 23%|▲ $1.6T|▲ $190B|
+|Phase II takes effect two years later (FY2035)|▲ $1.4T|▼ $68B|
+|Phase II is never enacted|▲ $1.2T|▼ $246B|
+|Family-program take-up 25% higher|▲ $1.7T|▲ $274B|
+|Family-program take-up 25% lower|▲ $1.1T|▼ $310B|
 |IRS enforcement at the high (deterrence-inclusive) estimate|▲ $1.1T|▼ $381B|
 
-Three results stand out. The Medicare offsets are the largest single protection: without them the agenda would add $2.0 trillion. They are also the estimate most in need of independent actuarial review, because their size depends on how Medicare Advantage plans and providers respond: provider participation, hospital finances, and the extra benefits plans now offer. Family take-up is the largest cost uncertainty. And because the Phase II family programs are paced by Phase II revenue, a court loss on the billionaire income tax mostly slows those programs instead of adding to the deficit; the bill also keeps its deferral charge and tax at death if the annual inclusion is struck down (BWDS Sec. 204(f)), and with only that fallback the ten-year effect is $1.5 trillion. Interest rates matter more for the baseline than for this agenda: 0.5 point higher adds $31 billion to the agenda's own interest cost, but $1.9 trillion to the nation's, which is why revenue comes first in the sequence.
+Three results stand out. The Medicare offsets are the largest single protection: without them the agenda would add $2.0 trillion. They are also the estimate most in need of independent actuarial review, because their size depends on how Medicare Advantage plans and providers respond: provider participation, hospital finances, and the extra benefits plans now offer. Family take-up is the largest cost uncertainty. And because the Phase II family programs are paced by Phase II revenue, a court loss on the billionaire income tax mostly slows those programs instead of adding to the deficit; the bill also keeps its deferral charge and tax at death if the annual inclusion is struck down (BWDS Sec. 204(f)), and with only that fallback the ten-year effect is $1.5 trillion. Interest rates matter more for the baseline than for this agenda: 0.5 point higher adds $30 billion to the agenda's own interest cost, but $1.9 trillion to the nation's, which is why revenue comes first in the sequence.
 
 ### Stress Tests of the Model Itself
 
@@ -2154,20 +2153,20 @@ The tests above change one policy line at a time. These change the model's own a
 
 |How the simulation links the lines|10th percentile|Median|90th percentile|
 |---|---|---|---|
-|As used above: revenue lines that depend on enforcement and the courts linked at 0.6, family take-up lines at 0.5|▲ $1.12T|▲ $1.52T|▲ $1.87T|
-|No links: every line varies on its own|▲ $1.19T|▲ $1.52T|▲ $1.84T|
-|Stronger links: 0.9 within the same two groups|▲ $1.08T|▲ $1.53T|▲ $1.89T|
-|Everything goes wrong together: one shared factor (0.5) pushes every cost up and every revenue line down|▲ $582B|▲ $1.51T|▲ $2.31T|
+|As used above: revenue lines that depend on enforcement and the courts linked at 0.6, family take-up lines at 0.5|▲ $1.09T|▲ $1.50T|▲ $1.85T|
+|No links: every line varies on its own|▲ $1.17T|▲ $1.49T|▲ $1.81T|
+|Stronger links: 0.9 within the same two groups|▲ $1.05T|▲ $1.50T|▲ $1.86T|
+|Everything goes wrong together: one shared factor (0.5) pushes every cost up and every revenue line down|▲ $561B|▲ $1.49T|▲ $2.29T|
 
 |If…|Ten-year effect, with interest|Change|
 |---|---|---|
-|Every revenue and savings line comes in 10% below its central estimate|▲ $1.7T|▲ $180B|
+|Every revenue and savings line comes in 10% below its central estimate|▲ $1.6T|▲ $180B|
 |Every revenue and savings line comes in 20% below its central estimate|▲ $1.8T|▲ $360B|
-|Every cost line comes in 20% above its central estimate|▲ $2.1T|▲ $655B|
-|Interest 1.5 points above the assumed rate (5.4%) throughout, the largest of CBO's higher-rate scenarios|▲ $1.6T|▲ $96B|
-|Revenue 20% short and interest at 5.4%, together|▲ $2.0T|▲ $477B|
+|Every cost line comes in 20% above its central estimate|▲ $2.1T|▲ $650B|
+|Interest 1.5 points above the assumed rate (5.4%) throughout, the largest of CBO's higher-rate scenarios|▲ $1.5T|▲ $92B|
+|Revenue 20% short and interest at 5.4%, together|▲ $1.9T|▲ $474B|
 
-How the lines are linked moves the edges of the likely range, not its center: the median stays near ▲ $1.5T in every structure. With no links the range narrows to ▲ $1.2T to ▲ $1.8T; if everything goes wrong together it widens to ▲ $582B to ▲ $2.3T. The model's largest exposure is a broad cost overrun: every cost 20% higher adds $655 billion. A 20% revenue shortfall removes about $443 billion of revenue but adds $360 billion, interest included, because the pay-as-you-go limit slows the Phase II family programs when their revenue falls short. The harshest result in these tests, ▲ $2.3T (the 90th percentile when everything goes wrong together), is below the 2025 tax law's cost in either window.
+How the lines are linked moves the edges of the likely range, not its center: the median stays near ▲ $1.5T in every structure. With no links the range narrows to ▲ $1.2T to ▲ $1.8T; if everything goes wrong together it widens to ▲ $561B to ▲ $2.3T. The model's largest exposure is a broad cost overrun: every cost 20% higher adds $650 billion. A 20% revenue shortfall removes about $443 billion of revenue but adds $360 billion, interest included, because the pay-as-you-go limit slows the Phase II family programs when their revenue falls short. The harshest result in these tests, ▲ $2.3T (the 90th percentile when everything goes wrong together), is below the 2025 tax law's cost in either window.
 
 -----
 
@@ -2175,14 +2174,14 @@ How the lines are linked moves the edges of the likely range, not its center: th
 
 S-6 applies the payroll tax to earnings above $250,000. CBO estimates a policy of this kind at $1,426.8 billion over 2025–2034 [Source 811]; shifted to the agenda's window, it raises about **$1.8 trillion** over FY2030–2039. The Social Security Chief Actuary estimates it closes about 57% of the program's 75-year gap [Source 810]. CRFB, using CBO's projections, put the same policy at about $1.6 trillion over FY2026–2035, closing about 70% of the 75-year shortfall [Source 1019]; the shortfall has since grown, from 3.82% to 4.42% of taxable payroll in the 2026 Trustees Report [Source 936].
 
-The money goes only to the Social Security trust funds and is never used to offset other spending (S-6 Sec. 3). CBO reports trust-fund revenue in the unified budget, so for comparison: counting S-6 there, the agenda's ten-year effect would be ▼ $677B instead of ▲ $1.5T.
+The money goes only to the Social Security trust funds and is never used to offset other spending (S-6 Sec. 3). CBO reports trust-fund revenue in the unified budget, so for comparison: counting S-6 there, the agenda's ten-year effect would be ▼ $702B instead of ▲ $1.5T.
 
 ## Comparison with Other Agendas
 
 |Agenda|Who estimated it|Window|Effect with interest|Range|
 |---|---|---|---|---|
-|This agenda|This review|FY2030–2039|▲ $1.5T|▲ $1.1T to ▲ $1.9T likely; ▼ $1.0T to ▲ $3.5T at the extremes|
-|This agenda, CBO's current window|This review|FY2027–2036|▲ $816B|—|
+|This agenda|This review|FY2030–2039|▲ $1.5T|▲ $1.1T to ▲ $1.8T likely; ▼ $1.0T to ▲ $3.5T at the extremes|
+|This agenda, CBO's current window|This review|FY2027–2036|▲ $793B|—|
 |Public Law 119-21 (enacted 2025)|CBO|FY2025–2034|▲ $4.1T|▲ $3.4T before interest; ▲ $5.0T if its temporary provisions are extended [Sources 804, 805]|
 |Public Law 119-21, moved into this agenda's window|This review, from CBO's estimate|FY2030–2039|▲ $5.0T|▲ $4.0T to ▲ $6.3T at the extremes|
 |2024 Democratic campaign plan (Harris–Walz)|CRFB|FY2026–2035|▲ $3.95T|▲ $0.3T to ▲ $8.3T [Source 929]|
@@ -2248,10 +2247,10 @@ Proposals that work mainly as rules rather than spending — antitrust, fair pri
 
 |Proposal|Long-run fiscal profile|Source|
 |---|---|---|
-|P19 · Universal coverage (Phase III)|Upper bound if enrollment becomes universal: federal cost of $32.6–38.8 trillion over a ten-year period in 2020-era estimates, largely replacing private premiums and out-of-pocket spending; national health expenditure ranges from $0.7 trillion lower to $0.3 trillion higher in 2030 depending on provider payment rates. To be re-estimated before Congress sets the commencement date, including everyone without other coverage from that date (UCT Sec. 101(b)), the payer order and State contributions (Sec. 102), and tested against the financing cases listed under Open Drafting Before Introduction (Part VII).|CBO (2020); Urban Institute (2019); Mercatus Center (2018) [Sources 817, 818, 819]|
+|P19 · Universal coverage (Phase III)|Upper bound if enrollment becomes universal: federal cost of $32.6–38.8 trillion over a ten-year period in 2020-era estimates of single-payer designs, largely replacing private premiums and out-of-pocket spending; national health expenditure ranges from $0.7 trillion lower to $0.3 trillion higher in 2030 depending on provider payment rates. This agenda's design, a Fund beside private and employer plans paid for by a healthcare contribution on all wages at a rate Congress sets (UCT Sec. 303), has no cost estimate yet. It is to be estimated before Congress sets the commencement date, including everyone without other coverage from that date (UCT Sec. 101(b)), the payer order and State contributions (Sec. 102), and tested against the financing cases listed under Open Drafting Before Introduction (Part VII). Each readiness report must also carry the CMS Chief Actuary's 30-year projection, including the case where Congress never answers a financing warning (Sec. 401(a)(5)).|CBO (2020); Urban Institute (2019); Mercatus Center (2018) [Sources 817, 818, 819]|
 |P21 · Social Security Modernization (first stage in S-6, before 2032)|Financed in its own trust-fund ledger: about $1.8 trillion over FY2030–2039, closing about 57% of the 75-year gap.|CBO budget options, Dec. 2024 (Option 62); Social Security Chief Actuary (Sept. 2026) [Sources 811, 810]|
 |P68 · National High-Speed Rail Network (Phase III)|Not yet estimated; to be scored against corridor-level engineering estimates before Phase III.|—|
-|The agenda as a whole|The yearly effect reaches about $247 billion in 2039 (about 0.5% of GDP) and would keep growing after the window unless Phase II revenue is raised. The pay-as-you-go rule holds the Phase II family programs to their revenue; AIPE Fund returns and any added Phase II revenue are the remaining levers.|This review|
+|The agenda as a whole|The yearly effect reaches about $246 billion in 2039 (about 0.5% of GDP) and is still rising. Costs that phase in over the decade grow faster than the revenue that pays for them, the largest being Indian Health Service full funding (about $116 billion a year by 2039), children's investment accounts and the childcare credits, and interest on the added debt compounds. The pay-as-you-go rule holds only the Phase II family programs to their revenue. AIPE Fund returns and added Phase II revenue are the levers named, and neither is sized: the agenda does not yet say how the growth stops after 2039 (Part VII).|This review|
 
 ## Effects on the Economy and on Households
 
@@ -2263,8 +2262,8 @@ The ledger uses conventional scoring, as CBO's cost estimates do: it does not ad
 
 ## Five Conclusions
 
-1. **Its scored first two phases cost less than recent choices.** Their central effect is ▲ $1.5T over ten years with interest. The 2025 tax law adds $4.1 trillion by CBO's count over FY2025–2034, and about $5.0 trillion moved into this agenda's window. All 20,000 simulated outcomes for those lines fall below either figure; the proposals not yet scored are outside the totals.
-2. **It is not deficit-neutral, and the gap grows.** The yearly effect reaches about $247 billion by 2039. Four provisions keep it in check without cutting a benefit — a self-financing paid-leave contribution, two Medicare payment-accuracy offsets, a 23% corporate rate, and a pay-as-you-go limit on the Phase II family programs — and AIPE Fund returns are the next lever.
+1. **Its scored first two phases cost less than recent choices.** Their central effect is ▲ $1.5T over ten years with interest. The 2025 tax law adds $4.1 trillion by CBO's count over FY2025–2034, and about $5.0 trillion moved into this agenda's window. Even with every line at its worst at once they would add $3.5 trillion, still below either figure; the proposals not yet scored are outside the totals.
+2. **It is not deficit-neutral, and the gap grows.** The yearly effect reaches about $246 billion by 2039. Four provisions keep it in check without cutting a benefit — a self-financing paid-leave contribution, two Medicare payment-accuracy offsets, a 23% corporate rate, and a pay-as-you-go limit on the Phase II family programs — and AIPE Fund returns are the next lever. What would stop the growth after 2039 is not yet written (Part VII).
 3. **The revenue side is the largest uncertainty, stated rather than hidden.** The billionaire income tax is counted at a risk-weighted value; if its annual inclusion is struck down and only the bill's fallback survives, the agenda adds $1.5 trillion. If every uncertain revenue line fails, it adds $1.7 trillion.
 4. **Interest rates now matter more than any single proposal.** Rates 0.5 point above CBO's path add $1.9 trillion to the nation's deficits through 2036. That makes the revenue-first sequence a fiscal requirement, not a preference.
 5. **Social Security is financed in its own ledger.** Applying the payroll tax to earnings above $250,000 closes about 57% of the long-range gap [Source 810]; it is never used to offset general spending.
@@ -2329,7 +2328,7 @@ Every figure in this Part is produced by the ARA Fiscal Model. Its files are att
 
 ## Why Durability Is Tested Separately
 
-Part III asks whether each proposal is worth doing. Part VI asks whether the country can afford it. This Part asks the question a serious opponent will ask next: will it hold? A bill that passes and is then struck down, or a reconciliation title that the Senate Parliamentarian removes before the vote, delivers nothing. Durability is this agenda's central claim against its principal comparator, so it is tested here on its own terms.
+Part III asks whether each proposal is worth doing. Part VI asks whether the country can afford it. This Part asks the question a serious opponent will ask next: will it hold? A bill that passes and is then struck down, or a reconciliation title that the Senate Parliamentarian removes before the vote, delivers nothing. Durability is one of this agenda's central claims, so it is tested here on its own terms.
 
 The analysis draws on constitutional research completed in April 2026 across seven doctrinal areas, updated for the Supreme Court decisions issued through the end of the October 2025 Term. It is planning analysis, not a legal opinion: it has not been reviewed by licensed counsel, and every bill requires review by the Office of Legislative Counsel before introduction.
 
@@ -2389,7 +2388,7 @@ The table summarizes each bill. Provision-level analysis, prepared fallbacks, an
 |4 · FSW|Taxing and Spending Powers|Credits and account deposits|Training architecture (procedural)|
 |5 · BWDS|Sixteenth Amendment; excise power|Deemed realization at death (exit-tax analog); interest charge collected at realization; digital levy as a uniform excise|Annual mark-to-market on individuals' unrealized gains (*Moore* reserved; four Justices skeptical)|
 |6 · POHE|Taxing and Spending Powers; Necessary and Proper|Self-executing expansion formula (nondelegation stable)|Coordination with ERISA's remedy provisions (drafting precision, not preemption)|
-|7 · DRDO|Commerce, Spending|Generally applicable fiduciary duties; portability of user-provided data; under-13 protections anchored in existing law|Teen feed protections (opt-in defaults are more defensible than bans; no federal court has upheld a categorical algorithmic-feed ban for minors)|
+|7 · DRDO|Commerce, Spending|Generally applicable fiduciary duties; portability of user-provided data; under-13 protections anchored in existing law; limits on behavioral advertising, which regulate data use rather than message|Teen feed protections (opt-in defaults are more defensible than bans; no federal court has upheld a categorical algorithmic-feed ban for minors); any later limits on the content of truthful advertising to children (Central Hudson; Lorillard)|
 |8 · HCI|Spending; Commerce Clause|Grant preferences well below the coercion threshold (*NFIB*, *Dole*); ownership registry (stronger than the Corporate Transparency Act, upheld in 2025)|Induced state ownership limits must be prospective; foreign-adversary acquisition limits (state analogs remain in litigation)|
 |9 · UCT|Taxing and Spending Powers|Tax-funded coverage with no individual mandate; the healthcare contribution is a tax, so the bill originates in the House|Provider rate-setting and the Medicare participation condition (must not be confiscatory); the State maintenance-of-effort contribution (coercion review under NFIB); ERISA remedy coordination for migrated coverage|
 |10 · AIPE|Taxing and Spending Powers; Necessary and Proper|Public investment fund|Co-investment terms (contract design)|
@@ -2425,6 +2424,7 @@ Some of the largest remaining work is drafting, not constitutional risk. It is l
 - **Healthcare financing estimate.** The UCT Act now sets the financing order (Sec. 301): the healthcare contribution, State contributions, and a Government contribution of such sums as needed carry the guarantee; AIPE returns, BWDS revenue, and the defense reallocation build a reserve and never carry it; and a financing warning brings a vote if general revenue passes a set share of outlays (Sec. 304). The cost estimate made before Congress sets the commencement date (Part VI) should show spending by enrollment cohort, including everyone without other coverage from that date; the contribution's yield at several rates; the effect of the payer order and State contributions; and the Government contribution's share of outlays under weak AIPE returns, an adverse ruling on the BWDS Act, and no defense certification, separately and together. It should also project the Government contribution 10, 20, and 30 years out, including the high-cost case with no response to a financing warning (Sec. 401(a)(5)), and show who pays what during the switch by income, age, employer coverage, and household type, since people who keep a private plan pay the contribution as well as their premium.
 - **The State contribution's legal basis.** The UCT Act asks each State to pay part of the Medicaid and CHIP spending the Fund takes over (Sec. 102(e)), collected like the Medicare Part D State contribution. Before introduction, counsel should settle its constitutional basis, collection by offset, whether the calculation is definite enough, and coercion under NFIB; the bill's notes for counsel set out each question.
 - **Provider access.** The UCT Act measures network adequacy by appointment waits as well as signed agreements (Sec. 202(d)(2)). The readiness reports should test the network for rural hospitals, independent physician practices, behavioral health, specialty care, and providers already at capacity.
+- **The fiscal path after 2039.** The ten-year estimate ends with the yearly effect still rising (Part VI). Before Phase II is enacted, the agenda should show how that growth stops: which revenue grows with the programs, or which programs slow.
 - **Policy choices among the open values.** Of the values the bills leave as [TBD], some are policy choices that belong to the sponsors and Congress, such as tax and contribution rates, eligibility and income lines, benefit levels, and start dates; others are technical or fiscal values. Legislative counsel, the agencies, CBO, and JCT advise on and draft them; the sponsors and Congress decide the policy choices.
 - **First-contract arbitration.** See above; constitutional research comes before the WFA's Sec. 101 is introduced.
 - **Reconciliation fallbacks.** Where a provision is likely to be struck under the Byrd rule (table above), the prepared fallback keeps the funding but not always the original design; each fallback is named in the bill's notes for counsel.
@@ -6525,6 +6525,7 @@ Be it enacted by the Senate and House of Representatives of the United States of
 
 - **Constitutional basis.** Commerce Clause. The principal risk is the First Amendment, concentrated in Title V. Department of Justice Office of Legal Counsel review is recommended before introduction.
 - **Fiduciary framing.** Duties that apply to all covered entities and all data uses avoid the speaker- and content-based restrictions struck in Sorrell v. IMS Health (2011) [Source 205]. The framing has not been tested in court, so no provision may treat identical data uses differently because of who the speaker is or what the message says.
+- **Advertising to minors (Secs. 204, 503–505).** The bill limits behavioral advertising, which is targeted from collected data, and leaves contextual advertising alone, so it regulates data use rather than what an ad may say; keep it neutral as to speaker and message (Sorrell) [Source 205]. Limits on the content of truthful advertising aimed at children, which P42 proposes and this bill does not yet draft, would face Central Hudson's test [Source 1211]: Lorillard struck Massachusetts's ban on smokeless tobacco and cigar advertising within 1,000 feet of schools and playgrounds as broader than needed, although protecting minors was a substantial interest [Source 1212]. Any such title needs findings that build the record of harm and limits drawn to advertising directed at children.
 - **Editorial judgment.** Content curation is protected editorial activity (Moody v. NetChoice, 2024) [Source 231]; the Court left open how far that reaches recommendation systems. Sec. 3(b) keeps the bill on data conduct; avoid any drafting that requires or forbids particular content choices.
 - **Title I · Portability.** Regulation of the user's own data is conduct regulation. The exclusion of inferences and platform products in Sec. 102(c)–(d) keeps it clear of compelled expression (303 Creative v. Elenis, 2023) and within Zauderer and NIFLA for any required disclosure [Sources 234, 235, 240]; do not relax those exclusions.
 - **Title IV · Compensation.** Framed as regulatory pricing for data held as a fiduciary, not as a taking (Ruckelshaus v. Monsanto; Cedar Point Nursery v. Hassid) [Sources 206, 238]; the non-confiscatory rate requirement in 403(b)(3) reflects Hope Natural Gas and Verizon. Training of AI models (401(c)(3)) overlaps pending copyright litigation over training data.
@@ -8068,119 +8069,102 @@ Be it enacted by the Senate and House of Representatives of the United States of
 
 # PART X — The Scoring Methodology
 
-*The rubric used to evaluate every proposal, published so that anyone can check the work.*
+*The method used to evaluate every proposal, published so that anyone can check the work.*
 
 -----
 
 ## Why a Formal Methodology
 
-Most governing agendas publish their proposals. This one also publishes the rubric used to evaluate them, so that readers can inspect the evidence behind each score, challenge the assumptions, and reproduce the results — or apply the same method to other platforms, as the last section of this Part does for Project 2025 and the 2024 Democratic platform.
+Most governing agendas publish their proposals. This one also publishes how it judged them, so that readers can inspect the evidence behind each score, challenge the judgments, and reproduce the results. The reason for every score, with its sources, is in the scoring sheet published with this edition.
 
-Every one of the 112 proposals is scored on three independent axes. Proposal numbers are permanent identifiers and are not reused, so the numbering has gaps. The axes are deliberately orthogonal: each measures something the others do not. Where evidence is ambiguous, the rubric defaults to the lower score — optimism must be substantiated; pessimism does not require justification.
+Every proposal is scored but one: P44, the AI safety and rights framework, is reserved for human drafting and is scored once its text exists. Proposal numbers are permanent identifiers and are not reused, so the numbering has gaps. Where the evidence is ambiguous, the lower score is used: optimism must be substantiated; pessimism does not require justification.
 
-## The Three Axes
+## Two Scores, Never Blended
 
-**GP — Global Precedent**
-Has this policy approach been adopted and rigorously evaluated in comparable nations? GP is backward-looking. It assesses whether we are walking into territory others have successfully mapped, or building from theory. Scored against a defined pool of 16 primary comparator nations (OECD members, GDP/capita ≥ $30,000 PPP, functional welfare state and rule of law), assessed at the point of sustained implementation, not passage.
+Each proposal carries two scores, read side by side and never added together.
 
-**UT — US Transition Difficulty**
-How difficult is the transition from the current US status quo to this policy operating at meaningful scale? Assessed across four sub-dimensions, each of which can independently cap the score: legislative and constitutional feasibility; implementation timeline; US precedent and scaling; and agenda synergy with other proposals. A higher score means a more achievable transition. UT does not measure benefit.
+- **Case strength** asks how strong the case is that a proposal works and can be done. It combines the evidence that it works, the path from here, and legal durability, and it counts the evidence twice.
+- **Agenda fit** asks how much a proposal serves what this agenda values: how much good it does, for how many people, and who gains. Who gains is the agenda's own value, and it is labeled as such.
 
-**B — Benefit Score**
-If the policy achieves its intended outcomes, how significant is the welfare benefit to the broad American population? Assessed conditional on success across population reach, per-beneficiary magnitude, and distributional equity. B is not a probability-weighted expected value — that is the role of UT.
+A proposal can have a strong case and modest fit — a narrow fix that is sure to work — or strong fit and a weaker case: a goal the agenda values whose route is uncertain. Keeping the two apart lets a reader who does not share the agenda's values use case strength alone, since it does not weigh who gains. Cost and drafting readiness are reported beside the scores, not scored: the ten-year effect from Part VI where a line is scored, and whether bill text, executive text or neither exists.
 
-## The Aggregate Formula
+## The Formulas and Bands
 
-Each axis is scored 1–5. The aggregate Priority Score is computed as **(GP + UT + B) ÷ 1.5**, placing the sum of the three axes on a 10-point scale. The minimum possible score is 2.0 (all axes at 1), the maximum 10.0 (all axes at 5), and scores are reported to one decimal place.
+Each of five measures is scored 1–5.
+
+- **Case strength** = (2 × E + T + L) ÷ 2, from 2 to 10, in half points.
+- **Agenda fit** = R + W, from 2 to 10, in whole points.
+
+Scores are read in bands: **Strong**, 8 or more; **Solid**, 7 to under 8; **Mixed**, 5.5 to under 7; **Weak**, below 5.5. Tables show the numbers; the text reads the bands. Proposals one band apart are not ranked against each other.
+
+## The Five Measures
+
+|Measure|Question|Drawn from|
+|---|---|---|
+|**E · Evidence it works**|How good is the evidence that the policy achieves its aim?|The evidence the agenda cites, graded by the tiers below|
+|**T · Path from here**|How hard is it to get from current U.S. law and institutions to the policy working at meaningful scale?|Authority, votes, capacity and time; legal risk is left to L|
+|**L · Legal durability**|How likely is it to survive the courts and the Senate's rules?|Part VII's constitutional profiles, its reconciliation table and each bill's notes for counsel|
+|**R · Reach**|If it works, how much good does it do, and for how many people?|The sources behind each proposal's benefit lines, with no weight for who gains|
+|**W · Who gains**|What share of the benefit reaches lower- and middle-income households?|The same sources, and distributional estimates where they exist|
+
+## The Anchors
+
+|Score|E · Evidence it works|T · Path from here|L · Legal durability|R · Reach|W · Who gains|
+|---|---|---|---|---|---|
+|**5**|Tier A studies, or documented results in several comparable countries or States|Existing authority and capacity; executive action, or a simple majority with a bipartisan record|Settled authority; no serious constitutional or Senate-rule question|Large effect for tens of millions, or transformative for a large group|Most of the benefit reaches the bottom half of incomes|
+|**4**|Tier A in one setting, or Tier B in several|New law with a bipartisan record or a reconciliation path; existing agencies can run it|Minor open questions, flagged for counsel|Large effect for millions, or moderate for tens of millions|Mostly lower and middle incomes|
+|**3**|Tier B in one setting, or mixed results across several|New law on a party-line path, or new capacity built over a few years|A real question under current doctrine, with a prepared fallback (Part VII)|Moderate effect for millions|Broad, roughly in proportion to income|
+|**2**|Tier C only, or a design analogy with no outcome data|Broad new institutions, or 60 Senate votes with no bipartisan record|Serious risk; the fallback is weaker than the original|Modest or narrow|Tilted toward higher incomes|
+|**1**|None, or evidence that it fails|A constitutional amendment, or capacity a decade or more away|Likely struck down or barred under current doctrine|Little measurable benefit|Mostly to the top|
+
+## How the Anchors Are Applied
+
+- **Evidence counts only when the agenda cites it,** so every evidence score can be checked against Part XI. A 4 or 5 needs evidence of results. Adoption elsewhere without measured results is a 3 at most, except for rules whose direct aim is met by their operation — a ban, a disclosure, a price display, a rate cap, a fixed term — where documented operation in several comparable places is a 4. Case studies are Tier C.
+- **The path** runs to the policy working at meaningful scale, not to passage alone. A bipartisan record means votes or sponsors from both parties, or an enacted precedent. Strong organized opposition with no such record is a 2.
+- **Legal durability** is judged on the route the agenda says a proposal must take, such as a statute where a rule alone would not hold. A question flagged for counsel caps the score at 4; moderate or higher exposure under the Byrd rule for the core of a proposal caps it at 3.
+- **Reach** assumes the proposal works and gives no weight to who gains. Institutional reforms whose effect on welfare is indirect score 2 or 3.
+- **Who gains** is 5 where the benefit is targeted below the median income; 4 where it is about equal per person or phases out at higher incomes; 3 where it is roughly proportional to income or cannot be traced to income groups, as with most governance, security and research measures; 2 or 1 where it tilts toward higher incomes. For revenue measures it reflects who pays and where the agenda sends the money.
 
 ## Evidence Quality Tiers
 
-|Tier |Meaning                                                                                                        |
-|-----|---------------------------------------------------------------------------------------------------------------|
-|**A**|High — peer-reviewed longitudinal studies, randomized policy evaluations, CBO-equivalent scoring               |
-|**B**|Moderate — well-documented program reports, controlled comparative analyses, established think-tank evaluations|
-|**C**|Low — case studies, preliminary data, opaque modeling; insufficient to anchor a score above 2                  |
-|**D**|Non-qualifying — opinion, advocacy, anecdote; zero evidentiary weight                                          |
+|Tier|Meaning|
+|---|---|
+|**A**|High — peer-reviewed longitudinal studies, randomized policy evaluations, CBO-equivalent scoring|
+|**B**|Moderate — well-documented program reports, controlled comparative analyses, established think-tank evaluations, working papers with a credible design|
+|**C**|Low — case studies, preliminary data, opaque modeling; on its own, enough for an evidence score of 2 at most|
+|**D**|Non-qualifying — opinion, advocacy, anecdote; no evidentiary weight|
 
-*Calibrated conservatism is the governing principle: where evidence is ambiguous, the rubric defaults to the lower score.*
+*Calibrated conservatism is the governing principle: where evidence is ambiguous, the lower score is used.*
 
-## The Comparator Nation Pool
+## Comparable Democracies
 
-|Tier                              |What It Is                                                                                                                                                                                                                                                                  |
-|----------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|**Tier 1 — Primary Comparators**  |Sixteen nations qualifying on all criteria: Australia, Austria, Belgium, Canada, Denmark, Finland, France, Germany, Ireland, Japan, Netherlands, New Zealand, Norway, Sweden, Switzerland, United Kingdom. Evidence from this pool can anchor a high Global Precedent score.|
-|**Tier 2 — Secondary Comparators**|Eleven high-income democracies with differing institutional contexts: Czech Republic, Estonia, Iceland, Israel, Luxembourg, Portugal, Singapore, Slovakia, Slovenia, South Korea, Spain. Evidence is valid but transferability to the US requires explicit justification.   |
-|**Non-Comparable**                |Authoritarian states, low-income nations, and contexts whose institutional capacity is fundamentally incompatible with the US. Evidence from these contexts may appear as supporting material but cannot anchor a Global Precedent score.                                   |
+Evidence from abroad counts when it comes from a comparable high-income democracy, defined by an outside standard rather than by this agenda: the 38 member countries of the OECD — Australia, Austria, Belgium, Canada, Chile, Colombia, Costa Rica, the Czech Republic, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Iceland, Ireland, Israel, Italy, Japan, Korea, Latvia, Lithuania, Luxembourg, Mexico, the Netherlands, New Zealand, Norway, Poland, Portugal, the Slovak Republic, Slovenia, Spain, Sweden, Switzerland, Türkiye, the United Kingdom and the United States [Source 1210]. Evidence from U.S. States and cities counts fully, and rigorous studies count wherever they were done. The tier of the evidence sets its weight, not the country it comes from, and no country counts for more because of its model of government.
 
-*A policy’s comparator count is assessed at time of meaningful implementation and sustained operation — minimum three years — not at date of passage.*
+## What Depends on Values
 
-## The Per-Axis Rubric
+Case strength does not use the agenda's values; agenda fit does, through who gains. Where the two scores part most — two bands or more apart — the reading turns on those values.
 
-### Global Precedent (GP)
+- **A stronger case than agenda fit:** SAFE Banking Act Adoption (P9); Disruptive Technology Incentive Mechanism Design Act (P10); Debt-Equity Tax Parity Act (P11); Ban Congressional Insider Trading (P37); Higher Standards & Accountability for Officials (P38); Full Financial Transparency for Presidents (P39); Inspector General Independence & Whistleblower Protection Act (P49); Shoreline & Fishery Protection (P63); Strategic Domestic Technology Investment (P64); Modernize Airports & Air Traffic Control (P66); Reduce Military Contractor Dependence (P73); Multilateral Peacekeeping Coalition (P75). Each is well supported and achievable, but its benefit is narrow, diffuse, or not aimed at lower- and middle-income households.
+- **Stronger agenda fit than case:** Antitrust Enforcement & Corporate Accountability (P2); Billionaire Income Tax & Digital Services Levy (P5); Drug Rescheduling & Harm Reduction (P18); Bodily Autonomy Legal Framework (P20); Citizen Data Ownership Laws (P36); Patent Law Reform (P45); Adopt High-Performing Education Systems Model (P57); Strategic Military Workforce Pivot to Infrastructure (P74); National Public Safety & Officer Standards Act (P100); Underbanked Access Pilot Program (P108); IHS Mandatory Funding & Trust Fund Act (P111); MMIW Jurisdictional Restoration & Cold Case Office (P113). Each serves what the agenda values most, but the evidence that it works, the path to it, or its legal footing is weaker.
 
-|Tier                           |Qualifying Criteria                                                                                                                                                                                       |
-|-------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|**5 — Overwhelming Precedent** |At least 75% of Tier 1 comparators have adopted the policy at national scale and sustained it for ten years or longer, OR the approach is an international norm endorsed by OECD, WHO, ILO, or equivalent.|
-|**4 — Strong Precedent**       |Five or more Tier 1 comparators have adopted and sustained the policy, OR two or more with Tier A longitudinal evaluation showing consistent positive outcomes.                                           |
-|**3 — Moderate Precedent**     |Three to four Tier 1 comparators have implemented the policy with generally positive but contested results, OR two or more with Tier B evidence.                                                          |
-|**2 — Emerging Precedent**     |One or two Tier 1 comparators with mixed or early results, OR three or more Tier 2 comparators without clear US applicability.                                                                            |
-|**1 — No Meaningful Precedent**|The policy has not been implemented in any Tier 1 or Tier 2 comparator at scale, or only in non-comparable contexts.                                                                                      |
-
-### US Transition Difficulty (UT)
-
-|Tier                       |Qualifying Criteria                                                                                                                   |
-|---------------------------|--------------------------------------------------------------------------------------------------------------------------------------|
-|**5 — Minimal Difficulty** |Implementation achievable through existing statutory authority or simple-majority legislation; strong, directly relevant US precedent.|
-|**4 — Achievable**         |Implementation feasible under standard majority-governance conditions; no constitutional barriers; political contest is normal-course.|
-|**3 — Moderate Difficulty**|Some friction — agency coordination, state-federal alignment, or limited political headwinds — but no structural blocker.             |
-|**2 — High Difficulty**    |Significant structural barriers: 60-vote Senate threshold, multi-agency coordination, strong organized opposition.                    |
-|**1 — Extreme Difficulty** |Fundamental constitutional, legal, or political barriers making full implementation unlikely even under optimistic conditions.        |
-
-### Societal Benefit (B)
-
-|Tier                       |Qualifying Criteria                                                                                                                                      |
-|---------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------|
-|**5 — Maximal Benefit**    |At least 80% of Americans benefit directly with substantial per-beneficiary improvement; OR the policy is foundational infrastructure enabling much else.|
-|**4 — Substantial Benefit**|60–80% benefit directly with significant improvement, OR 30–60% with transformative per-beneficiary impact.                                              |
-|**3 — Meaningful Benefit** |30–60% benefit directly with meaningful improvement, OR a narrower population with transformative impact; distributional pattern is broadly progressive. |
-|**2 — Limited Benefit**    |10–30% benefit directly with moderate improvement, OR a broader population with modest per-beneficiary impact.                                           |
-|**1 — Narrow Benefit**     |Less than 10% benefit directly, or the policy is primarily institutional with diffuse welfare effects.                                                   |
-
-## Why the Axes Don’t Collapse
-
-The three axes are independent and genuinely orthogonal: each measures something the others do not. GP measures what has happened elsewhere; UT measures how hard it is to make it happen here; B measures what it is worth when it does. The pairwise comparisons each carry analytical weight. GP and UT together make the case that something has worked internationally and can work in the United States. GP and B together make the case that something has worked internationally and delivers real welfare improvement. UT and B together reveal the central policy tension: how difficult is implementation versus how valuable is the outcome. It is deliberate that UT does not measure benefit magnitude — that is the role of B.
+A reader who weighs who gains differently can set agenda fit aside and read case strength alone.
 
 ## Limitations and Intellectual Honesty
 
-A scoring methodology that claims more precision than it possesses is less credible, not more. Five limitations apply:
+A scoring method that claims more precision than it has is less credible, not more. Six limitations apply:
 
-1. **Cross-national comparison is bounded.** Even among Tier 1 comparators, the US differs in ways that affect policy outcomes — federalism and divided government, a healthcare and employment system built around private actors, a history of racial inequity that affects reach and distribution, a campaign-finance system with no close parallel.
-2. **Forward-looking projections carry uncertainty.** UT requires projections about what will happen — a fundamentally uncertain enterprise. UT scores for Phase III proposals fifteen or more years from introduction carry higher uncertainty than scores for Phase I proposals with current modeling available.
-3. **Welfare assessment is not value-neutral.** The B rubric weights distributional progressivity positively — a policy that primarily benefits the wealthy scores lower than one that benefits lower- and middle-income Americans at the same aggregate scale. This reflects the framework’s mission and is a defensible normative choice. Transparency is the answer, not false neutrality.
-4. **The score is not an implementation order.** It compares precedent, transition difficulty, and benefit. When and in what order proposals are pursued is set by the implementation sequence and its dependency gates in Part IV, which also weigh cost and prerequisites.
-
-5. **Interrater variance is real.** Two trained analysts applying this rubric to the same proposal may differ by one point on a single axis, which moves the aggregate score by about 0.7. Score rationale is documented per proposal rather than asserted.
+1. **The scores are the project's own judgments.** They were made with AI assistance and re-read in a second pass against their reasons and sources. Two careful raters could differ by one point on a measure, which moves case strength by half a point (a full point on evidence) and agenda fit by one. Proposals one band apart should be read as tied. The reason and sources for every score are published so that anyone can check or redo them; outside scores are invited and will be reported beside the agenda's own.
+2. **Evidence counts only when it is cited.** A proposal can score low on evidence because the agenda does not yet cite evidence that exists. The re-verification rule below lets a score rise when better evidence is cited and checked.
+3. **Comparison across countries is bounded.** Even among comparable democracies, the United States differs in ways that affect outcomes: federalism and divided government, a health and employment system built around private actors, a history of racial inequity that affects reach and distribution, and a campaign-finance system with no close parallel.
+4. **Forward-looking judgments carry uncertainty.** The path and legal scores are projections, and those for Phase III proposals fifteen or more years out are less certain than those for Phase I.
+5. **Who gains is a value, not a finding.** The agenda gives more weight to benefits that reach lower- and middle-income households. That choice lives in agenda fit alone, where it is labeled. Proposals built on other values, such as smaller government or lower taxes, would score lower on agenda fit by design, not on the evidence.
+6. **The scores are not an implementation order.** When and in what order proposals are pursued is set by the implementation sequence and its dependency gates in Part IV, which also weigh cost and prerequisites.
 
 -----
 
 ## The Re-Verification Rule
 
-Scores are re-examined as the legislative, legal, and administrative landscape changes. A score moves only for one of four reasons: a verified change in a proposal's status, a change in its design, a consolidation with another proposal, or a correction to its evidence. Developments that cannot be verified are recorded but not applied. Every score in Part III is checked programmatically against the aggregate formula.
-
-## The Method Applied to Other Platforms
-
-The same rubric scores the two other governing agendas of the period. For Project 2025 — the agenda of the current administration — US Transition reflects execution: a transition already carried out scores as achieved, and one struck down in court scores as blocked.
-
-|Metric|ARA|Project 2025|DNC 2024 Platform|
-|---|---|---|---|
-|Proposals scored|112|37|34|
-|Avg Global Precedent /5|3.87|1.59|4.59|
-|Avg US Transition /5|3.09|3.92|2.94|
-|Avg Societal Benefit /5|4.13|1.27|4.26|
-|Avg Priority Score /10 (±0.7 between raters)|7.38|4.52|7.86|
-|Proposals scoring 8+|41|0|21|
-
-This is a structured comparative assessment, not a definitive ranking: the platforms differ in scope and specificity, and the same rubric applied to different units of analysis is a comparison, not a measurement. The 2024 Democratic platform averages slightly higher (7.86 vs 7.38), within the method's margin of error, because most of its proposals expand programs that already exist; its lead is in Global Precedent. This agenda covers far more ground (112 proposals to 34) and includes structural reforms that are newer in practice. Project 2025 averages 4.52: most of its clusters lack positive precedent among comparable democracies, and most concentrate benefit narrowly. Full tables are in the companion comparison documents.
+Scores are re-examined as the legislative, legal, and administrative landscape changes. A score moves only for one of five reasons: a verified change in a proposal's status, a change in its design, a consolidation with another proposal, a correction to its evidence, or new evidence that the agenda cites and the source audit has checked. Developments that cannot be verified are recorded but not applied. Every score in Part III is checked programmatically against the formulas.
 
 -----
 
@@ -8188,11 +8172,11 @@ This is a structured comparative assessment, not a definitive ranking: the platf
 
 ## On Sources and Evidence
 
-Where Part X sets out how proposals are scored, this register shows the evidence the scores rest on. Every proposal carries axis-specific source citations in Part V, keyed to the numbered register below.
+Where Part X sets out how proposals are scored, this register shows the evidence the scores rest on. Every scored proposal cites its sources in Part V, paragraph by paragraph, and the scoring sheet published with this edition lists the sources behind each score; all are keyed to the numbered register below.
 
 Every entry carries an evidence-tier rating: **A** authoritative non-partisan, **B** peer-reviewed or major think-tank with documented methodology, **C** use with caution, **D** partisan-aligned outlier cited only with explicit framing. These register tiers rate sources; they are distinct from the evidence-quality tiers used in scoring (Part X).
 
-This register lists the **591 sources cited in this volume**, each by its permanent reference number, title, source type, and evidence tier, grouped by evidence domain. Numbers are never reused, so gaps in the sequence are intentional. The Source Reference Guide lists all 897 numbered sources, including 306 that informed the work without being cited here, and gives each one a link, a summary, and its audit status.
+This register lists the **667 sources cited in this volume**, each by its permanent reference number, title, source type, and evidence tier, grouped by evidence domain. Numbers are never reused, so gaps in the sequence are intentional. The Source Reference Guide lists all 975 numbered sources, including 308 that informed the work without being cited here, and gives each one a link, a summary, and its audit status.
 
 ### 1. Taxation & Fiscal Policy (11 entries)
 
@@ -8223,7 +8207,7 @@ This register lists the **591 sources cited in this volume**, each by its perman
 |334|William G. Gale, Benjamin R. Page, Elena Patel and Joseph Rosenberg (Tax Policy Center and Brookings), "One Big Beautiful Bill? A Preliminary Assessment" (Mar. 23, 2026)|Think Tank|A|
 |337|CRFB, "OBBBA Dynamic Score Comes In at $4.7 Trillion" (Mar. 11, 2026)|Think Tank|A|
 
-### 3. Healthcare & Social Programs (22 entries)
+### 3. Healthcare & Social Programs (21 entries)
 
 |#|Source|Type|Tier|
 |---|---|---|---|
@@ -8236,7 +8220,6 @@ This register lists the **591 sources cited in this volume**, each by its perman
 |45|Pierre Fortin, Luc Godbout & Suzie St-Cerny (2013) — Quebec Universal Childcare|Peer Review|A|
 |46|Baker, Gruber, Milligan (2008, Journal of Political Economy) — Quebec Childcare|Peer Review|A|
 |47|CBO, Estimated Budgetary Effects of Title II, Committee on Education and Labor, H.R. 5376, the Build Back Better Act (Nov. 17, 2021)|Gov/Agency|A|
-|48|Columbia University Center on Poverty and Social Policy (Parolin, Collyer and Curran), "Sixth Child Tax Credit Payment Kept 3.7 Million Children Out of Poverty in December" (2022)|Think Tank|B|
 |49|ACOG, "Abortion Is Essential" (advocacy statement) and Statement on the Decision in Dobbs v. Jackson (June 24, 2022)|NGO/Civil|B|
 |50|Ganatra et al., "Global, regional, and subregional classification of abortions by safety, 2010–14," The Lancet 390(10110): 2372–2381 (2017)|Peer Review|A|
 |51|Endocrine Society, "Transgender Health" position statement (with the May 8, 2024 statement in support of gender-affirming care)|NGO/Civil|B|
@@ -8509,7 +8492,7 @@ This register lists the **591 sources cited in this volume**, each by its perman
 |517|Pisano & Shih, "Producing Prosperity: Why America Needs a Manufacturing Renaissance," Harvard Business Review Press|Mixed|A|
 |519|Germany, Berufsbildungsgesetz (Vocational Training Act, 2005 revision)|Mixed|A|
 
-### 16. Current-Status Sources, 2025–2026 (49 entries, 600–691)
+### 16. Current-Status Sources, 2025–2026 (48 entries, 600–691)
 
 |#|Source|Type|Tier|
 |---|---|---|---|
@@ -8519,7 +8502,6 @@ This register lists the **591 sources cited in this volume**, each by its perman
 |607|Basel Convention Secretariat, "Questions and Answers (Q&A) related to the Ban Amendment"|UN/Intl|A|
 |610|Joint Committee on Taxation, "Estimates of Federal Tax Expenditures for Fiscal Years 2025–2029" (Dec. 3, 2025)|Congress|A|
 |614|OECD, "International community agrees way forward on global minimum tax package" (press release, Jan. 5, 2026)|OECD|A|
-|616|*Moore v. US* (2024)|Mixed|A|
 |617|Treasury, launch of Trump Accounts (July 2026)|Mixed|A|
 |619|CRS IN12684, "Changes to CDC Vaccine Recommendations in 2025 and 2026" (updated July 29, 2026)|Congress|A|
 |621|Georgetown University Center for Children and Families (Kelly Whitener and Hannah Green), "Court Order Presses Pause on New ACIP Committee and Changes to Childhood Vaccination Schedule" (Mar. 31, 2026)|Mixed|B|
@@ -8647,7 +8629,7 @@ Some figures and rulings used in earlier research have since been replaced by ne
 |945|CRFB, "CBO's Medicare Savings Options" (2025)|Think Tank|B|
 |946|CRFB, "CBO's Revenue Savings Options" (Feb. 10, 2025)|Think Tank|B|
 
-### 21. Recent Additions (248 entries, 947–1195)
+### 21. Recent Additions (326 entries, 947–1273)
 
 |#|Source|Type|Tier|
 |---|---|---|---|
@@ -8899,6 +8881,84 @@ Some figures and rulings used in earlier research have since been replaced by ne
 |1193|Benjamin D. Sommers, Katherine Baicker and Arnold M. Epstein, "Mortality and Access to Care among Adults after State Medicaid Expansions," New England Journal of Medicine 367(11): 1025–34 (2012)|Peer Review|A|
 |1194|Centers for Medicare & Medicaid Services, "NHE Fact Sheet" (historical national health expenditures, 2024)|Gov/Agency|A|
 |1195|Congressional Research Service, "The Origination Clause of the U.S. Constitution: Interpretation and Enforcement," R46558 (James V. Saturno, updated Oct. 1, 2024)|Congress|A|
+|1196|Jin Huang, Sondra G. Beverly, Margaret M. Clancy, Mark Schreiner and Michael Sherraden, "A Long-Term Experiment on Child Development Accounts: Update and Impacts of SEED for Oklahoma Kids," CSD Research Report No. 21-07 (Washington University in St. Louis, Center for Social Development, March 2021)|Academic|A|
+|1197|Ian M. McCarthy and Katie Leinenbach, "Survival versus Scale: The Effects of Critical Access Hospital Designation," NBER Working Paper 35876 (2026)|Academic|B|
+|1198|Anil Rupasingha and Julia Cho, "Federal Assistance and Rural Hospital Closings: The Impact of the USDA Community Facilities Program," USDA Economic Research Service, ERR-344 (January 2025)|Gov/Agency|A|
+|1199|Brian J. McCabe and Jennifer A. Heerwig, "Diversifying the Donor Pool: How Did Seattle's Democracy Voucher Program Reshape Participation in Municipal Campaign Finance?" Election Law Journal (2019)|Peer Review|A|
+|1200|University of Washington News, "Seattle democracy vouchers increase donations, number of candidates in city elections" (May 26, 2022), reporting a study by Alan Griffith and Thomas Noonen|Academic|B|
+|1201|U.S. Food and Drug Administration, "Generic Competition and Drug Prices: New Evidence Linking Greater Generic Competition and Lower Generic Drug Prices" (December 2019)|Gov/Agency|A|
+|1202|Matthew D. Hendricks, "Does It Pay to Pay Teachers More? Evidence from Texas," Journal of Public Economics 109 (2014): 50–63|Peer Review|A|
+|1203|Michelle Marcus, "Burying the Lead: Effects of Public Lead Service Line Replacements on Blood Lead Levels and Property Values" (working paper, Vanderbilt University and NBER, Feb. 21, 2023)|Academic|B|
+|1204|Susan J. T. Johnson, "First Contract Arbitration: Effects on Bargaining and Work Stoppages," ILR Review 63, no. 4 (2010): 585–605 (abstract corrected in vol. 64, no. 1)|Peer Review|A|
+|1205|Consumer Financial Protection Bureau, "Arbitration Study: Report to Congress 2015" (March 2015)|Gov/Agency|A|
+|1206|Matthew S. Johnson, "Regulation by Shaming: Deterrence Effects of Publicizing Violations of Workplace Safety and Health Laws," American Economic Review 110, no. 6 (2020): 1866–1904|Peer Review|A|
+|1207|Ben Grunwald and John Rappaport, "The Wandering Officer," Yale Law Journal 129 (2020): 1676–1782|Academic|A|
+|1208|Richard D. Carrizosa, Fabio B. Gaertner and Daniel P. Lynch, "Debt and Taxes? The Effect of Tax Cuts & Jobs Act of 2017 Interest Limitations on Capital Structure," Journal of the American Taxation Association 45, no. 2 (2023)|Peer Review|A|
+|1209|Ali Sanati, "How Does Removing the Tax Benefit of Debt Affect Firms? Evidence From the 2017 US Tax Reform" (working paper, American University), as summarized on the Duke FinReg Blog (Aug. 3, 2021)|Academic|B|
+|1210|OECD, "Members and partners" (oecd.org; the 38 Member countries)|OECD|A|
+|1211|Central Hudson Gas & Electric Corp. v. Public Service Commission of New York, 447 U.S. 557 (1980)|Law/Court|A|
+|1212|Lorillard Tobacco Co. v. Reilly, 533 U.S. 525 (2001)|Law/Court|A|
+|1213|Office of the Surgeon General, Social Media and Youth Mental Health: The U.S. Surgeon General's Advisory (U.S. Department of Health and Human Services, 2023)|Gov/Agency|A|
+|1214|National Academies of Sciences, Engineering, and Medicine, Social Media and Adolescent Health (National Academies Press, 2024; released Dec. 13, 2023)|Peer Review|A|
+|1215|Jonathan S. Hartley, Li Ma, Susan Wachter and Albert Alex Zevelev, "Do Foreign Buyer Taxes Affect House Prices?" (working paper, Oct. 14, 2022; 2023 AEA/ASSA annual meeting)|Academic|B|
+|1216|Zaichao Du, Hua Yin and Lin Zhang, "Foreign buyer taxes and house prices in Canada: A tale of two cities," Journal of Housing Economics 55 (2022), doi 10.1016/j.jhe.2021.101807|Peer Review|A|
+|1217|Joshua Coven, "The Impact of Institutional Investors on Homeownership and Neighborhood Access" (working paper; revise and resubmit, Review of Financial Studies)|Academic|B|
+|1218|City of Vancouver, 2026 Empty Homes Tax Annual Report (2025 vacancy reference year; activity to Nov. 1, 2026)|Gov/Agency|A|
+|1219|Tom Ginsburg and Mila Versteeg, "The Bound Executive: Emergency Powers During the Pandemic," International Journal of Constitutional Law 19(5) (2021) 1498, doi 10.1093/icon/moab059|Peer Review|A|
+|1220|ARTICLE ONE Act, S. 1912, 118th Cong. (introduced June 8, 2023, by Sen. Lee with Sens. Blumenthal, Braun, Crapo, Risch and Murphy)|Congress|A|
+|1221|U.S. House of Representatives, Roll Call 65, H.J.Res. 72 (119th Cong.), relating to the national emergency declared Feb. 1, 2025 (EO 14193), Feb. 11, 2026|Congress|A|
+|1222|Government Accountability Office, Impoundment Control Act: recent decisions (table, June 2025–October 2026)|Gov/Agency|A|
+|1223|Newsom v. Trump, No. 25-3727 (9th Cir. Oct. 23, 2026) (opinion of Sung, J.; Miller, J., concurring; Bennett, J., dissenting)|Law/Court|A|
+|1224|Amanda Y. Agan, Andrew Garin, Dmitri K. Koustas, Alexandre Mas and Crystal S. Yang, "Can You Erase the Mark of a Criminal Record? Labor Market Impacts of Criminal Record Remediation," NBER Working Paper 32394 (2024; published version 2026)|Peer Review|A|
+|1225|J.J. Prescott and Sonja B. Starr, "Expungement of Criminal Convictions: An Empirical Study," Harvard Law Review 133(8) (2020) 2460–2555|Peer Review|A|
+|1226|Cindy Redcross, Megan Millenky, Timothy Rudd and Valerie Levshin, More Than a Job: Final Results from the Evaluation of the Center for Employment Opportunities (CEO) Transitional Jobs Program, OPRE Report 2011-18 (MDRC for HHS, January 2012)|Gov/Agency|A|
+|1227|Christopher J. Mayer and C. Tsuriel Somerville, "Land use regulation and new construction," Regional Science and Urban Economics 30(6) (2000) 639–662|Peer Review|A|
+|1228|Moira O'Neill and Ivy Wang, "How Can Procedural Reform Support Fair Share Housing Production? Assessing the Effects of California's Senate Bill 35," Cityscape 25(2) (2023) 143–170|Peer Review|A|
+|1229|Consumer Financial Protection Bureau (Kenneth P. Brevoort and Michelle Kambara), Data Point: Medical Debt and Credit Scores (May 2014)|Gov/Agency|A|
+|1230|Raymond Kluender, Neale Mahoney, Francis Wong and Wesley Yin, "The Effects of Medical Debt Relief: Evidence from Two Randomized Experiments," Quarterly Journal of Economics 140(2) (2025) 1187–1241, doi 10.1093/qje/qjae045|Peer Review|A|
+|1231|Katrine Jakobsen, Kristian Jakobsen, Henrik Kleven and Gabriel Zucman, "Wealth Taxation and Wealth Accumulation: Theory and Evidence from Denmark," Quarterly Journal of Economics 135(1) (2020) 329–388|Peer Review|A|
+|1232|Marius Brülhart, Jonathan Gruber, Matthias Krapf and Kurt Schmidheiny, "Behavioral Responses to Wealth Taxes: Evidence from Switzerland," American Economic Journal: Economic Policy 14(4) (2022) 111–150|Peer Review|A|
+|1233|OECD, The Role and Design of Net Wealth Taxes in the OECD, OECD Tax Policy Studies No. 26 (2018)|OECD|A|
+|1234|Robin Feldman, "May your drug price be evergreen," Journal of Law and the Biosciences 5(3) (2018) 590–647|Peer Review|A|
+|1235|C. Scott Hemphill and Bhaven N. Sampat, "Evergreening, patent challenges, and effective market life in pharmaceuticals," Journal of Health Economics 31(2) (2012) 327–339|Peer Review|A|
+|1236|Teva Branded Pharmaceutical Products R&D, Inc. v. Amneal Pharmaceuticals of New York, LLC, No. 24-1936 (Fed. Cir. Dec. 20, 2024)|Law/Court|A|
+|1237|Affordable Prescriptions for Patients Act, S. 1041, 119th Cong., as passed by the Senate (July 21, 2026)|Congress|A|
+|1238|Hunt Allcott, Luca Braghieri, Sarah Eichmeyer and Matthew Gentzkow, "The Welfare Effects of Social Media," American Economic Review 110(3) (2020) 629–676|Peer Review|A|
+|1239|Luca Braghieri, Ro'ee Levy and Alexey Makarin, "Social Media and Mental Health," American Economic Review 112(11) (2022) 3660–3693|Peer Review|A|
+|1240|Andrew M. Guess et al., "How do social media feed algorithms affect attitudes and behavior in an election campaign?" Science 381(6656) (2023) 398–404|Peer Review|A|
+|1241|eSafety Commissioner (Australia), Early days, early insights: understanding experiences of social media age restrictions at the three-month follow-up (2026)|Gov/Agency|A|
+|1242|U.S. Senate, motion to concur in the House amendment to S. 2073 with amendment No. 3021 (Kids Online Safety Act and COPPA 2.0), agreed to 91–3, July 30, 2024|Congress|A|
+|1243|U.S. House of Representatives, Roll Call 228, H.R. 7757 (KIDS Act), passed under suspension, June 29, 2026|Congress|A|
+|1244|GAO-24-107352, Transition to Civilian Life: Better Collection and Analysis of Military Service Data Needed to Improve Oversight of the SkillBridge Program (Aug. 22, 2024)|Gov/Agency|A|
+|1245|Joanna C. Schwartz, "Police Indemnification," New York University Law Review 89 (2014) 885|Peer Review|A|
+|1246|Bureau of Justice Statistics, National Law Enforcement Accountability Database (NLEAD)|Gov/Agency|A|
+|1247|Senate amendment No. 813 (Rounds, cosponsored by Tester) to S. 2226, the FY2024 National Defense Authorization Act, adopted 91–7 (July 25, 2023)|Congress|A|
+|1248|Shen v. Commissioner, Florida Department of Agriculture and Consumer Services, No. 23-12737 (11th Cir. Nov. 4, 2025)|Law/Court|A|
+|1249|Maya Rossin-Slater, Christopher J. Ruhm and Jane Waldfogel, "The Effects of California's Paid Family Leave Program on Mothers' Leave-Taking and Subsequent Labor Market Outcomes," Journal of Policy Analysis and Management 32(2) (2013) 224–245|Peer Review|A|
+|1250|Martha J. Bailey, Tanya S. Byker, Elena Patel and Shanthi Ramnath, "The Long-Run Effects of California's Paid Family Leave Act on Women's Careers and Childbearing," American Economic Journal: Economic Policy 17(1) (2025) 401–431|Peer Review|A|
+|1251|Jochen Kluve and Marcus Tamm, "Parental leave regulations, mothers' labor force attachment and fathers' childcare involvement: evidence from a natural experiment," Journal of Population Economics 26(3) (2013) 983–1005|Peer Review|A|
+|1252|CRS R44835, Paid Family and Medical Leave in the United States (updated Sept. 30, 2026)|Congress|A|
+|1253|Will Dobbie, Jacob Goldin and Crystal S. Yang, "The Effects of Pretrial Detention on Conviction, Future Crime, and Employment: Evidence from Randomly Assigned Judges," American Economic Review 108(2) (2018) 201–240|Peer Review|A|
+|1254|New Jersey Judiciary, press release on criminal justice reform results (Apr. 2, 2019)|Gov/Agency|A|
+|1255|New Jersey Judiciary, Criminal Justice Reform: Report to the Governor and the Legislature, 2022–2024|Gov/Agency|A|
+|1256|Samuel Muehlemann and Stefan C. Wolter, "Return on investment of apprenticeship systems for enterprises: Evidence from cost-benefit analyses," IZA Journal of Labor Policy 3:25 (2014)|Peer Review|A|
+|1257|Michael Greenstone, Richard Hornbeck and Enrico Moretti, "Identifying Agglomeration Spillovers: Evidence from Winners and Losers of Large Plant Openings," Journal of Political Economy 118(3) (2010) 536–598|Peer Review|A|
+|1258|No Budget, No Pay Act of 2013, Pub. L. 113-3 (H.R. 325): House Roll Call 30 (2013) and Senate Record Vote 11|Congress|A|
+|1259|Congressional Budget Office, letter to Rep. Jodey Arrington on the economic effects of the 2025 shutdown (Oct. 29, 2025)|Gov/Agency|A|
+|1260|Eric Avis, Claudio Ferraz and Frederico Finan, "Do Government Audits Reduce Corruption? Estimating the Impacts of Exposing Corrupt Politicians," Journal of Political Economy 126(5) (2018) 1912–1964|Peer Review|A|
+|1261|Alexander Dyck, Adair Morse and Luigi Zingales, "Who Blows the Whistle on Corporate Fraud?" Journal of Finance 65(6) (2010) 2213–2253|Peer Review|A|
+|1262|Securing Inspector General Independence Act of 2022, Pub. L. 117-263, div. E, title LII, subtitle A (136 Stat. 3222), as described in CRS IF11546 (updated May 22, 2024)|Congress|A|
+|1263|Storch v. Hegseth, No. 1:25-cv-00415 (ACR) (D.D.C. Sept. 24, 2025), Memorandum Opinion (Doc. 54)|Law/Court|A|
+|1264|Richard Carver and Lisa Handley (eds.), Does Torture Prevention Work? (Liverpool University Press, 2016)|Peer Review|A|
+|1265|DHS Office of Inspector General, OIG-18-67, ICE's Inspections and Monitoring of Detention Facilities Do Not Lead to Sustained Compliance or Systemic Improvements (June 26, 2018)|Gov/Agency|A|
+|1266|Neguse v. U.S. Immigration and Customs Enforcement, No. 25-cv-2463 (JMC) (D.D.C. Dec. 17, 2025), Memorandum Opinion (Doc. 36)|Law/Court|A|
+|1267|Michael J. Malbin, "Small Donor Empowerment Depends on the Details: Comparing Matching Fund Programs in New York and Los Angeles," The Forum 15(2) (2017)|Peer Review|A|
+|1268|Christopher Herbert, Chadwick Reed and Jennifer Shen, Comparison of the Costs of Manufactured and Site-Built Housing (Harvard Joint Center for Housing Studies, July 2023)|Academic|B|
+|1269|Ministry of Agriculture, Forestry and Fisheries (Japan), weekly supermarket rice prices from point-of-sale data (ksppos.pdf, retrieved Dec. 8, 2026)|Gov/Agency|A|
+|1270|Ying Li, Tony Fletcher, Daniel Mucs, Kristin Scott, Christian H. Lindh, Pia Tallving and Kristina Jakobsson, "Half-lives of PFOS, PFHxS and PFOA after end of exposure to contaminated drinking water," Occupational and Environmental Medicine 75(1) (2018) 46–51|Peer Review|A|
+|1271|EPA, proposed rules of May 20, 2026: Rescission of Regulatory Determinations and Removal of Related Provisions for Four PFAS Substances, 91 Fed. Reg. 29413 (FR Doc. 2026-10085), and Extending the Compliance Deadline for the PFOA and PFOS Maximum Contaminant Levels (FR Doc. 2026-10086)|Gov/Agency|A|
+|1272|Federal Trade Commission, press release on the settlement in FTC v. Deere & Co., No. 3:25-cv-50017 (N.D. Ill.) (July 2026)|Gov/Agency|A|
+|1273|Valentina Dimitrova-Grajzl, Peter Grajzl and A. Joseph Guse, "Jurisdiction, Crime, and Development: The Impact of Public Law 280 in Indian Country," Law & Society Review 48(1) (2014) 127–160|Peer Review|A|
 
 *Tier legend: A authoritative non-partisan · B peer-reviewed or major think-tank · C use with caution · D partisan outlier. Tiers for Sources 400–833 were assigned at registration; consultation outputs are rated C and used only with explicit framing.*
 
@@ -8975,16 +9035,19 @@ Some figures and rulings used in earlier research have since been replaced by ne
 |Term|Meaning|
 |---|---|
 |**Advance appropriation**|Funding enacted one fiscal year ahead of when it becomes available, so a program keeps operating if Congress misses a budget deadline.|
+|**Agenda fit**|The second score: how much a proposal serves what this agenda values, from reach (R) and who gains (W); R + W, out of 10 (Part X).|
 |**Anti-commandeering**|The constitutional rule that Congress may not order states or their officers to administer a federal program; it may offer funding conditions instead.|
 |**Apportionment**|The constitutional requirement that a "direct tax" be divided among the states by population — practically impossible for a tax on wealth, which is why tax design matters.|
+|**Bands**|How the scores are read: Strong, 8 or more; Solid, 7 to under 8; Mixed, 5.5 to under 7; Weak, below 5.5. One band apart is not a ranking.|
 |**Baseline**|CBO's projection of spending and revenue under current law, against which proposals are measured. A "current-policy" baseline instead assumes expiring provisions continue.|
 |**Byrd rule**|The Senate rule (2 U.S.C. §644) that lets any senator strike provisions of a reconciliation bill that are extraneous to the budget, most often those whose budget effect is "merely incidental" to their policy effect. Waiving it takes 60 votes.|
 |**Calibrated conservatism**|This agenda's rule for evidence and estimates: where sources diverge, use the lower score, the higher cost, and the lower revenue.|
+|**Case strength**|The first score: how strong the case is that a proposal works and can be done, from the evidence (E, counted twice), the path from here (T) and legal durability (L); (2E + T + L) ÷ 2, out of 10 (Part X).|
 |**CBO / JCT**|The Congressional Budget Office and the Joint Committee on Taxation — Congress's nonpartisan scorekeepers for spending and tax legislation.|
 |**Cloture**|The Senate vote, requiring 60 senators, needed to end debate on most legislation; the filibuster is the use of extended debate to block it.|
 |**Coercion doctrine**|The limit, set in *NFIB v. Sebelius* (2012), on funding conditions so large that a state has no real choice but to accept them.|
 |**Commerce Clause**|Congress's constitutional power to regulate commerce among the states (Art. I, §8, cl. 3).|
-|**Comparator pool**|The sixteen high-income democracies against which Global Precedent is scored (Part X).|
+|**Comparable democracies**|The OECD's 38 member countries, the outside standard this agenda uses for evidence from abroad (Part X).|
 |**Consultation draft**|Bill text offered as a starting point for government-to-government consultation with tribal nations, not to be introduced until they have shaped it (Bill 15).|
 |**Conventional score**|A cost estimate that counts how people respond to a policy but not its effects on the whole economy; CBO's standard practice.|
 |**Conventional vs. dynamic score**|A conventional estimate holds the size of the economy fixed; a dynamic estimate adds feedback from economic growth or contraction.|
@@ -8993,13 +9056,14 @@ Some figures and rulings used in earlier research have since been replaced by ne
 |**Deferral charge**|An interest charge on tax postponed by holding appreciated assets, calculated each year but collected only when the asset is sold, given, or bequeathed.|
 |**Direct spending / discretionary spending**|Direct (mandatory) spending flows automatically under permanent law; discretionary spending must be provided in annual appropriations.|
 |**Elections Clause**|Article I, §4, which lets Congress regulate the times, places, and manner of elections for the House and Senate.|
+|**Evidence it works (E)**|The scoring measure for how good the cited evidence is that a policy achieves its aim (Part X).|
 |**Evidence tiers**|Ratings of source quality: A authoritative non-partisan, B peer-reviewed or major research institution, C use with caution, D partisan outlier (Parts X and XI).|
 |**Executive action**|Policy carried out by the President or agencies under existing law, without new legislation; model texts are in Part VIII.|
 |**FPL**|Federal poverty level — the income guideline used to set eligibility for many programs.|
-|**Global Precedent (GP)**|The first scoring axis: whether a policy has been adopted and sustained in comparable democracies.|
 |**Grant condition**|A requirement a state or other recipient accepts as a term of receiving federal funds.|
 |**Interest arbitration**|A process in which a neutral panel sets the terms of a contract the parties could not agree on.|
 |**Ledger cases**|The three fiscal cases in Part VI: conservative (every cost high and every revenue low), central, and favorable (the reverse). The two outer cases are extremes; the likely range comes from the simulation.|
+|**Legal durability (L)**|The scoring measure for how likely a policy is to survive the courts and the Senate's rules (Part X).|
 |**Likely range**|The range that holds 80 percent of the 20,000 simulated fiscal outcomes in Part VI (10th to 90th percentile).|
 |**Maintenance of effort**|A requirement that a state keep paying part of what it already spends when federal money takes over some of that cost.|
 |**Major questions doctrine**|The rule that agencies need clear congressional authorization for actions of vast economic or political significance; it applies to agencies, not to statutes Congress writes itself.|
@@ -9007,14 +9071,14 @@ Some figures and rulings used in earlier research have since been replaced by ne
 |**Nondelegation**|The principle that Congress may assign authority to agencies only with an "intelligible principle" to guide it.|
 |**Origination Clause**|The rule that bills for raising revenue must start in the House of Representatives (Art. I, §7, cl. 1).|
 |**Parliamentarian**|The Senate's nonpartisan adviser on its rules, including the Byrd rule.|
+|**Path from here (T)**|The scoring measure for how hard it is to get from current U.S. law and institutions to the policy working at scale (Part X).|
 |**Payer of last resort**|A program that pays only after every other source of coverage has paid.|
 |**Phase I / II / III**|The agenda's implementation stages: years 0–5 (foundation), 5–15 (structural expansion), and 15–30 (systemic transformation).|
-|**Priority Score**|A proposal's aggregate score: (GP + UT + B) ÷ 1.5, on a scale from 2.0 to 10.0.|
 |**Public Law 119-21**|The 2025 reconciliation law (often called the One Big Beautiful Bill Act) that enacted much of Project 2025's fiscal program.|
+|**Reach (R)**|The scoring measure for how much good a policy does, and for how many people, if it works (Part X).|
 |**Reconciliation**|A budget procedure that lets the Senate pass budget-related legislation by simple majority, without a filibuster.|
 |**Removal protection**|A statutory limit on the President's power to fire an official; substantially narrowed by *Trump v. Slaughter* (2026).|
 |**Shall-issue**|A licensing system in which officials must issue a license to any applicant who meets objective criteria, with no discretionary judgment.|
-|**Societal Benefit (B)**|The third scoring axis: how many Americans a policy helps, how much, and how equitably.|
 |**Speech or Debate Clause**|Article I, §6, which shields members of Congress from liability for legislative acts and limits the use of those acts as evidence.|
 |**Spending Clause**|Congress's power to tax and spend for the general welfare, including by attaching conditions to federal funds (Art. I, §8, cl. 1).|
 |**SRF**|State Revolving Funds — the federal-state loan programs for drinking water and wastewater infrastructure.|
@@ -9022,7 +9086,7 @@ Some figures and rulings used in earlier research have since been replaced by ne
 |**Taxing Power**|Congress's power to lay and collect taxes (Art. I, §8, cl. 1), the basis for tax-funded programs.|
 |**[TBD]**|A value in bill text — an amount, rate, threshold, or date — to be set by legislative counsel, agency staff, or CBO before introduction.|
 |**Uncertainty rating**|A Low-to-Very-high rating on each fiscal line, covering its data, its model, and how people will respond; adapted from the UK Office for Budget Responsibility.|
-|**US Transition (UT)**|The second scoring axis: how achievable a policy is in the United States from current conditions.|
+|**Who gains (W)**|The scoring measure for how much of a policy's benefit reaches lower- and middle-income households; the agenda's own value, labeled as such (Part X).|
 
 -----
 

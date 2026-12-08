@@ -8,7 +8,7 @@ This agenda began as one person's unedited list. It opened: *"I keep seeing peop
 
 1. **Write your own list first, before any AI.** What's wrong, and what you'd do about it, in your own words, as rough as it comes out. Save it unedited. It's your starting point and proof the vision is yours. *(The white paper, section 2.)*
 2. **Name what everything rests on.** A few pillars or principles that every proposal must serve. Here that's healthcare, education and infrastructure, and six commitments, each with a stated limit. *(Agenda, Parts I and II.)*
-3. **Fix your scoring rubric before you score anything, and publish it.** Here it's three axes: has it worked elsewhere, how hard is the transition, and how much does it help. When the evidence is unclear, take the lower score. *(Part X; scoring records in the Build Kit, `rescore3b.json`.)*
+3. **Fix your scoring method before you score anything, and publish it.** Here it's five measures with written anchors: does it work, how hard is the path from here, will it hold up in court, how many people does it reach, and who gains. The first three make one score and the last two another, kept apart so your values stay visible. When the evidence is unclear, take the lower score. *(Part X; the Scoring Sheet; the scoring record in the Build Kit, `scoring/`.)*
 4. **Score every idea and let some die.** Ideas from the original list were cut, merged or rebuilt when the evidence or the law didn't hold up. Some favorites scored low and stayed low.
 5. **Write it as law, and let the law change the design.** Bill text, or executive orders where no new law is needed. Mark every amount you can't responsibly set as [TBD] for counsel. Legal reality changed real proposals here: a wealth tax became an income tax on gains after *Moore v. United States*, and a gun license became a shall-issue certificate with no registry. *(Parts VIII, IX; Part VII for the legal review.)*
 6. **Put it in order.** What has to happen before what? Sequence is part of the policy, not decoration. *(Part IV.)*
@@ -29,16 +29,16 @@ This agenda began as one person's unedited list. It opened: *"I keep seeing peop
 
 ## Scaling it down
 
-You don't need 270 pages. For a city council, school board or state house race:
+You don't need 278 pages. For a city council, school board or state house race:
 
-- Steps 1–4 and 8 matter at any size. A ten-proposal platform with a published rubric and checked sources is more credible than a hundred unchecked ones.
+- Steps 1–4 and 8 matter at any size. A ten-proposal platform with a published scoring method and checked sources is more credible than a hundred unchecked ones.
 - For step 5, find the ordinance or state statute you'd change, and say how.
 - For step 7, your city or state budget office publishes the figures you need.
 - Borrow freely. Any proposal here can be adapted to your level, and nobody needs to be asked.
 
 ## Starting
 
-Tell your AI: *"Read BUILD_YOUR_OWN.md in github.com/RDNCforAmerica/RDNC. Help me build a platform for [office] in [place], following its order and its rules. Here's my list."* Then give it your list.
+Tell your AI: *"Read BUILD_YOUR_OWN.md in github.com/RDNCforAmerica/RDNC. Help me build a platform for [office] in [place], following its order and its rules. Here's my list."* Then give it your list. The full agenda is long; if your AI cuts it short, the bill text and its legal review are also in `The American Renewal Agenda - Bills and Legal Review.md`.
 
 Your platform doesn't have to agree with this one. If the method produces something better, or something opposite, it's working.
 
