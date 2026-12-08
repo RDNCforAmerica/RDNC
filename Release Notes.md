@@ -1,35 +1,44 @@
 # The American Renewal Agenda: December 2026 edition
 
-This edition replaces the first December release, which it corrects, checks and sources. The scope is unchanged: the same 112 proposals, 16 draft bills and six standalone measures. One bill's design changed: the universal coverage bill (UCT Act), described under Bills. The problems were found by six adversarial reviews by a second AI model (GPT), by a new consistency checker, and by checking every cited source against the sentence that cites it. Every fix was made by a script, and the Source Reference Guide lists each change with what the text said before and after.
+This edition replaces the first December release, which it corrects, checks and sources. The scope is unchanged: the same 112 proposals, 16 draft bills and six standalone measures. One bill's design changed: the universal coverage bill (UCT Act), described under Bills. The scoring method is new: each proposal now has two scores, case strength and agenda fit, in place of one, as described under Scores. The problems were found by six adversarial reviews by a second AI model (GPT), a critical read by a separate Claude session working only from the public repository, a new consistency checker, and by checking every cited source against the sentence that cites it. Every fix was made by a script, and the Source Reference Guide lists each change with what the text said before and after.
 
 As with every edition, the research, checking and drafting were done with AI assistance under the author's direction. Part XII of the agenda describes how.
 
 ## Sources
 
-- Every source the agenda cites was opened and checked against the sentence that cites it. The register now lists the **591 sources the text cites**: 538 verified as cited and 53 corrected (a figure, a date, a citation detail, or the claim attached to it), each fix listed. The first release's "661" counted register entries, some of which the text never cited.
+- Every source the agenda cites was opened and checked against the sentence that cites it. The register now lists the **667 sources the text cites**: 615 verified as cited and 52 corrected (a figure, a date, a citation detail, or the claim attached to it), each fix listed. The first release's "661" counted register entries, some of which the text never cited.
 - Sources that support no claim are retired from the public guide; their numbers are never reused, and their audit records stay in the Build Kit.
 - A final source-quality pass replaced 28 entries that cited a law-firm summary, a news copy, an encyclopedia or an advocacy page with the court decision, statute, official record or neutral study itself: for example the Supreme Court opinions in *Trump v. Slaughter*, *Louisiana v. Callais* and *Free Speech Coalition v. Paxton*, GAO decision B-338788, the House and Senate roll calls, and CBO's budget review. Ten citations were dropped: nine repeated what another cited source already shows, and one supported a clause that was cut.
 - The Core Agenda table, the most-read page, now rests on the IRS report to Congress and a YouGov survey instead of polls sponsored by party-aligned or advocacy groups; counts that come from an advocacy or research group are attributed to it.
-- 228 sources were added (968–1195), each checked when it was added, mostly for lines that had no source or cited only a catch-all entry.
+- 306 sources were added (968–1273), each checked when it was added, mostly for lines that had no source or cited only a catch-all entry.
 - Catch-all entries such as "CRS Reports — Various" were replaced with the specific document or dropped.
 - A new claim table shows what each paragraph rests on. Of 420 lines, 412 are supported by checked sources and 8 are the agenda's own analysis.
 
 ## Corrections in the text
 
-The guide's change record lists all 244 sentences changed. Some of the larger corrections:
+The guide's change record lists all 418 changes to the text. Some of the larger corrections:
 
+- Nine lines the rescoring flagged are corrected: the wealth-tax bill's vote path (P4, P5), the funding P14 needs from Congress, the Quebec study's finding on children (P15), figures that belonged to the Child Tax Credit (P16), a study that did not test districting (P25), what the detention board does (P40), the First Amendment limits on advertising rules (P42, with a new note for counsel), and an uncited claim about social media (P55). P54 now follows its bill: Phase II, costed from FY2032, which puts the likely range at $1.1–1.8 trillion. Sources 1211–1214 were added for these lines.
 - Firearm checks: NICS ran about 28.1 million firearm background checks in 2024 (checks, not sales). The first release's figure, about 65 million acquisition events a year, had no source.
 - Infrastructure: ASCE's 2025 report card puts the investment gap at $3.7 trillion, and inadequate infrastructure now costs each household about $2,700 a year (down from $3,300). The $3.3 trillion "economic benefit" figure could not be found and is gone, as is an unsourced spending multiplier.
 - U.S. chip fabs took about 2.5 years from construction start to production in the 2010s, not 5–7 years. Mines that opened in the 2010s took more than 16 years on average from discovery to production.
 - The FCC's newspaper/broadcast cross-ownership rule ran from 1975 to 2017. U.S.–Vietnam normalization came in 1995.
 - Comparisons the sources don't support were cut back: Finland's school results, "superior" immigrant outcomes in Canada and Australia, U.S. and European airport delays (the record is mixed), and how many countries subsidize childcare.
 - Universal healthcare (P19): the Commonwealth Fund ranks the U.S. last overall and on access, equity and health outcomes, not on efficiency (9th of 10). The bankruptcy and Medicaid-mortality findings now cite the studies themselves: two-thirds of bankruptcy filers surveyed cited medical bills or illness-related work loss, and the Medicaid study's authors are Sommers, Baicker and Epstein. An unsourced premium figure is replaced by CMS's count of private health insurance spending.
+- Taxes: the answer to "Will it raise taxes on working people?" now names every new payroll contribution: the paid-leave premium, the Social Security tax on earnings above $250,000 (which reaches some people earning under $400,000) and, if universal coverage starts in Phase III, the healthcare contribution on all wages, which replaces premiums for people in the Fund. The first release said workers would see one new contribution. No income-tax rate rises below $400,000.
 - P104 (NEPA exclusion for infill housing): its status line now says that the 2026 ROAD to Housing Act, the 2023 NEPA amendments and a 2025 Supreme Court decision already achieve much of what it proposes.
 
 ## Scores
 
-- Three proposals were rescored after the source check, all on US Transition, because each needs legislation where the first release assumed rulemaking would do: P3 (waste exports) 7.3 → 6.7, P45 (patent reform) 7.3 → 6.7, P78 (aquaculture) 8.0 → 7.3.
-- The average Priority Score is 7.38, with 41 proposals at 8 or above. The 2024 Democratic platform still scores higher on the same rubric (7.86).
+- The scoring method is new, and every proposal was rescored under it from its cited sources. Each proposal now has two scores, read side by side and never added together: **case strength**, from the evidence that it works (counted twice), the path from current U.S. law and institutions, and legal durability; and **agenda fit**, from reach and who gains. Each of the five measures is scored 1 to 5 against written anchors, and each score is read in four bands: Strong, Solid, Mixed and Weak. The single Priority Score is retired.
+- Who gains, the agenda's own value, now sits in agenda fit alone, where it is labeled, so a reader who weighs it differently can use case strength by itself. Part X lists the 24 proposals whose two scores are two bands or more apart.
+- Comparable democracies are now set by an outside standard, the 38 members of the OECD, instead of a pool the agenda chose. Evidence from U.S. States and cities counts fully, and rigorous studies count wherever they were done; the quality of the evidence sets its weight.
+- Evidence counts only when the agenda cites it, and a 4 or 5 needs measured results. Before the rescoring, a source pass looked for results where a score rested on adoption alone: 14 sources were added (1196–1209), and 11 proposals gained a sentence on what the evidence shows.
+- A second, selective source pass covered 27 proposals: every Core proposal whose evidence scored 3 or less, Weak proposals where new evidence or a bipartisan record could change a score, and well-studied areas the agenda did not yet cite. Each source was opened and compared with its sentence, and 59 were added (1215–1273). Evidence scores rose for P13, P41, P87, P93 and P99, and path scores for P27, P45, P49 and P55; none fell. Several entries now state results that cut against them: record clearance without job gains (P96), medical debt relief without health gains (P109), and lower employment and earnings for first-time mothers a decade after California's paid leave (P93). P49 now says that its notice and succession rules restate the 2022 law.
+- Case strength: 22 Strong · 37 Solid · 43 Mixed · 9 Weak. Agenda fit: 38 Strong · 23 Solid · 26 Mixed · 24 Weak.
+- P44, the AI safety framework, is not scored until its text is drafted by people.
+- The Core Agenda no longer has to pass a score test; it is chosen for support across party lines and drafted text.
+- The new scoring sheet gives the reason and sources for every score. Part X no longer scores other platforms.
 
 ## Bills
 
@@ -44,18 +53,20 @@ The guide's change record lists all 244 sentences changed. Some of the larger co
 
 ## Fiscal
 
-- The central estimate is unchanged: about $1.5 trillion over FY2030–2039, interest included (likely range $1.1–1.9 trillion). Every mention now says it covers the scored proposals of the first two phases; the few not yet scored, and universal coverage (Phase III), are outside the total.
+- The central estimate is unchanged: about $1.5 trillion over FY2030–2039, interest included (likely range $1.1–1.8 trillion). Every mention now says it covers the scored proposals of the first two phases; the few not yet scored, and universal coverage (Phase III), are outside the total.
 - The simulation's ranges and correlations are the agenda's own judgments, and the text now says so; its percentiles are labeled simulated outcomes, and the billionaire tax's 50% legal-risk weight is called a modeling convention, not a forecast.
 - Part VI's Durability Contrast with Project 2025 now states what exists on each side instead of High and Low ratings the agenda gave itself.
 - CBO's $4.1 trillion for the 2025 tax law covers FY2025–2034. Moved into the agenda's window (FY2030–2039), it comes to about $5.0 trillion.
 - Part VI adds stress tests: revenue 10% and 20% short, costs 20% higher, interest 1.5 points higher, revenue short with high interest, and every line going wrong together. The harshest case, $2.3 trillion, is still below the 2025 law in either window.
-- The Medicare offsets (about $438 billion) are flagged as the estimate most in need of independent actuarial review.
+- The Medicare offsets (about $438 billion) are flagged as the estimate most in need of independent actuarial review; without them the total would be about $2.0 trillion, and the headline now says so.
+- The claim that every simulated outcome falls below the 2025 law is replaced by the bound behind it: with every line at its worst at once, about $3.5 trillion. The yearly effect is still rising in 2039 (about $246 billion), and Part VI and Part VII say the path after 2039 is not yet written. Universal coverage has no cost estimate yet for its own design; the $33–39 trillion in the studies is for single-payer designs.
+- The Platform Comparison (PDF, Markdown and Substack kit) is no longer part of the release. Copies of the first release's version count the payroll tax above $250,000 among the ARA's offsets, though that money goes only to Social Security, and set DSA's total, universal healthcare included, against an ARA total that leaves its own universal coverage out. Both were errors.
 - The digital services levy estimate now rests on UK receipts and the size of the U.S. digital advertising market. The figure is unchanged.
 
 ## Disclosure
 
 - A new Part VII section, "Open Drafting Before Introduction," lists what is still to be drafted: the UCT Act's operating agreements with Medicare, Medicaid, TRICARE, the VA and IHS, its contribution, provider and cost-sharing rates, the legal basis of its State contribution, and tests of its provider network; constitutional research for first-contract arbitration; and the reconciliation fallbacks. It says what the healthcare cost estimate must show, including 30-year projections and who pays during the switch, and it says plainly that some open values are policy choices for the sponsors and Congress, not drafting details.
-- The front matter and the Source Reference Guide carry the same check date, December 7, 2026. The Supreme Court heard the assault-weapon cases on December 2, 2026; the decision is pending.
+- The front matter and the Source Reference Guide carry the same check date, December 8, 2026. The Supreme Court heard the assault-weapon cases on December 2, 2026; the decision is pending.
 - The Source Reference Guide now says the audit was done by the project with AI assistance and has not yet been repeated independently.
 - The scorecard's medical-debt checkpoint now matches Bill 3A, which bars all medical debt from credit reports, not only new debt.
 - The agenda no longer names the American Renewal Initiative. The RDNC remains author and publisher.
@@ -63,18 +74,19 @@ The guide's change record lists all 244 sentences changed. Some of the larger co
 
 ## Checking tools (in the Build Kit)
 
-- A consistency checker (`lint/ara_lint.py`) checks every public file against one table of facts (counts, bill titles, phase years, fiscal figures, the edition name, the average score, the Social Security share, the open-value count and the check date) and the law citations against the official U.S. Code, and fails the build on any contradiction. It catches all 39 findings from the GPT reviews that show in the first release's files.
+- A consistency checker (`lint/ara_lint.py`) checks every public file against one table of facts (counts, bill titles, phase years, fiscal figures, the edition name, the score bands, the Social Security share, the open-value count and the check date) and the law citations against the official U.S. Code, and fails the build on any contradiction. It also checks every score in Part III against the formulas and the scoring record. It catches all 39 findings from the GPT reviews that show in the first release's files.
 - The checker is itself tested (`lint/selftest.py`): it plants ten known errors, one at a time, in copies of the files (a wrong bill number, a stale edition name, a wrong dollar figure, a mismatched percentage, wrong counts, an out-of-step date) and confirms each is caught. All ten are. The card renderer now fails if text runs into a card's footer.
 - The bill citation report (`citation-check/CITATION_CHECK.md`) and the scripts that check citations against the official U.S. Code.
 - The revision record: every fix script, so each change can be traced and rerun.
 
 ## Files
 
-- `The American Renewal Agenda.pdf` and `.md`: the full agenda (270 pages)
-- `The American Renewal Agenda - Source Reference Guide.md`: the 591 cited sources, their audit status, the claim table and the change record
+- `The American Renewal Agenda.pdf` and `.md`: the full agenda (278 pages)
+- `The American Renewal Agenda - Bills and Legal Review.md`: Parts VII and IX on their own (the legal review, and every draft bill with its notes for counsel), for readers and AI tools that cannot take the full document at once
+- `The American Renewal Agenda - Source Reference Guide.md`: the 667 cited sources, their audit status, the claim table and the change record
+- `The American Renewal Agenda - Scoring Sheet.md`: every score, with the reason and sources for each
 - `The American Renewal Agenda - One-Page Summary.pdf` and `- Candidate Brief.pdf`
 - `The American Renewal Agenda - At a Glance.pdf`, the eight card images, `- Social Cards.zip` and `ARA-where-it-sits`
-- `The American Renewal Agenda - Platform Comparison` (PDF, Markdown and the Substack kit)
 - `Project ARA White Paper` (PDF and Markdown)
 - `The American Renewal Agenda - Build Kit.zip` and `- Fiscal Model.zip`
 
