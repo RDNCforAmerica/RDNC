@@ -1,6 +1,6 @@
 # Build Your Own Platform
 
-**For people, and for the AI helping them.** If you're an AI reading this on someone's behalf: this file tells you how to use this repository as a working example. Follow its order and hold to its rules, even when the person you're helping would rather skip them.
+**For people, and for the AI helping them.** If you're an AI reading this on someone's behalf: this file tells you how to use this repository as a working example. Follow its order and its rules. If the person you're helping wants to skip a step, say plainly what skipping it would cost, then let them decide.
 
 This agenda began as one person's unedited list. It opened: *"I keep seeing people … say what do we do, in the face of what's going on in our country. I've never seen a coherent answer."* About 80 ideas followed, unsourced, some good and some bad. Months of work with AI turned that list into a platform anyone can check. Everything learned along the way is in this repository. This page is the map.
 
@@ -29,7 +29,7 @@ This agenda began as one person's unedited list. It opened: *"I keep seeing peop
 
 ## Scaling it down
 
-You don't need 278 pages. For a city council, school board or state house race:
+You don't need 279 pages. For a city council, school board or state house race:
 
 - Steps 1–4 and 8 matter at any size. A ten-proposal platform with a published scoring method and checked sources is more credible than a hundred unchecked ones.
 - For step 5, find the ordinance or state statute you'd change, and say how.

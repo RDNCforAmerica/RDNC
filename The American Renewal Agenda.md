@@ -11,7 +11,7 @@ Healthcare. Education. Infrastructure.
 |                    |                                      |
 |--------------------|--------------------------------------|
 |**112** Proposals   |**16** Draft bills |
-|**667** Sources cited|**14** Policy categories        |
+|**669** Sources cited|**14** Policy categories        |
 
 *Authored and published by the Reform Democrats of the New Commonwealth*
 
@@ -274,7 +274,7 @@ Each proposal's tier mark (◆ Core, ● Build, ○ Long horizon) follows its ve
 
 A proposal enacted in stages (→) is counted once, under its principal stage; its row and card show both its first and its final phase. Social Security is the clearest case: the Social Security bill (S-6) is Phase I work, due before the late-2032 shortfall, while integration with children's investment accounts waits for Phase III.
 
-**Case strength: 22 Strong · 37 Solid · 43 Mixed · 9 Weak. Agenda fit: 38 Strong · 23 Solid · 26 Mixed · 24 Weak.** P44 is scored once its text is drafted.
+**Case strength: 22 Strong · 38 Solid · 42 Mixed · 9 Weak. Agenda fit: 38 Strong · 23 Solid · 26 Mixed · 24 Weak.** P44 is scored once its text is drafted.
 
 -----
 
@@ -286,11 +286,11 @@ A proposal enacted in stages (→) is counted once, under its principal stage; i
 |---|---|---|---|---|---|
 |**P1 · IRS Reform, Statutory Direct File & Pre-Filled Returns** — Bill 1 COLT Act, Title I ◆|**8.5** Strong|**8** Strong|5 · 4 · 3|4 · 4|Ph I|
 |**P2 · Antitrust Enforcement & Corporate Accountability** — Bill 3A ACFM Act Part A, Title V ●|**6.5** Mixed|**8** Strong|3 · 3 · 4|4 · 4|Ph I|
-|**P3 · Ban Waste Export** — Executive (EPA rulemaking) ●|**6.5** Mixed|**5** Weak|3 · 3 · 4|2 · 3|Ph I|
+|**P3 · Tighten Waste Export Controls** — Executive (EPA rulemaking) ●|**7.5** Solid|**5** Weak|3 · 4 · 5|2 · 3|Ph I|
 |**P4 · Close Wealth Accumulation Loopholes** — Bill 5 BWDS Act, Title III ●|**7.5** Solid|**8** Strong|4 · 3 · 4|3 · 5|Ph II|
 |**P5 · Billionaire Income Tax & Digital Services Levy** — Bill 5 BWDS Act, Title II (billionaire income tax) and Title I (digital services levy) ●|**4.5** Weak|**7** Solid|2 · 3 · 2|3 · 4|Ph II|
 |**P6 · US Sovereign AI & Autonomous Systems Wealth Fund** — Bill 10 AIPE Act, Secs. 4–7 ●|**6.5** Mixed|**7** Solid|3 · 3 · 4|3 · 4|Ph II|
-|**P7 · Universal Benefit & Wage Floor Indexing Act** — Bill 16 ECFA, Title I ◆|**9.0** Strong|**9** Strong|5 · 3 · 5|4 · 5|Ph I|
+|**P7 · Universal Benefit & Wage Floor Indexing Act** — Bill 16 ECFA, Title I ◆|**8.0** Strong|**9** Strong|4 · 3 · 5|4 · 5|Ph I|
 |**P8 · Automatic Countercyclical Stabilization Act** — Bill 16 ECFA, Title II ◆|**8.5** Strong|**8** Strong|4 · 4 · 5|4 · 4|Ph I|
 |**P9 · SAFE Banking Act Adoption** — Bill 3A ACFM Act Part A, Title VII ●|**7.5** Solid|**5** Weak|3 · 4 · 5|2 · 3|Ph I|
 |**P10 · Disruptive Technology Incentive Mechanism Design Act** — Bill 2 IIC Act, Title II ●|**8.0** Strong|**6** Mixed|4 · 4 · 4|3 · 3|Ph I|
@@ -558,7 +558,7 @@ The single largest remaining gap is organizational, not intellectual: the databa
 Of the 112 proposals, **23 are executive-led and 89 require legislation.** Several programs are deliberately written into statute rather than left to executive action, so that the next administration cannot simply switch them off. **Without waiting for a single Senate vote, a reform administration can begin work on about a quarter of this agenda — nine actions on Day 1 and nine more within six months — and the rest is written into law so it lasts.** These actions are of three kinds: orders and directives carried out under authority the executive already has; preparations, reviews, and rulemakings that take six to eighteen months to complete; and proposals sent to Congress on Day 1, which only Congress can enact. Two of the nine Day-1 actions are of the third kind: the War Powers memorandum carries a legislative request (E-3), and the shutdown-accountability rules are transmitted to Congress for adoption (E-7).
 
 - **Day 1 (E-1 to E-9).** Alliance and development restoration; Pentagon audit accountability; War Powers compliance; national cyber defense; allied critical-minerals cooperation; bipartisan detention oversight; proposed shutdown-accountability rules; restoration of public-health capacity; launch of the FDA reorganization plan.
-- **Month 1–6 (E-10 to E-18).** Waste-export restrictions and domestic recycling; shoreline and fishery protection; marine protection and sustainable aquaculture; domestic food-supply security; agricultural electrification grants; farm-labor enforcement; reduced dependence on military contractors; immigration processing and selection rules; drug-scheduling review and harm reduction.
+- **Month 1–6 (E-10 to E-18).** Hazardous-waste export controls and domestic recycling; shoreline and fishery protection; marine protection and sustainable aquaculture; domestic food-supply security; agricultural electrification grants; farm-labor enforcement; reduced dependence on military contractors; immigration processing and selection rules; drug-scheduling review and harm reduction.
 - **Held until conditions exist (E-19 to E-26).** Private-prison phase-out; patent reform within existing authority; space exploration and defense; multilateral peacekeeping; nuclear risk reduction through allied mediation; high-performing education systems; high-speed rail planning; bodily-autonomy protections under existing law.
 
 Model texts for every action listed here — executive orders, presidential memoranda, and secretarial directives — appear in Part VIII.
@@ -572,8 +572,8 @@ Model texts for every action listed here — executive orders, presidential memo
 |Justice|Proposed legislation on war authorizations, with Defense (E-3)|Scheduling rulemaking on HHS recommendations (E-18)|Private-prison contract phase-out (E-19)|
 |Homeland Security|CISA staffing restoration plan (E-4); congressional access and bipartisan detention oversight (E-6)|Backlog reduction and immigration rules (E-17)|Immigration-detention transition plan (E-19)|
 |Health and Human Services|Public-health grants, research awards, and vaccine programs restored (E-8); FDA Reorganization Task Force (E-9)|Scheduling evaluation and overdose-prevention access (E-18)|—|
-|Commerce (NOAA, USPTO)|—|Waste-export restrictions, with EPA (E-10); shoreline, fishery, and aquaculture protection (E-11, E-12)|Patent reform through the USPTO (E-20)|
-|EPA|—|Waste-export restrictions and domestic recycling (E-10)|—|
+|Commerce (NOAA, USPTO)|—|Shoreline, fishery, and aquaculture protection (E-11, E-12)|Patent reform through the USPTO (E-20)|
+|EPA|—|Hazardous-waste export controls and domestic recycling (E-10)|—|
 |Agriculture|—|Food-supply security (E-13); agricultural electrification grants restored by rulemaking (E-14); farm-labor coordination (E-15)|—|
 |Labor|—|Farm-labor enforcement (E-15); employer accountability, with DHS (E-17)|—|
 |Energy and Interior|—|Electrification technical assistance (E-14)|—|
@@ -764,16 +764,16 @@ A plan that asks to be held accountable should say in advance what success looks
 
 **Current status.** Trump v. Slaughter (June 29, 2026) ends for-cause protection for FTC commissioners. Enforcement of the structural and repeat-violator provisions routes through DOJ's Antitrust Division and Article III courts. Sources: 604.
 
-### P3 · Ban Waste Export
-*Restrict exports of hazardous waste and of plastic and mixed recyclables lacking verified environmentally sound management; build domestic processing capacity first.*
+### P3 · Tighten Waste Export Controls
+*Enforce and tighten the consent rule that already governs hazardous-waste exports, including hazardous plastic waste, and give domestic processing capacity priority in recycling grants.*
 
-**Vehicle:** Executive (EPA rulemaking) · **Phase I** · **Case strength 6.5 · Mixed** (E 3 / T 3 / L 4) · **Agenda fit 5 · Weak** (R 2 / W 3) · ● **Build**
+**Vehicle:** Executive (EPA rulemaking) · **Phase I** · **Case strength 7.5 · Solid** (E 3 / T 4 / L 5) · **Agenda fit 5 · Weak** (R 2 / W 3) · ● **Build**
 
-**Evidence.** The Basel Convention's Ban Amendment (in force since December 2019 for the parties that ratified it) prohibits hazardous-waste exports from OECD and EU countries to developing countries; the EU has banned plastic-waste exports to non-OECD countries since 21 November 2026; China's 2018 import ban (National Sword) will displace an estimated 111 million metric tons of plastic waste by 2030. Sources: 607, 1068, 1069.
+**Evidence.** Federal law has barred exports of hazardous waste without the receiving country's written consent since 1986. Others go further: the Basel Convention's Ban Amendment (in force since December 2019 for the parties that ratified it) prohibits hazardous-waste exports from OECD and EU countries to developing countries, and the EU has banned plastic-waste exports to non-OECD countries since 21 November 2026; China's 2018 import ban (National Sword) will displace an estimated 111 million metric tons of plastic waste by 2030. Sources: 607, 1068, 1069, 1274.
 
-**Path from here.** RCRA already governs exports of hazardous plastic waste, but exports of non-hazardous plastic scrap are not regulated under RCRA, so restricting them likely needs new statutory authority; building domestic processing capacity is the primary constraint; synergy with Bill 2/IIC capital investment. Sources: 1080.
+**Path from here.** RCRA Section 3017 already bars hazardous-waste exports without the receiving country's consent, directs EPA to write the rules that carry it out, and leaves room for further export standards, so tighter tracking and enforcement need no new law; hazardous plastic waste is already covered, but exports of non-hazardous plastic scrap are not regulated under RCRA, and this proposal does not reach them. Building domestic processing capacity is the primary constraint: the recycling grants run on $275 million that the Infrastructure Investment and Jobs Act provided for fiscal years 2022–2026, so further rounds need appropriations; synergy with Bill 2/IIC capital investment. Sources: 1080, 1274, 1275.
 
-**Reach and who gains.** After China's 2018 import ban, illegal plastic-waste shipments rose sharply, with a surge to Malaysia mostly from Europe and North America, so much of the environmental benefit accrues to destination countries; domestic benefit concentrates near processing facilities; recycling and reuse already account for 757,000 US jobs in a single year. Sources: 1070, 1071.
+**Reach and who gains.** After China's 2018 import ban, illegal plastic-waste shipments rose sharply, with a surge to Malaysia mostly from Europe and North America; U.S. enforcement reaches only the waste that is hazardous, and much of its environmental benefit accrues to destination countries; domestic benefit concentrates near processing facilities; recycling and reuse already account for 757,000 US jobs in a single year. Sources: 1070, 1071, 1080.
 
 ### P4 · Close Wealth Accumulation Loopholes
 *Eliminate offshore accounts, shell corporations, and investment-account loopholes that enable indefinite tax-deferred wealth accumulation.*
@@ -815,9 +815,9 @@ A plan that asks to be held accountable should say in advance what success looks
 ### P7 · Universal Benefit & Wage Floor Indexing Act
 *Index minimum wage, benefit-eligibility thresholds, and program income caps to CPI automatically.*
 
-**Vehicle:** Bill 16 ECFA, Title I · **Phase I** · **Case strength 9.0 · Strong** (E 5 / T 3 / L 5) · **Agenda fit 9 · Strong** (R 4 / W 5) · ◆ **Core**
+**Vehicle:** Bill 16 ECFA, Title I · **Phase I** · **Case strength 8.0 · Strong** (E 4 / T 3 / L 5) · **Agenda fit 9 · Strong** (R 4 / W 5) · ◆ **Core**
 
-**Assessment.** Automatic wage and benefit indexing to inflation is close to a universal norm among comparable democracies (France's SMIC, Belgium's wage indexation). Sources: 987.
+**Assessment.** Automatic indexing of the minimum wage operates abroad and at home: Belgium and France raise their minimum wages by automatic indexation, and 19 States and D.C. index theirs to inflation. Sources: 987, 1017.
 
 **Current status.** Includes an independent wage advisory commission (UK Low Pay Commission model) recommending real increases above the indexed floor.
 
@@ -2580,16 +2580,16 @@ Three actions are not executive in the strict sense, and are presented honestly.
 
 ## Month 1–6
 
-### E-10 · Restricting Waste Exports and Building Domestic Recycling
-**Secretarial Directive (EPA Administrator, with the Secretary of Commerce)** · Month 1–6 · Implements P3
+### E-10 · Tightening Hazardous-Waste Export Controls and Building Domestic Recycling
+**Secretarial Directive (EPA Administrator)** · Month 1–6 · Implements P3
 
 **Authority:** Section 3017 of the Resource Conservation and Recovery Act; the Save Our Seas 2.0 Act; recycling infrastructure grant programs under the Infrastructure Investment and Jobs Act.
 
-**Section 1. Purpose.** Exporting waste to countries without adequate management capacity shifts pollution abroad and starves domestic recycling of feedstock and investment.
+**Section 1. Purpose.** Exporting hazardous waste without the receiving country's consent shifts pollution abroad, and domestic processing capacity lets recyclable material be handled at home.
 
-**Sec. 2. Directives.** (a) The Administrator shall propose rules strengthening export controls on hazardous waste and requiring prior informed consent for exports of plastic waste to countries outside the Organisation for Economic Co-operation and Development, to the extent of existing authority. (b) The Administrator shall prioritize recycling infrastructure and market-development grants that expand domestic processing capacity. (c) The Administrator and the Secretary of Commerce shall transmit to Congress proposed legislation to prohibit exports of mixed plastic and other recyclable waste lacking verified environmentally sound management.
+**Sec. 2. Directives.** (a) The Administrator shall enforce the notice-and-consent requirements for exports of hazardous waste, including hazardous plastic waste, and propose rules strengthening the tracking and verification of those exports under Section 3017. (b) The Administrator shall give priority, among recycling infrastructure grants, to projects that expand domestic processing capacity.
 
-**Sec. 3. Durability.** Final rules adopted through notice and comment require a new rulemaking to reverse; the prohibition is proposed for enactment.
+**Sec. 3. Durability.** Final rules adopted through notice and comment require a new rulemaking to reverse; grant priorities shape practice through funded projects.
 
 ### E-11 · Shoreline and Fishery Protection
 **Secretarial Directive (Secretary of Commerce, through NOAA)** · Month 1–6 · Implements P63
@@ -8144,7 +8144,7 @@ Evidence from abroad counts when it comes from a comparable high-income democrac
 
 Case strength does not use the agenda's values; agenda fit does, through who gains. Where the two scores part most — two bands or more apart — the reading turns on those values.
 
-- **A stronger case than agenda fit:** SAFE Banking Act Adoption (P9); Disruptive Technology Incentive Mechanism Design Act (P10); Debt-Equity Tax Parity Act (P11); Ban Congressional Insider Trading (P37); Higher Standards & Accountability for Officials (P38); Full Financial Transparency for Presidents (P39); Inspector General Independence & Whistleblower Protection Act (P49); Shoreline & Fishery Protection (P63); Strategic Domestic Technology Investment (P64); Modernize Airports & Air Traffic Control (P66); Reduce Military Contractor Dependence (P73); Multilateral Peacekeeping Coalition (P75). Each is well supported and achievable, but its benefit is narrow, diffuse, or not aimed at lower- and middle-income households.
+- **A stronger case than agenda fit:** Tighten Waste Export Controls (P3); SAFE Banking Act Adoption (P9); Disruptive Technology Incentive Mechanism Design Act (P10); Debt-Equity Tax Parity Act (P11); Ban Congressional Insider Trading (P37); Higher Standards & Accountability for Officials (P38); Full Financial Transparency for Presidents (P39); Inspector General Independence & Whistleblower Protection Act (P49); Shoreline & Fishery Protection (P63); Strategic Domestic Technology Investment (P64); Modernize Airports & Air Traffic Control (P66); Reduce Military Contractor Dependence (P73); Multilateral Peacekeeping Coalition (P75). Each is well supported and achievable, but its benefit is narrow, diffuse, or not aimed at lower- and middle-income households.
 - **Stronger agenda fit than case:** Antitrust Enforcement & Corporate Accountability (P2); Billionaire Income Tax & Digital Services Levy (P5); Drug Rescheduling & Harm Reduction (P18); Bodily Autonomy Legal Framework (P20); Citizen Data Ownership Laws (P36); Patent Law Reform (P45); Adopt High-Performing Education Systems Model (P57); Strategic Military Workforce Pivot to Infrastructure (P74); National Public Safety & Officer Standards Act (P100); Underbanked Access Pilot Program (P108); IHS Mandatory Funding & Trust Fund Act (P111); MMIW Jurisdictional Restoration & Cold Case Office (P113). Each serves what the agenda values most, but the evidence that it works, the path to it, or its legal footing is weaker.
 
 A reader who weighs who gains differently can set agenda fit aside and read case strength alone.
@@ -8176,7 +8176,7 @@ Where Part X sets out how proposals are scored, this register shows the evidence
 
 Every entry carries an evidence-tier rating: **A** authoritative non-partisan, **B** peer-reviewed or major think-tank with documented methodology, **C** use with caution, **D** partisan-aligned outlier cited only with explicit framing. These register tiers rate sources; they are distinct from the evidence-quality tiers used in scoring (Part X).
 
-This register lists the **667 sources cited in this volume**, each by its permanent reference number, title, source type, and evidence tier, grouped by evidence domain. Numbers are never reused, so gaps in the sequence are intentional. The Source Reference Guide lists all 975 numbered sources, including 308 that informed the work without being cited here, and gives each one a link, a summary, and its audit status.
+This register lists the **669 sources cited in this volume**, each by its permanent reference number, title, source type, and evidence tier, grouped by evidence domain. Numbers are never reused, so gaps in the sequence are intentional. The Source Reference Guide lists all 977 numbered sources, including 308 that informed the work without being cited here, and gives each one a link, a summary, and its audit status.
 
 ### 1. Taxation & Fiscal Policy (11 entries)
 
@@ -8629,7 +8629,7 @@ Some figures and rulings used in earlier research have since been replaced by ne
 |945|CRFB, "CBO's Medicare Savings Options" (2025)|Think Tank|B|
 |946|CRFB, "CBO's Revenue Savings Options" (Feb. 10, 2025)|Think Tank|B|
 
-### 21. Recent Additions (326 entries, 947–1273)
+### 21. Recent Additions (328 entries, 947–1275)
 
 |#|Source|Type|Tier|
 |---|---|---|---|
@@ -8959,6 +8959,8 @@ Some figures and rulings used in earlier research have since been replaced by ne
 |1271|EPA, proposed rules of May 20, 2026: Rescission of Regulatory Determinations and Removal of Related Provisions for Four PFAS Substances, 91 Fed. Reg. 29413 (FR Doc. 2026-10085), and Extending the Compliance Deadline for the PFOA and PFOS Maximum Contaminant Levels (FR Doc. 2026-10086)|Gov/Agency|A|
 |1272|Federal Trade Commission, press release on the settlement in FTC v. Deere & Co., No. 3:25-cv-50017 (N.D. Ill.) (July 2026)|Gov/Agency|A|
 |1273|Valentina Dimitrova-Grajzl, Peter Grajzl and A. Joseph Guse, "Jurisdiction, Crime, and Development: The Impact of Public Law 280 in Indian Country," Law & Society Review 48(1) (2014) 127–160|Peer Review|A|
+|1274|Resource Conservation and Recovery Act Sec. 3017, Export of hazardous wastes, 42 U.S.C. § 6938|Law/Court|A|
+|1275|U.S. EPA, "Solid Waste Infrastructure for Recycling Grant Program"|Gov/Agency|A|
 
 *Tier legend: A authoritative non-partisan · B peer-reviewed or major think-tank · C use with caution · D partisan outlier. Tiers for Sources 400–833 were assigned at registration; consultation outputs are rated C and used only with explicit framing.*
 

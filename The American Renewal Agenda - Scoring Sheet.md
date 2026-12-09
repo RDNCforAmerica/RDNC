@@ -4,7 +4,7 @@
 
 Every score in the agenda, with the reason for it and the sources behind it. The method is Part X of the agenda: five measures, each scored 1–5 against written anchors. **Case strength** = (2 × E + T + L) ÷ 2, from the evidence that a proposal works (E, counted twice), the path from here (T) and legal durability (L). **Agenda fit** = R + W, from reach (R) and who gains (W), the agenda's own value. The two scores are read side by side and never added together. Bands: **Strong**, 8 or more; **Solid**, 7 to under 8; **Mixed**, 5.5 to under 7; **Weak**, below 5.5. Proposals one band apart are read as tied.
 
-**Case strength: 22 Strong · 37 Solid · 43 Mixed · 9 Weak. Agenda fit: 38 Strong · 23 Solid · 26 Mixed · 24 Weak.** P44 is scored once its text is drafted.
+**Case strength: 22 Strong · 38 Solid · 42 Mixed · 9 Weak. Agenda fit: 38 Strong · 23 Solid · 26 Mixed · 24 Weak.** P44 is scored once its text is drafted.
 
 Source numbers refer to the register in Part XI of the agenda; the Source Reference Guide records the check of each one. A reference to a Part of the agenda or to a bill's notes for counsel points to the agenda's own analysis there. "Design" means the score follows from what the proposal does, as Part V describes it, rather than from a source.
 
@@ -44,17 +44,17 @@ Phase I · Build · **Vehicle:** Bill 3A ACFM Act Part A, Title V
 
 **Ten-year effect in Part VI:** no line of its own in the ledger.
 
-### P3 · Ban Waste Export
+### P3 · Tighten Waste Export Controls
 
-**Case strength 6.5 · Mixed** · **Agenda fit 5 · Weak**  
+**Case strength 7.5 · Solid** · **Agenda fit 5 · Weak**  
 Phase I · Build · **Vehicle:** Executive (EPA rulemaking)
 
 |Measure|Score|Why|Sources|
 |---|---|---|---|
-|Evidence it works (E)|3|Bans exist (the Basel Ban Amendment; the EU from 2026), but after China's 2018 ban much waste was displaced and illegal shipments rose.|607, 1068, 1069, 1070|
-|Path from here (T)|3|RCRA reaches hazardous waste only; restricting plastic scrap likely needs new law, and domestic processing must be built first.|1080|
-|Legal durability (L)|4|Export limits set by statute are settled ground; a rule alone would not reach non-hazardous scrap, which the agenda routes to new law.|1080|
-|Reach (R)|2|Much of the benefit goes to destination countries; at home it concentrates near processing sites.|1070, 1071|
+|Evidence it works (E)|3|The consent rule for hazardous-waste exports has operated under RCRA since 1986, and some places go further (the Basel Ban Amendment; the EU from 2026), but after China's 2018 ban much waste was displaced and illegal shipments rose; what tighter enforcement achieves is not measured.|1274, 607, 1068, 1069, 1070|
+|Path from here (T)|4|EPA already administers RCRA's consent rule for hazardous-waste exports under existing law; the recycling grants were funded through fiscal 2026, so further rounds need appropriations, and domestic processing capacity takes years to build.|1274, 1080, 1275|
+|Legal durability (L)|5|RCRA Section 3017 requires the receiving country's consent and directs EPA to write the rules that carry it out; grant priorities are settled ground.|1274|
+|Reach (R)|2|Reaches hazardous waste only, and much of the benefit goes to destination countries; at home it concentrates near processing sites.|1070, 1071, 1080|
 |Who gains (W)|3|Not income-targeted; the domestic gains are local jobs and cleaner sites.|1071|
 
 **Ten-year effect in Part VI:** no line of its own in the ledger.
@@ -106,12 +106,12 @@ Phase II · Build · **Vehicle:** Bill 10 AIPE Act, Secs. 4–7
 
 ### P7 · Universal Benefit & Wage Floor Indexing Act
 
-**Case strength 9.0 · Strong** · **Agenda fit 9 · Strong**  
+**Case strength 8.0 · Strong** · **Agenda fit 9 · Strong**  
 Phase I · Core · **Vehicle:** Bill 16 ECFA, Title I
 
 |Measure|Score|Why|Sources|
 |---|---|---|---|
-|Evidence it works (E)|5|Automatic indexing is standard practice: France and Belgium index wages, and 19 States and D.C. index their minimum wage.|987, 1017|
+|Evidence it works (E)|4|A rule whose direct aim is met by its operation, documented in several places: Belgium and France index their minimum wages automatically, and 19 States and D.C. index theirs to inflation.|987, 1017|
 |Path from here (T)|3|Needs a standalone bill and 60 Senate votes; raises pass by ballot in States such as Missouri and Alaska, but there is no bipartisan record in Congress.|919, Part VII|
 |Legal durability (L)|5|Wage and threshold indexing rest on settled Commerce and Spending powers.|Part VII|
 |Reach (R)|4|Keeps the wage floor and benefit thresholds from eroding for tens of millions of workers and beneficiaries.|987|
