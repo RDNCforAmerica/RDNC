@@ -1,22 +1,22 @@
 # The American Renewal Agenda: December 2026 edition
 
-This edition replaces the first December release, which it corrects, checks and sources. The scope is unchanged: the same 112 proposals, 16 draft bills and six standalone measures. One bill's design changed: the universal coverage bill (UCT Act), described under Bills. The scoring method is new: each proposal now has two scores, case strength and agenda fit, in place of one, as described under Scores. The problems were found by six adversarial reviews by a second AI model (GPT), a critical read by a separate Claude session working only from the public repository, a new consistency checker, and by checking every cited source against the sentence that cites it. Every fix was made by a script, and the Source Reference Guide lists each change with what the text said before and after.
+This edition replaces the first December release, which it corrects, checks and sources. The scope is unchanged: the same 112 proposals, 16 draft bills and six standalone measures. One bill's design changed, the universal coverage bill (UCT Act), described under Bills, and one executive proposal was narrowed (P3), described under Scores. The scoring method is new: each proposal now has two scores, case strength and agenda fit, in place of one, as described under Scores. The problems were found by six adversarial reviews by a second AI model (GPT), a critical read by a separate Claude session working only from the public repository, a new consistency checker, and by checking every cited source against the sentence that cites it. Every fix was made by a script, and the Source Reference Guide lists each change with what the text said before and after.
 
 As with every edition, the research, checking and drafting were done with AI assistance under the author's direction. Part XII of the agenda describes how.
 
 ## Sources
 
-- Every source the agenda cites was opened and checked against the sentence that cites it. The register now lists the **667 sources the text cites**: 615 verified as cited and 52 corrected (a figure, a date, a citation detail, or the claim attached to it), each fix listed. The first release's "661" counted register entries, some of which the text never cited.
+- Every source the agenda cites was opened and checked against the sentence that cites it. The register now lists the **669 sources the text cites**: 617 verified as cited and 52 corrected (a figure, a date, a citation detail, or the claim attached to it), each fix listed. The first release's "661" counted register entries, some of which the text never cited.
 - Sources that support no claim are retired from the public guide; their numbers are never reused, and their audit records stay in the Build Kit.
 - A final source-quality pass replaced 28 entries that cited a law-firm summary, a news copy, an encyclopedia or an advocacy page with the court decision, statute, official record or neutral study itself: for example the Supreme Court opinions in *Trump v. Slaughter*, *Louisiana v. Callais* and *Free Speech Coalition v. Paxton*, GAO decision B-338788, the House and Senate roll calls, and CBO's budget review. Ten citations were dropped: nine repeated what another cited source already shows, and one supported a clause that was cut.
 - The Core Agenda table, the most-read page, now rests on the IRS report to Congress and a YouGov survey instead of polls sponsored by party-aligned or advocacy groups; counts that come from an advocacy or research group are attributed to it.
-- 306 sources were added (968–1273), each checked when it was added, mostly for lines that had no source or cited only a catch-all entry.
+- 308 sources were added (968–1275), each checked when it was added, mostly for lines that had no source or cited only a catch-all entry.
 - Catch-all entries such as "CRS Reports — Various" were replaced with the specific document or dropped.
-- A new claim table shows what each paragraph rests on. Of 420 lines, 412 are supported by checked sources and 8 are the agenda's own analysis.
+- A new claim table shows what each paragraph rests on. Of 423 lines, 414 are supported by checked sources and 9 are the agenda's own analysis.
 
 ## Corrections in the text
 
-The guide's change record lists all 418 changes to the text. Some of the larger corrections:
+The guide's change record lists all 438 changes to the text. Some of the larger corrections:
 
 - Nine lines the rescoring flagged are corrected: the wealth-tax bill's vote path (P4, P5), the funding P14 needs from Congress, the Quebec study's finding on children (P15), figures that belonged to the Child Tax Credit (P16), a study that did not test districting (P25), what the detention board does (P40), the First Amendment limits on advertising rules (P42, with a new note for counsel), and an uncited claim about social media (P55). P54 now follows its bill: Phase II, costed from FY2032, which puts the likely range at $1.1–1.8 trillion. Sources 1211–1214 were added for these lines.
 - Firearm checks: NICS ran about 28.1 million firearm background checks in 2024 (checks, not sales). The first release's figure, about 65 million acquisition events a year, had no source.
@@ -31,11 +31,12 @@ The guide's change record lists all 418 changes to the text. Some of the larger 
 ## Scores
 
 - The scoring method is new, and every proposal was rescored under it from its cited sources. Each proposal now has two scores, read side by side and never added together: **case strength**, from the evidence that it works (counted twice), the path from current U.S. law and institutions, and legal durability; and **agenda fit**, from reach and who gains. Each of the five measures is scored 1 to 5 against written anchors, and each score is read in four bands: Strong, Solid, Mixed and Weak. The single Priority Score is retired.
-- Who gains, the agenda's own value, now sits in agenda fit alone, where it is labeled, so a reader who weighs it differently can use case strength by itself. Part X lists the 24 proposals whose two scores are two bands or more apart.
+- Who gains, the agenda's own value, now sits in agenda fit alone, where it is labeled, so a reader who weighs it differently can use case strength by itself. Part X lists the 25 proposals whose two scores are two bands or more apart.
 - Comparable democracies are now set by an outside standard, the 38 members of the OECD, instead of a pool the agenda chose. Evidence from U.S. States and cities counts fully, and rigorous studies count wherever they were done; the quality of the evidence sets its weight.
 - Evidence counts only when the agenda cites it, and a 4 or 5 needs measured results. Before the rescoring, a source pass looked for results where a score rested on adoption alone: 14 sources were added (1196–1209), and 11 proposals gained a sentence on what the evidence shows.
 - A second, selective source pass covered 27 proposals: every Core proposal whose evidence scored 3 or less, Weak proposals where new evidence or a bipartisan record could change a score, and well-studied areas the agenda did not yet cite. Each source was opened and compared with its sentence, and 59 were added (1215–1273). Evidence scores rose for P13, P41, P87, P93 and P99, and path scores for P27, P45, P49 and P55; none fell. Several entries now state results that cut against them: record clearance without job gains (P96), medical debt relief without health gains (P109), and lower employment and earnings for first-time mothers a decade after California's paid leave (P93). P49 now says that its notice and succession rules restate the 2022 law.
-- Case strength: 22 Strong · 37 Solid · 43 Mixed · 9 Weak. Agenda fit: 38 Strong · 23 Solid · 26 Mixed · 24 Weak.
+- P3 is narrowed to what existing executive authority allows: the consent rule that already governs hazardous-waste exports, and priority for domestic processing in recycling grants. Its restriction on plastic scrap, which needed new law, is dropped, and it is retitled Tighten Waste Export Controls; its case strength rises to 7.5 (Solid). P7's evidence score is corrected from 5 to 4 (case strength 8.0, still Strong): its sources show minimum-wage indexing in Belgium, France, 19 States and D.C., not a near-universal norm. Sources 1274 and 1275 were added for P3.
+- Case strength: 22 Strong · 38 Solid · 42 Mixed · 9 Weak. Agenda fit: 38 Strong · 23 Solid · 26 Mixed · 24 Weak.
 - P44, the AI safety framework, is not scored until its text is drafted by people.
 - The Core Agenda no longer has to pass a score test; it is chosen for support across party lines and drafted text.
 - The new scoring sheet gives the reason and sources for every score. Part X no longer scores other platforms.
@@ -81,9 +82,9 @@ The guide's change record lists all 418 changes to the text. Some of the larger 
 
 ## Files
 
-- `The American Renewal Agenda.pdf` and `.md`: the full agenda (278 pages)
+- `The American Renewal Agenda.pdf` and `.md`: the full agenda (279 pages)
 - `The American Renewal Agenda - Bills and Legal Review.md`: Parts VII and IX on their own (the legal review, and every draft bill with its notes for counsel), for readers and AI tools that cannot take the full document at once
-- `The American Renewal Agenda - Source Reference Guide.md`: the 667 cited sources, their audit status, the claim table and the change record
+- `The American Renewal Agenda - Source Reference Guide.md`: the 669 cited sources, their audit status, the claim table and the change record
 - `The American Renewal Agenda - Scoring Sheet.md`: every score, with the reason and sources for each
 - `The American Renewal Agenda - One-Page Summary.pdf` and `- Candidate Brief.pdf`
 - `The American Renewal Agenda - At a Glance.pdf`, the eight card images, `- Social Cards.zip` and `ARA-where-it-sits`
